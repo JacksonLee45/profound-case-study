@@ -2,6 +2,8 @@
 
 Reads an AI answer export, picks the one issue most worth investigating this week, and writes a one-page brief with the two runners-up at the bottom. Everything a reviewer may want is folded away under it. Open [`sample/brief.pdf`](sample/brief.pdf) to see one made from the supplied data. GitHub does not display HTML pages, so to see the reviewer details too, download `sample/brief.html` and open it in a browser. Its review is from a live Claude run. The status line, clearer dates and step 1 were added by code after that run.
 
+The walkthrough slides are in [`walkthrough.pdf`](walkthrough.pdf).
+
 ## Run it
 
 Python 3.10 or later. The core needs nothing installed.
@@ -73,4 +75,16 @@ Edit `config.json`: the director's priority, weights, thresholds, window length,
 
 ## AI assistance
 
-Claude wrote the code and tests, and its live run wrote the sample's review. Checks: the separate recomputation in `verify.py`, the unit tests, and reading sampled answers.
+Claude helped with:
+
+- **Initial data exploration:** profiling the export and finding its quality problems.
+- **Code and tests:** Claude wrote them.
+- **Sample brief:** a live Claude run wrote the review in it.
+- **Presentation:** Claude drafted the slides in `walkthrough.pdf`.
+
+How the results were checked:
+
+- Jackson spot checked answers cited in the brief.
+- Codex, a second AI tool, confirmed the math.
+- `verify.py` recomputes the main figures from the raw file with separate code. All 261 checks pass on the sample.
+- The unit tests cover the calculations and the rules for rejecting a review.
