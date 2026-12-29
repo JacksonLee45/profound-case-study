@@ -1,6 +1,6 @@
 # Weekly investigation brief
 
-Reads an AI answer export, picks the one issue most worth investigating this week, and writes a one-page brief with the two runners-up at the bottom. Everything a reviewer may want is folded away under it. Open `sample/brief.html` to see one made from the supplied data. Its review is from a live Claude run. The status line, clearer dates and step 1 were added by code after that run.
+Reads an AI answer export, picks the one issue most worth investigating this week, and writes a one-page brief with the two runners-up at the bottom. Everything a reviewer may want is folded away under it. Open [`sample/brief.pdf`](sample/brief.pdf) to see one made from the supplied data. GitHub does not display HTML pages, so to see the reviewer details too, download `sample/brief.html` and open it in a browser. Its review is from a live Claude run. The status line, clearer dates and step 1 were added by code after that run.
 
 ## Run it
 
@@ -22,7 +22,7 @@ ant auth login   # or set ANTHROPIC_API_KEY, ant CLI: https://platform.claude.co
 python brief.py DATA_DIR --agent --out out
 ```
 
-The agent sends the shortlist's figures and sampled answers to the Claude API. If the review fails, the brief is still written and says so. To rebuild the sample: `python brief.py DATA_DIR --verdict sample/verdict.json --out sample`.
+The agent sends the shortlist's figures and sampled answers to the Claude API. If the review fails, the brief is still written and says so. To rebuild the sample: `python brief.py DATA_DIR --verdict sample/verdict.json --out sample`. The PDF is `sample/brief.html` printed from a browser, so print it again after a rebuild.
 
 Each run writes `brief.html` (for the director), `brief.json` (every number, for the checker) and `evidence.csv` (all current answers on the picked topic).
 
