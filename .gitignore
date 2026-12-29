@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+.env
+out*/
+
+# The assignment data is not part of this repository
+answers.jsonl

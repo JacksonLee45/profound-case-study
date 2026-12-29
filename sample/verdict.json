@@ -1,0 +1,54 @@
+{
+ "reviewer": "Reviewed by claude-opus-5-6 in a live run. Code added the status line, clearer dates and step 1 afterwards",
+ "pick": "Studio equipment",
+ "headline": "AI answers have largely stopped citing our site for studio equipment.",
+ "why": [
+  "All our tracked equipment pages lost citations: {studio_equipment.pages_down}.",
+  "Our citations held steady in both other shortlisted topics.",
+  "Coordinated outfits has worse criticism, but our own pages offer a more direct fix."
+ ],
+ "priority_effect": "It decided a close call with outfits: we control our own equipment pages.",
+ "reviews": [
+  {
+   "topic": "Studio equipment",
+   "objection": "Citations have nearly levelled off, moving only {studio_equipment.citation.recent} recently.",
+   "answer": "Survives: citations have not recovered, and the loss spans {studio_equipment.citation.engines} engines.",
+   "evidence_ids": [
+    "answer_0124057",
+    "answer_0123609",
+    "answer_0259430",
+    "answer_0260001",
+    "answer_0259531"
+   ]
+  },
+  {
+   "topic": "Coordinated outfits",
+   "objection": "Criticism is similar with or without fit-forum.example, leaving no clear source to fix.",
+   "answer": "Survives as runner-up: our criticism rose {coordinated_outfits.negative.change} while rivals barely moved.",
+   "evidence_ids": [
+    "answer_0123709",
+    "answer_0257224",
+    "answer_0259384",
+    "answer_0259189",
+    "answer_0257424"
+   ]
+  },
+  {
+   "topic": "Studio leggings",
+   "objection": "Our site is still cited about as often, so no website fault stands out.",
+   "answer": "Fails this week: visibility fell {studio_leggings.visibility.change}, but the other two offer stronger leads.",
+   "evidence_ids": [
+    "answer_0124195",
+    "answer_0259372",
+    "answer_0259734",
+    "answer_0259558",
+    "answer_0258666"
+   ]
+  }
+ ],
+ "next_steps": [
+  "Check every tracked equipment page for broken links, redirects, crawl blocks and content changes.",
+  "Compare our pages with cited rival pages on grip, cushioning and cleaning.",
+  "Fix faults found, then update the weakest page with clear product facts."
+ ]
+}

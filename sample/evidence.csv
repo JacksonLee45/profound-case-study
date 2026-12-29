@@ -1,0 +1,2323 @@
+answer_id,date,engine,country,prompt_id,mentioned,negative,owned_site_cited
+answer_0220113,2026-10-01,ChatGPT,US,prompt_109,1,0,0
+answer_0220114,2026-10-01,ChatGPT,US,prompt_110,1,0,0
+answer_0220115,2026-10-01,ChatGPT,US,prompt_111,0,0,0
+answer_0220116,2026-10-01,ChatGPT,US,prompt_113,0,0,0
+answer_0220117,2026-10-01,ChatGPT,US,prompt_114,1,0,0
+answer_0220119,2026-10-01,ChatGPT,US,prompt_120,1,0,0
+answer_0220171,2026-10-01,ChatGPT,CA,prompt_109,0,0,0
+answer_0220245,2026-10-01,Google Gemini,US,prompt_109,1,0,0
+answer_0220246,2026-10-01,Google Gemini,US,prompt_110,1,0,0
+answer_0220247,2026-10-01,Google Gemini,US,prompt_111,0,0,0
+answer_0220249,2026-10-01,Google Gemini,US,prompt_117,1,0,0
+answer_0220251,2026-10-01,Google Gemini,US,prompt_120,1,0,0
+answer_0220303,2026-10-01,Google Gemini,CA,prompt_110,1,0,0
+answer_0220305,2026-10-01,Google Gemini,CA,prompt_113,0,0,0
+answer_0220414,2026-10-01,Perplexity,US,prompt_109,0,0,0
+answer_0220415,2026-10-01,Perplexity,US,prompt_110,1,0,0
+answer_0220416,2026-10-01,Perplexity,US,prompt_111,0,0,0
+answer_0220418,2026-10-01,Perplexity,US,prompt_113,0,0,0
+answer_0220419,2026-10-01,Perplexity,US,prompt_114,0,0,0
+answer_0220421,2026-10-01,Perplexity,US,prompt_116,0,0,1
+answer_0220422,2026-10-01,Perplexity,US,prompt_117,0,0,0
+answer_0220424,2026-10-01,Perplexity,US,prompt_120,0,0,0
+answer_0220510,2026-10-01,Perplexity,CA,prompt_109,0,0,0
+answer_0220511,2026-10-01,Perplexity,CA,prompt_111,0,0,1
+answer_0220513,2026-10-01,Perplexity,CA,prompt_113,0,0,0
+answer_0220514,2026-10-01,Perplexity,CA,prompt_114,0,0,0
+answer_0220516,2026-10-01,Perplexity,CA,prompt_116,0,0,0
+answer_0220517,2026-10-01,Perplexity,CA,prompt_117,0,0,0
+answer_0220519,2026-10-01,Perplexity,CA,prompt_120,0,0,0
+answer_0220628,2026-10-01,Google AI Overviews,US,prompt_109,1,1,0
+answer_0220629,2026-10-01,Google AI Overviews,US,prompt_110,0,0,0
+answer_0220630,2026-10-01,Google AI Overviews,US,prompt_111,0,0,0
+answer_0220632,2026-10-01,Google AI Overviews,US,prompt_113,1,0,0
+answer_0220633,2026-10-01,Google AI Overviews,US,prompt_114,1,0,0
+answer_0220635,2026-10-01,Google AI Overviews,US,prompt_116,1,0,0
+answer_0220636,2026-10-01,Google AI Overviews,US,prompt_117,0,0,0
+answer_0220638,2026-10-01,Google AI Overviews,US,prompt_120,0,0,0
+answer_0220720,2026-10-01,Google AI Overviews,CA,prompt_109,0,0,0
+answer_0220721,2026-10-01,Google AI Overviews,CA,prompt_110,1,0,1
+answer_0220723,2026-10-01,Google AI Overviews,CA,prompt_114,0,0,0
+answer_0220725,2026-10-01,Google AI Overviews,CA,prompt_116,0,0,0
+answer_0220726,2026-10-01,Google AI Overviews,CA,prompt_117,0,0,0
+answer_0220829,2026-10-01,Google AI Mode,US,prompt_110,0,0,1
+answer_0220830,2026-10-01,Google AI Mode,US,prompt_111,0,0,1
+answer_0220832,2026-10-01,Google AI Mode,US,prompt_113,0,0,0
+answer_0220833,2026-10-01,Google AI Mode,US,prompt_114,0,0,0
+answer_0220835,2026-10-01,Google AI Mode,US,prompt_116,0,0,0
+answer_0220836,2026-10-01,Google AI Mode,US,prompt_117,1,0,0
+answer_0220838,2026-10-01,Google AI Mode,US,prompt_120,0,0,0
+answer_0220914,2026-10-01,Google AI Mode,CA,prompt_109,0,0,0
+answer_0220915,2026-10-01,Google AI Mode,CA,prompt_110,0,0,0
+answer_0220916,2026-10-01,Google AI Mode,CA,prompt_113,1,0,0
+answer_0220917,2026-10-01,Google AI Mode,CA,prompt_116,0,0,0
+answer_0220918,2026-10-01,Google AI Mode,CA,prompt_117,0,0,0
+answer_0221007,2026-10-01,Microsoft Copilot,US,prompt_109,0,0,0
+answer_0221008,2026-10-01,Microsoft Copilot,US,prompt_110,0,0,0
+answer_0221009,2026-10-01,Microsoft Copilot,US,prompt_111,1,0,0
+answer_0221011,2026-10-01,Microsoft Copilot,US,prompt_113,0,0,0
+answer_0221012,2026-10-01,Microsoft Copilot,US,prompt_114,0,0,0
+answer_0221014,2026-10-01,Microsoft Copilot,US,prompt_117,0,0,0
+answer_0221016,2026-10-01,Microsoft Copilot,US,prompt_120,0,0,0
+answer_0221096,2026-10-01,Microsoft Copilot,CA,prompt_110,1,0,1
+answer_0221097,2026-10-01,Microsoft Copilot,CA,prompt_111,0,0,0
+answer_0221099,2026-10-01,Microsoft Copilot,CA,prompt_113,0,0,0
+answer_0221101,2026-10-01,Microsoft Copilot,CA,prompt_116,0,0,0
+answer_0221102,2026-10-01,Microsoft Copilot,CA,prompt_117,0,0,1
+answer_0221104,2026-10-01,Microsoft Copilot,CA,prompt_120,0,0,0
+answer_0221200,2026-10-01,Meta AI,US,prompt_109,0,0,0
+answer_0221201,2026-10-01,Meta AI,US,prompt_110,1,0,0
+answer_0221204,2026-10-01,Meta AI,US,prompt_116,1,0,0
+answer_0221205,2026-10-01,Meta AI,US,prompt_117,1,0,0
+answer_0221207,2026-10-01,Meta AI,US,prompt_120,0,0,0
+answer_0221276,2026-10-01,Meta AI,CA,prompt_109,0,0,1
+answer_0221278,2026-10-01,Meta AI,CA,prompt_113,1,0,0
+answer_0221279,2026-10-01,Meta AI,CA,prompt_114,1,0,0
+answer_0221281,2026-10-01,Meta AI,CA,prompt_116,1,0,0
+answer_0221282,2026-10-01,Meta AI,CA,prompt_120,0,0,1
+answer_0221383,2026-10-01,Grok,US,prompt_111,0,0,1
+answer_0221385,2026-10-01,Grok,US,prompt_113,0,0,0
+answer_0221386,2026-10-01,Grok,US,prompt_114,0,0,0
+answer_0221388,2026-10-01,Grok,US,prompt_116,0,0,0
+answer_0221389,2026-10-01,Grok,US,prompt_117,0,0,0
+answer_0221391,2026-10-01,Grok,US,prompt_120,0,0,0
+answer_0221476,2026-10-01,Grok,CA,prompt_109,0,0,0
+answer_0221477,2026-10-01,Grok,CA,prompt_110,0,0,0
+answer_0221478,2026-10-01,Grok,CA,prompt_111,1,1,0
+answer_0221480,2026-10-01,Grok,CA,prompt_114,0,0,0
+answer_0221481,2026-10-01,Grok,CA,prompt_117,1,0,0
+answer_0221482,2026-10-01,Grok,CA,prompt_120,0,0,0
+answer_0221554,2026-10-02,ChatGPT,US,prompt_109,0,0,0
+answer_0221555,2026-10-02,ChatGPT,US,prompt_111,1,0,0
+answer_0221558,2026-10-02,ChatGPT,US,prompt_116,1,0,0
+answer_0221560,2026-10-02,ChatGPT,US,prompt_120,0,0,0
+answer_0221610,2026-10-02,ChatGPT,CA,prompt_110,1,0,0
+answer_0221611,2026-10-02,ChatGPT,CA,prompt_113,1,0,0
+answer_0221682,2026-10-02,Google Gemini,US,prompt_109,1,0,0
+answer_0221683,2026-10-02,Google Gemini,US,prompt_110,1,0,0
+answer_0221685,2026-10-02,Google Gemini,US,prompt_113,0,0,1
+answer_0221686,2026-10-02,Google Gemini,US,prompt_117,0,0,0
+answer_0221687,2026-10-02,Google Gemini,US,prompt_120,0,0,0
+answer_0221744,2026-10-02,Google Gemini,CA,prompt_111,1,0,0
+answer_0221850,2026-10-02,Perplexity,US,prompt_110,1,0,0
+answer_0221851,2026-10-02,Perplexity,US,prompt_111,0,0,0
+answer_0221853,2026-10-02,Perplexity,US,prompt_113,0,0,0
+answer_0221854,2026-10-02,Perplexity,US,prompt_114,1,0,1
+answer_0221856,2026-10-02,Perplexity,US,prompt_116,0,0,0
+answer_0221858,2026-10-02,Perplexity,US,prompt_120,0,0,0
+answer_0221949,2026-10-02,Perplexity,CA,prompt_111,0,0,0
+answer_0221951,2026-10-02,Perplexity,CA,prompt_113,0,0,0
+answer_0221952,2026-10-02,Perplexity,CA,prompt_114,0,0,0
+answer_0221953,2026-10-02,Perplexity,CA,prompt_116,0,0,0
+answer_0221955,2026-10-02,Perplexity,CA,prompt_120,0,0,0
+answer_0222062,2026-10-02,Google AI Overviews,US,prompt_109,1,0,0
+answer_0222063,2026-10-02,Google AI Overviews,US,prompt_110,1,0,0
+answer_0222064,2026-10-02,Google AI Overviews,US,prompt_111,1,0,0
+answer_0222066,2026-10-02,Google AI Overviews,US,prompt_113,1,0,0
+answer_0222067,2026-10-02,Google AI Overviews,US,prompt_114,1,0,0
+answer_0222069,2026-10-02,Google AI Overviews,US,prompt_116,1,0,0
+answer_0222070,2026-10-02,Google AI Overviews,US,prompt_117,0,0,0
+answer_0222072,2026-10-02,Google AI Overviews,US,prompt_120,0,0,0
+answer_0222154,2026-10-02,Google AI Overviews,CA,prompt_110,0,0,0
+answer_0222156,2026-10-02,Google AI Overviews,CA,prompt_114,0,0,0
+answer_0222158,2026-10-02,Google AI Overviews,CA,prompt_116,1,1,0
+answer_0222160,2026-10-02,Google AI Overviews,CA,prompt_120,0,0,0
+answer_0222258,2026-10-02,Google AI Mode,US,prompt_109,0,0,0
+answer_0222259,2026-10-02,Google AI Mode,US,prompt_110,0,0,1
+answer_0222260,2026-10-02,Google AI Mode,US,prompt_111,0,0,0
+answer_0222262,2026-10-02,Google AI Mode,US,prompt_114,0,0,0
+answer_0222263,2026-10-02,Google AI Mode,US,prompt_116,1,0,0
+answer_0222264,2026-10-02,Google AI Mode,US,prompt_117,0,0,0
+answer_0222266,2026-10-02,Google AI Mode,US,prompt_120,0,0,0
+answer_0222338,2026-10-02,Google AI Mode,CA,prompt_110,0,0,0
+answer_0222340,2026-10-02,Google AI Mode,CA,prompt_113,1,0,0
+answer_0222342,2026-10-02,Google AI Mode,CA,prompt_117,0,0,0
+answer_0222441,2026-10-02,Microsoft Copilot,US,prompt_109,0,0,0
+answer_0222442,2026-10-02,Microsoft Copilot,US,prompt_110,1,0,0
+answer_0222443,2026-10-02,Microsoft Copilot,US,prompt_111,0,0,0
+answer_0222446,2026-10-02,Microsoft Copilot,US,prompt_114,0,0,0
+answer_0222448,2026-10-02,Microsoft Copilot,US,prompt_116,1,0,0
+answer_0222449,2026-10-02,Microsoft Copilot,US,prompt_117,1,0,0
+answer_0222451,2026-10-02,Microsoft Copilot,US,prompt_120,0,0,0
+answer_0222527,2026-10-02,Microsoft Copilot,CA,prompt_110,0,0,0
+answer_0222528,2026-10-02,Microsoft Copilot,CA,prompt_116,0,0,0
+answer_0222530,2026-10-02,Microsoft Copilot,CA,prompt_120,0,0,0
+answer_0222611,2026-10-02,Meta AI,US,prompt_110,0,0,0
+answer_0222612,2026-10-02,Meta AI,US,prompt_111,0,0,1
+answer_0222614,2026-10-02,Meta AI,US,prompt_113,0,0,0
+answer_0222615,2026-10-02,Meta AI,US,prompt_117,0,0,0
+answer_0222616,2026-10-02,Meta AI,US,prompt_120,1,0,0
+answer_0222686,2026-10-02,Meta AI,CA,prompt_111,0,0,0
+answer_0222687,2026-10-02,Meta AI,CA,prompt_114,0,0,0
+answer_0222787,2026-10-02,Grok,US,prompt_110,0,0,0
+answer_0222788,2026-10-02,Grok,US,prompt_111,0,0,0
+answer_0222790,2026-10-02,Grok,US,prompt_113,1,0,0
+answer_0222791,2026-10-02,Grok,US,prompt_114,1,0,1
+answer_0222793,2026-10-02,Grok,US,prompt_117,1,0,0
+answer_0222795,2026-10-02,Grok,US,prompt_120,0,0,0
+answer_0222874,2026-10-02,Grok,CA,prompt_109,1,0,0
+answer_0222875,2026-10-02,Grok,CA,prompt_111,0,0,0
+answer_0222876,2026-10-02,Grok,CA,prompt_114,0,0,0
+answer_0222954,2026-10-03,ChatGPT,US,prompt_109,1,0,1
+answer_0222955,2026-10-03,ChatGPT,US,prompt_110,0,0,0
+answer_0222956,2026-10-03,ChatGPT,US,prompt_114,1,0,0
+answer_0222958,2026-10-03,ChatGPT,US,prompt_116,0,0,0
+answer_0223014,2026-10-03,ChatGPT,CA,prompt_109,0,0,1
+answer_0223015,2026-10-03,ChatGPT,CA,prompt_114,1,0,0
+answer_0223085,2026-10-03,Google Gemini,US,prompt_114,1,0,0
+answer_0223087,2026-10-03,Google Gemini,US,prompt_116,1,0,1
+answer_0223088,2026-10-03,Google Gemini,US,prompt_117,0,0,0
+answer_0223137,2026-10-03,Google Gemini,CA,prompt_109,0,0,0
+answer_0223139,2026-10-03,Google Gemini,CA,prompt_113,0,0,0
+answer_0223140,2026-10-03,Google Gemini,CA,prompt_114,1,0,0
+answer_0223242,2026-10-03,Perplexity,US,prompt_109,0,0,0
+answer_0223243,2026-10-03,Perplexity,US,prompt_110,1,0,1
+answer_0223244,2026-10-03,Perplexity,US,prompt_111,0,0,0
+answer_0223246,2026-10-03,Perplexity,US,prompt_113,0,0,0
+answer_0223247,2026-10-03,Perplexity,US,prompt_114,0,0,0
+answer_0223249,2026-10-03,Perplexity,US,prompt_116,0,0,0
+answer_0223250,2026-10-03,Perplexity,US,prompt_117,0,0,0
+answer_0223252,2026-10-03,Perplexity,US,prompt_120,0,0,0
+answer_0223344,2026-10-03,Perplexity,CA,prompt_111,0,0,0
+answer_0223346,2026-10-03,Perplexity,CA,prompt_113,0,0,1
+answer_0223347,2026-10-03,Perplexity,CA,prompt_114,0,0,0
+answer_0223348,2026-10-03,Perplexity,CA,prompt_116,0,0,0
+answer_0223350,2026-10-03,Perplexity,CA,prompt_120,0,0,0
+answer_0223460,2026-10-03,Google AI Overviews,US,prompt_109,0,0,0
+answer_0223462,2026-10-03,Google AI Overviews,US,prompt_111,0,0,0
+answer_0223464,2026-10-03,Google AI Overviews,US,prompt_113,0,0,0
+answer_0223466,2026-10-03,Google AI Overviews,US,prompt_116,0,0,0
+answer_0223467,2026-10-03,Google AI Overviews,US,prompt_117,1,0,0
+answer_0223469,2026-10-03,Google AI Overviews,US,prompt_120,0,0,0
+answer_0223562,2026-10-03,Google AI Overviews,CA,prompt_109,1,0,0
+answer_0223563,2026-10-03,Google AI Overviews,CA,prompt_110,0,0,0
+answer_0223566,2026-10-03,Google AI Overviews,CA,prompt_114,0,0,0
+answer_0223567,2026-10-03,Google AI Overviews,CA,prompt_116,0,0,0
+answer_0223568,2026-10-03,Google AI Overviews,CA,prompt_117,0,0,0
+answer_0223570,2026-10-03,Google AI Overviews,CA,prompt_120,0,0,0
+answer_0223671,2026-10-03,Google AI Mode,US,prompt_109,1,0,0
+answer_0223672,2026-10-03,Google AI Mode,US,prompt_111,0,0,0
+answer_0223674,2026-10-03,Google AI Mode,US,prompt_113,0,0,0
+answer_0223675,2026-10-03,Google AI Mode,US,prompt_114,1,0,0
+answer_0223677,2026-10-03,Google AI Mode,US,prompt_116,0,0,0
+answer_0223679,2026-10-03,Google AI Mode,US,prompt_120,0,0,0
+answer_0223759,2026-10-03,Google AI Mode,CA,prompt_113,1,0,1
+answer_0223760,2026-10-03,Google AI Mode,CA,prompt_114,0,0,0
+answer_0223762,2026-10-03,Google AI Mode,CA,prompt_117,0,0,0
+answer_0223856,2026-10-03,Microsoft Copilot,US,prompt_109,0,0,0
+answer_0223860,2026-10-03,Microsoft Copilot,US,prompt_117,0,0,0
+answer_0223862,2026-10-03,Microsoft Copilot,US,prompt_120,0,0,0
+answer_0223955,2026-10-03,Microsoft Copilot,CA,prompt_114,0,0,0
+answer_0223957,2026-10-03,Microsoft Copilot,CA,prompt_116,1,0,0
+answer_0223958,2026-10-03,Microsoft Copilot,CA,prompt_117,0,0,0
+answer_0223960,2026-10-03,Microsoft Copilot,CA,prompt_120,0,0,0
+answer_0224055,2026-10-03,Meta AI,US,prompt_109,0,0,0
+answer_0224056,2026-10-03,Meta AI,US,prompt_111,0,0,0
+answer_0224058,2026-10-03,Meta AI,US,prompt_114,0,0,0
+answer_0224060,2026-10-03,Meta AI,US,prompt_117,0,0,0
+answer_0224061,2026-10-03,Meta AI,US,prompt_120,0,0,0
+answer_0224140,2026-10-03,Meta AI,CA,prompt_109,0,0,1
+answer_0224143,2026-10-03,Meta AI,CA,prompt_116,1,0,0
+answer_0224144,2026-10-03,Meta AI,CA,prompt_117,0,0,0
+answer_0224252,2026-10-03,Grok,US,prompt_109,0,0,0
+answer_0224253,2026-10-03,Grok,US,prompt_110,1,0,0
+answer_0224255,2026-10-03,Grok,US,prompt_113,1,0,0
+answer_0224256,2026-10-03,Grok,US,prompt_114,0,0,0
+answer_0224258,2026-10-03,Grok,US,prompt_116,0,0,1
+answer_0224259,2026-10-03,Grok,US,prompt_117,1,0,1
+answer_0224261,2026-10-03,Grok,US,prompt_120,0,0,0
+answer_0224342,2026-10-03,Grok,CA,prompt_113,0,0,0
+answer_0224344,2026-10-03,Grok,CA,prompt_117,0,0,0
+answer_0224412,2026-10-04,ChatGPT,US,prompt_109,1,0,0
+answer_0224413,2026-10-04,ChatGPT,US,prompt_110,0,0,0
+answer_0224414,2026-10-04,ChatGPT,US,prompt_111,0,0,0
+answer_0224417,2026-10-04,ChatGPT,US,prompt_120,0,0,0
+answer_0224469,2026-10-04,ChatGPT,CA,prompt_110,0,0,0
+answer_0224472,2026-10-04,ChatGPT,CA,prompt_117,0,0,0
+answer_0224473,2026-10-04,ChatGPT,CA,prompt_120,0,0,0
+answer_0224541,2026-10-04,Google Gemini,US,prompt_110,1,0,0
+answer_0224542,2026-10-04,Google Gemini,US,prompt_111,1,1,0
+answer_0224544,2026-10-04,Google Gemini,US,prompt_113,1,0,0
+answer_0224545,2026-10-04,Google Gemini,US,prompt_116,1,0,0
+answer_0224546,2026-10-04,Google Gemini,US,prompt_117,0,0,0
+answer_0224601,2026-10-04,Google Gemini,CA,prompt_113,0,0,0
+answer_0224605,2026-10-04,Google Gemini,CA,prompt_120,0,0,0
+answer_0224706,2026-10-04,Perplexity,US,prompt_109,0,0,0
+answer_0224707,2026-10-04,Perplexity,US,prompt_110,0,0,0
+answer_0224708,2026-10-04,Perplexity,US,prompt_111,0,0,0
+answer_0224709,2026-10-04,Perplexity,US,prompt_114,0,0,0
+answer_0224711,2026-10-04,Perplexity,US,prompt_116,0,0,0
+answer_0224712,2026-10-04,Perplexity,US,prompt_117,0,0,0
+answer_0224714,2026-10-04,Perplexity,US,prompt_120,0,0,0
+answer_0224803,2026-10-04,Perplexity,CA,prompt_110,0,0,0
+answer_0224804,2026-10-04,Perplexity,CA,prompt_111,0,0,0
+answer_0224805,2026-10-04,Perplexity,CA,prompt_113,0,0,0
+answer_0224806,2026-10-04,Perplexity,CA,prompt_114,0,0,0
+answer_0224807,2026-10-04,Perplexity,CA,prompt_116,0,0,0
+answer_0224915,2026-10-04,Google AI Overviews,US,prompt_110,0,0,0
+answer_0224916,2026-10-04,Google AI Overviews,US,prompt_111,0,0,0
+answer_0224918,2026-10-04,Google AI Overviews,US,prompt_113,1,1,0
+answer_0224919,2026-10-04,Google AI Overviews,US,prompt_114,0,0,0
+answer_0224921,2026-10-04,Google AI Overviews,US,prompt_116,1,0,0
+answer_0224922,2026-10-04,Google AI Overviews,US,prompt_117,0,0,0
+answer_0224923,2026-10-04,Google AI Overviews,US,prompt_120,1,0,0
+answer_0225008,2026-10-04,Google AI Overviews,CA,prompt_109,0,0,0
+answer_0225010,2026-10-04,Google AI Overviews,CA,prompt_111,0,0,0
+answer_0225013,2026-10-04,Google AI Overviews,CA,prompt_117,0,0,0
+answer_0225015,2026-10-04,Google AI Overviews,CA,prompt_120,0,0,1
+answer_0225110,2026-10-04,Google AI Mode,US,prompt_110,0,0,0
+answer_0225111,2026-10-04,Google AI Mode,US,prompt_111,0,0,0
+answer_0225113,2026-10-04,Google AI Mode,US,prompt_113,1,0,0
+answer_0225114,2026-10-04,Google AI Mode,US,prompt_114,0,0,0
+answer_0225116,2026-10-04,Google AI Mode,US,prompt_116,0,0,0
+answer_0225117,2026-10-04,Google AI Mode,US,prompt_117,0,0,0
+answer_0225119,2026-10-04,Google AI Mode,US,prompt_120,0,0,0
+answer_0225194,2026-10-04,Google AI Mode,CA,prompt_109,0,0,0
+answer_0225195,2026-10-04,Google AI Mode,CA,prompt_111,0,0,0
+answer_0225197,2026-10-04,Google AI Mode,CA,prompt_113,0,0,0
+answer_0225198,2026-10-04,Google AI Mode,CA,prompt_114,1,0,0
+answer_0225199,2026-10-04,Google AI Mode,CA,prompt_116,0,0,0
+answer_0225201,2026-10-04,Google AI Mode,CA,prompt_120,0,0,0
+answer_0225299,2026-10-04,Microsoft Copilot,US,prompt_109,0,0,0
+answer_0225300,2026-10-04,Microsoft Copilot,US,prompt_110,0,0,0
+answer_0225301,2026-10-04,Microsoft Copilot,US,prompt_111,0,0,0
+answer_0225302,2026-10-04,Microsoft Copilot,US,prompt_113,0,0,0
+answer_0225303,2026-10-04,Microsoft Copilot,US,prompt_114,0,0,0
+answer_0225305,2026-10-04,Microsoft Copilot,US,prompt_116,1,0,0
+answer_0225307,2026-10-04,Microsoft Copilot,US,prompt_120,0,0,0
+answer_0225393,2026-10-04,Microsoft Copilot,CA,prompt_110,0,0,0
+answer_0225395,2026-10-04,Microsoft Copilot,CA,prompt_113,0,0,0
+answer_0225396,2026-10-04,Microsoft Copilot,CA,prompt_114,0,0,0
+answer_0225398,2026-10-04,Microsoft Copilot,CA,prompt_117,0,0,1
+answer_0225486,2026-10-04,Meta AI,US,prompt_110,1,0,0
+answer_0225487,2026-10-04,Meta AI,US,prompt_113,1,1,0
+answer_0225488,2026-10-04,Meta AI,US,prompt_114,0,0,0
+answer_0225558,2026-10-04,Meta AI,CA,prompt_111,0,0,1
+answer_0225560,2026-10-04,Meta AI,CA,prompt_114,0,0,0
+answer_0225561,2026-10-04,Meta AI,CA,prompt_117,0,0,0
+answer_0225673,2026-10-04,Grok,US,prompt_109,0,0,0
+answer_0225674,2026-10-04,Grok,US,prompt_110,0,0,0
+answer_0225675,2026-10-04,Grok,US,prompt_111,1,0,1
+answer_0225677,2026-10-04,Grok,US,prompt_113,0,0,0
+answer_0225678,2026-10-04,Grok,US,prompt_114,1,0,0
+answer_0225680,2026-10-04,Grok,US,prompt_116,0,0,0
+answer_0225681,2026-10-04,Grok,US,prompt_117,0,0,0
+answer_0225683,2026-10-04,Grok,US,prompt_120,0,0,0
+answer_0225773,2026-10-04,Grok,CA,prompt_113,1,0,0
+answer_0225774,2026-10-04,Grok,CA,prompt_116,0,0,0
+answer_0225847,2026-10-05,ChatGPT,US,prompt_110,0,0,0
+answer_0225849,2026-10-05,ChatGPT,US,prompt_113,0,0,0
+answer_0225851,2026-10-05,ChatGPT,US,prompt_120,0,0,0
+answer_0225906,2026-10-05,ChatGPT,CA,prompt_111,0,0,0
+answer_0225907,2026-10-05,ChatGPT,CA,prompt_113,1,0,0
+answer_0225908,2026-10-05,ChatGPT,CA,prompt_114,1,0,0
+answer_0225909,2026-10-05,ChatGPT,CA,prompt_116,1,0,0
+answer_0225971,2026-10-05,Google Gemini,US,prompt_109,0,0,0
+answer_0225972,2026-10-05,Google Gemini,US,prompt_110,1,0,0
+answer_0225974,2026-10-05,Google Gemini,US,prompt_114,0,0,0
+answer_0225975,2026-10-05,Google Gemini,US,prompt_116,1,0,1
+answer_0225977,2026-10-05,Google Gemini,US,prompt_120,1,0,1
+answer_0226031,2026-10-05,Google Gemini,CA,prompt_109,0,0,0
+answer_0226033,2026-10-05,Google Gemini,CA,prompt_116,1,0,0
+answer_0226034,2026-10-05,Google Gemini,CA,prompt_117,0,0,0
+answer_0226135,2026-10-05,Perplexity,US,prompt_109,0,0,0
+answer_0226136,2026-10-05,Perplexity,US,prompt_110,0,0,0
+answer_0226137,2026-10-05,Perplexity,US,prompt_111,0,0,0
+answer_0226139,2026-10-05,Perplexity,US,prompt_113,0,0,0
+answer_0226140,2026-10-05,Perplexity,US,prompt_114,0,0,0
+answer_0226142,2026-10-05,Perplexity,US,prompt_116,0,0,0
+answer_0226143,2026-10-05,Perplexity,US,prompt_117,0,0,0
+answer_0226145,2026-10-05,Perplexity,US,prompt_120,0,0,0
+answer_0226233,2026-10-05,Perplexity,CA,prompt_109,0,0,0
+answer_0226234,2026-10-05,Perplexity,CA,prompt_110,0,0,0
+answer_0226235,2026-10-05,Perplexity,CA,prompt_111,0,0,0
+answer_0226236,2026-10-05,Perplexity,CA,prompt_113,0,0,0
+answer_0226237,2026-10-05,Perplexity,CA,prompt_114,0,0,0
+answer_0226240,2026-10-05,Perplexity,CA,prompt_120,0,0,0
+answer_0226349,2026-10-05,Google AI Overviews,US,prompt_109,0,0,0
+answer_0226350,2026-10-05,Google AI Overviews,US,prompt_110,1,0,0
+answer_0226351,2026-10-05,Google AI Overviews,US,prompt_111,0,0,1
+answer_0226353,2026-10-05,Google AI Overviews,US,prompt_113,0,0,0
+answer_0226354,2026-10-05,Google AI Overviews,US,prompt_114,1,0,0
+answer_0226356,2026-10-05,Google AI Overviews,US,prompt_117,0,0,0
+answer_0226358,2026-10-05,Google AI Overviews,US,prompt_120,0,0,0
+answer_0226458,2026-10-05,Google AI Overviews,CA,prompt_109,0,0,1
+answer_0226459,2026-10-05,Google AI Overviews,CA,prompt_110,1,0,0
+answer_0226461,2026-10-05,Google AI Overviews,CA,prompt_113,0,0,1
+answer_0226462,2026-10-05,Google AI Overviews,CA,prompt_114,0,0,0
+answer_0226464,2026-10-05,Google AI Overviews,CA,prompt_116,0,0,0
+answer_0226570,2026-10-05,Google AI Mode,US,prompt_109,1,0,0
+answer_0226571,2026-10-05,Google AI Mode,US,prompt_110,1,0,0
+answer_0226572,2026-10-05,Google AI Mode,US,prompt_111,0,0,0
+answer_0226574,2026-10-05,Google AI Mode,US,prompt_113,0,0,0
+answer_0226578,2026-10-05,Google AI Mode,US,prompt_117,0,0,0
+answer_0226654,2026-10-05,Google AI Mode,CA,prompt_109,0,0,1
+answer_0226655,2026-10-05,Google AI Mode,CA,prompt_114,0,0,0
+answer_0226657,2026-10-05,Google AI Mode,CA,prompt_117,1,0,1
+answer_0226752,2026-10-05,Microsoft Copilot,US,prompt_109,0,0,0
+answer_0226753,2026-10-05,Microsoft Copilot,US,prompt_110,1,0,0
+answer_0226754,2026-10-05,Microsoft Copilot,US,prompt_111,0,0,0
+answer_0226756,2026-10-05,Microsoft Copilot,US,prompt_113,0,0,0
+answer_0226757,2026-10-05,Microsoft Copilot,US,prompt_114,1,0,0
+answer_0226759,2026-10-05,Microsoft Copilot,US,prompt_116,0,0,0
+answer_0226760,2026-10-05,Microsoft Copilot,US,prompt_117,1,1,0
+answer_0226852,2026-10-05,Microsoft Copilot,CA,prompt_109,0,0,0
+answer_0226853,2026-10-05,Microsoft Copilot,CA,prompt_110,0,0,0
+answer_0226855,2026-10-05,Microsoft Copilot,CA,prompt_113,0,0,1
+answer_0226856,2026-10-05,Microsoft Copilot,CA,prompt_116,1,0,0
+answer_0226857,2026-10-05,Microsoft Copilot,CA,prompt_120,0,0,0
+answer_0226940,2026-10-05,Meta AI,US,prompt_109,1,0,0
+answer_0226941,2026-10-05,Meta AI,US,prompt_110,0,0,0
+answer_0226943,2026-10-05,Meta AI,US,prompt_113,0,0,0
+answer_0226944,2026-10-05,Meta AI,US,prompt_114,0,0,0
+answer_0226945,2026-10-05,Meta AI,US,prompt_116,1,0,0
+answer_0226946,2026-10-05,Meta AI,US,prompt_117,0,0,0
+answer_0226948,2026-10-05,Meta AI,US,prompt_120,0,0,0
+answer_0227012,2026-10-05,Meta AI,CA,prompt_109,0,0,0
+answer_0227013,2026-10-05,Meta AI,CA,prompt_110,0,0,0
+answer_0227015,2026-10-05,Meta AI,CA,prompt_114,0,0,0
+answer_0227016,2026-10-05,Meta AI,CA,prompt_116,0,0,0
+answer_0227118,2026-10-05,Grok,US,prompt_109,1,0,0
+answer_0227119,2026-10-05,Grok,US,prompt_110,1,0,0
+answer_0227120,2026-10-05,Grok,US,prompt_111,1,0,0
+answer_0227122,2026-10-05,Grok,US,prompt_113,0,0,0
+answer_0227123,2026-10-05,Grok,US,prompt_114,1,0,0
+answer_0227125,2026-10-05,Grok,US,prompt_116,1,1,0
+answer_0227126,2026-10-05,Grok,US,prompt_117,0,0,0
+answer_0227128,2026-10-05,Grok,US,prompt_120,0,0,0
+answer_0227214,2026-10-05,Grok,CA,prompt_109,0,0,0
+answer_0227215,2026-10-05,Grok,CA,prompt_111,0,0,0
+answer_0227217,2026-10-05,Grok,CA,prompt_113,1,1,0
+answer_0227218,2026-10-05,Grok,CA,prompt_114,0,0,1
+answer_0227221,2026-10-05,Grok,CA,prompt_120,0,0,0
+answer_0227290,2026-10-06,ChatGPT,US,prompt_109,0,0,0
+answer_0227291,2026-10-06,ChatGPT,US,prompt_110,0,0,1
+answer_0227292,2026-10-06,ChatGPT,US,prompt_114,0,0,0
+answer_0227294,2026-10-06,ChatGPT,US,prompt_116,0,0,0
+answer_0227295,2026-10-06,ChatGPT,US,prompt_117,0,0,0
+answer_0227336,2026-10-06,ChatGPT,CA,prompt_110,1,0,0
+answer_0227337,2026-10-06,ChatGPT,CA,prompt_113,1,0,0
+answer_0227338,2026-10-06,ChatGPT,CA,prompt_114,1,0,0
+answer_0227339,2026-10-06,ChatGPT,CA,prompt_117,1,0,0
+answer_0227407,2026-10-06,Google Gemini,US,prompt_111,0,0,1
+answer_0227409,2026-10-06,Google Gemini,US,prompt_113,0,0,0
+answer_0227410,2026-10-06,Google Gemini,US,prompt_114,0,0,0
+answer_0227412,2026-10-06,Google Gemini,US,prompt_116,0,0,0
+answer_0227413,2026-10-06,Google Gemini,US,prompt_117,0,0,1
+answer_0227414,2026-10-06,Google Gemini,US,prompt_120,1,0,0
+answer_0227467,2026-10-06,Google Gemini,CA,prompt_109,1,0,0
+answer_0227468,2026-10-06,Google Gemini,CA,prompt_113,1,0,0
+answer_0227469,2026-10-06,Google Gemini,CA,prompt_114,1,0,0
+answer_0227576,2026-10-06,Perplexity,US,prompt_109,0,0,0
+answer_0227577,2026-10-06,Perplexity,US,prompt_110,0,0,0
+answer_0227578,2026-10-06,Perplexity,US,prompt_111,0,0,1
+answer_0227580,2026-10-06,Perplexity,US,prompt_113,0,0,0
+answer_0227581,2026-10-06,Perplexity,US,prompt_114,0,0,0
+answer_0227583,2026-10-06,Perplexity,US,prompt_116,1,0,1
+answer_0227584,2026-10-06,Perplexity,US,prompt_117,0,0,0
+answer_0227586,2026-10-06,Perplexity,US,prompt_120,0,0,0
+answer_0227675,2026-10-06,Perplexity,CA,prompt_109,0,0,0
+answer_0227676,2026-10-06,Perplexity,CA,prompt_110,0,0,0
+answer_0227679,2026-10-06,Perplexity,CA,prompt_113,0,0,0
+answer_0227680,2026-10-06,Perplexity,CA,prompt_114,1,0,0
+answer_0227681,2026-10-06,Perplexity,CA,prompt_116,0,0,0
+answer_0227682,2026-10-06,Perplexity,CA,prompt_117,0,0,0
+answer_0227789,2026-10-06,Google AI Overviews,US,prompt_109,0,0,0
+answer_0227790,2026-10-06,Google AI Overviews,US,prompt_110,1,0,0
+answer_0227791,2026-10-06,Google AI Overviews,US,prompt_111,1,1,0
+answer_0227793,2026-10-06,Google AI Overviews,US,prompt_113,0,0,1
+answer_0227794,2026-10-06,Google AI Overviews,US,prompt_114,0,0,0
+answer_0227796,2026-10-06,Google AI Overviews,US,prompt_116,0,0,0
+answer_0227797,2026-10-06,Google AI Overviews,US,prompt_117,0,0,0
+answer_0227799,2026-10-06,Google AI Overviews,US,prompt_120,0,0,0
+answer_0227893,2026-10-06,Google AI Overviews,CA,prompt_110,1,0,0
+answer_0227896,2026-10-06,Google AI Overviews,CA,prompt_114,0,0,0
+answer_0227898,2026-10-06,Google AI Overviews,CA,prompt_116,0,0,1
+answer_0227899,2026-10-06,Google AI Overviews,CA,prompt_117,1,1,0
+answer_0227901,2026-10-06,Google AI Overviews,CA,prompt_120,0,0,0
+answer_0227992,2026-10-06,Google AI Mode,US,prompt_109,1,0,0
+answer_0227993,2026-10-06,Google AI Mode,US,prompt_110,1,0,0
+answer_0227996,2026-10-06,Google AI Mode,US,prompt_116,1,0,0
+answer_0227998,2026-10-06,Google AI Mode,US,prompt_120,1,0,0
+answer_0228072,2026-10-06,Google AI Mode,CA,prompt_110,0,0,0
+answer_0228074,2026-10-06,Google AI Mode,CA,prompt_113,0,0,0
+answer_0228075,2026-10-06,Google AI Mode,CA,prompt_114,1,0,0
+answer_0228077,2026-10-06,Google AI Mode,CA,prompt_116,0,0,0
+answer_0228078,2026-10-06,Google AI Mode,CA,prompt_117,0,0,0
+answer_0228080,2026-10-06,Google AI Mode,CA,prompt_120,0,0,0
+answer_0228174,2026-10-06,Microsoft Copilot,US,prompt_110,0,0,0
+answer_0228175,2026-10-06,Microsoft Copilot,US,prompt_111,0,0,0
+answer_0228177,2026-10-06,Microsoft Copilot,US,prompt_113,0,0,0
+answer_0228178,2026-10-06,Microsoft Copilot,US,prompt_114,0,0,0
+answer_0228180,2026-10-06,Microsoft Copilot,US,prompt_116,0,0,0
+answer_0228182,2026-10-06,Microsoft Copilot,US,prompt_120,0,0,0
+answer_0228266,2026-10-06,Microsoft Copilot,CA,prompt_110,0,0,0
+answer_0228267,2026-10-06,Microsoft Copilot,CA,prompt_111,0,0,0
+answer_0228269,2026-10-06,Microsoft Copilot,CA,prompt_113,0,0,1
+answer_0228270,2026-10-06,Microsoft Copilot,CA,prompt_114,0,0,0
+answer_0228272,2026-10-06,Microsoft Copilot,CA,prompt_117,0,0,0
+answer_0228359,2026-10-06,Meta AI,US,prompt_109,0,0,0
+answer_0228360,2026-10-06,Meta AI,US,prompt_110,1,0,0
+answer_0228362,2026-10-06,Meta AI,US,prompt_113,1,0,0
+answer_0228363,2026-10-06,Meta AI,US,prompt_114,0,0,0
+answer_0228365,2026-10-06,Meta AI,US,prompt_116,0,0,0
+answer_0228367,2026-10-06,Meta AI,US,prompt_120,1,0,1
+answer_0228437,2026-10-06,Meta AI,CA,prompt_110,0,0,0
+answer_0228438,2026-10-06,Meta AI,CA,prompt_111,0,0,0
+answer_0228440,2026-10-06,Meta AI,CA,prompt_114,0,0,0
+answer_0228442,2026-10-06,Meta AI,CA,prompt_116,0,0,0
+answer_0228546,2026-10-06,Grok,US,prompt_109,1,0,0
+answer_0228547,2026-10-06,Grok,US,prompt_110,0,0,0
+answer_0228548,2026-10-06,Grok,US,prompt_111,1,0,0
+answer_0228550,2026-10-06,Grok,US,prompt_113,0,0,0
+answer_0228552,2026-10-06,Grok,US,prompt_116,0,0,0
+answer_0228553,2026-10-06,Grok,US,prompt_117,0,0,0
+answer_0228555,2026-10-06,Grok,US,prompt_120,0,0,0
+answer_0228637,2026-10-06,Grok,CA,prompt_110,1,0,0
+answer_0228638,2026-10-06,Grok,CA,prompt_111,1,0,0
+answer_0228640,2026-10-06,Grok,CA,prompt_113,0,0,0
+answer_0228641,2026-10-06,Grok,CA,prompt_114,1,0,1
+answer_0228643,2026-10-06,Grok,CA,prompt_120,0,0,0
+answer_0228711,2026-10-07,ChatGPT,US,prompt_109,1,0,0
+answer_0228712,2026-10-07,ChatGPT,US,prompt_113,0,0,0
+answer_0228714,2026-10-07,ChatGPT,US,prompt_120,1,0,0
+answer_0228759,2026-10-07,ChatGPT,CA,prompt_109,0,0,0
+answer_0228760,2026-10-07,ChatGPT,CA,prompt_111,1,0,0
+answer_0228761,2026-10-07,ChatGPT,CA,prompt_113,0,0,0
+answer_0228762,2026-10-07,ChatGPT,CA,prompt_114,0,0,0
+answer_0228763,2026-10-07,ChatGPT,CA,prompt_116,1,0,0
+answer_0228831,2026-10-07,Google Gemini,US,prompt_109,1,0,0
+answer_0228832,2026-10-07,Google Gemini,US,prompt_111,0,0,0
+answer_0228833,2026-10-07,Google Gemini,US,prompt_113,1,0,0
+answer_0228834,2026-10-07,Google Gemini,US,prompt_114,0,0,0
+answer_0228837,2026-10-07,Google Gemini,US,prompt_117,1,0,0
+answer_0228839,2026-10-07,Google Gemini,US,prompt_120,0,0,0
+answer_0228900,2026-10-07,Google Gemini,CA,prompt_109,0,0,0
+answer_0228901,2026-10-07,Google Gemini,CA,prompt_110,1,0,0
+answer_0228903,2026-10-07,Google Gemini,CA,prompt_116,0,0,0
+answer_0229013,2026-10-07,Perplexity,US,prompt_110,0,0,0
+answer_0229014,2026-10-07,Perplexity,US,prompt_111,0,0,0
+answer_0229016,2026-10-07,Perplexity,US,prompt_113,0,0,0
+answer_0229017,2026-10-07,Perplexity,US,prompt_114,0,0,0
+answer_0229019,2026-10-07,Perplexity,US,prompt_116,0,0,0
+answer_0229020,2026-10-07,Perplexity,US,prompt_117,0,0,0
+answer_0229022,2026-10-07,Perplexity,US,prompt_120,0,0,0
+answer_0229105,2026-10-07,Perplexity,CA,prompt_109,0,0,0
+answer_0229107,2026-10-07,Perplexity,CA,prompt_113,0,0,0
+answer_0229108,2026-10-07,Perplexity,CA,prompt_116,0,0,0
+answer_0229109,2026-10-07,Perplexity,CA,prompt_117,0,0,1
+answer_0229222,2026-10-07,Google AI Overviews,US,prompt_109,0,0,0
+answer_0229223,2026-10-07,Google AI Overviews,US,prompt_110,1,1,0
+answer_0229224,2026-10-07,Google AI Overviews,US,prompt_111,1,1,0
+answer_0229226,2026-10-07,Google AI Overviews,US,prompt_113,1,0,1
+answer_0229227,2026-10-07,Google AI Overviews,US,prompt_114,0,0,0
+answer_0229230,2026-10-07,Google AI Overviews,US,prompt_117,0,0,0
+answer_0229232,2026-10-07,Google AI Overviews,US,prompt_120,0,0,1
+answer_0229319,2026-10-07,Google AI Overviews,CA,prompt_109,1,0,1
+answer_0229320,2026-10-07,Google AI Overviews,CA,prompt_111,0,0,0
+answer_0229322,2026-10-07,Google AI Overviews,CA,prompt_117,0,0,0
+answer_0229324,2026-10-07,Google AI Overviews,CA,prompt_120,0,0,0
+answer_0229422,2026-10-07,Google AI Mode,US,prompt_109,1,0,0
+answer_0229423,2026-10-07,Google AI Mode,US,prompt_110,0,0,1
+answer_0229424,2026-10-07,Google AI Mode,US,prompt_111,0,0,0
+answer_0229426,2026-10-07,Google AI Mode,US,prompt_113,1,0,0
+answer_0229427,2026-10-07,Google AI Mode,US,prompt_114,0,0,0
+answer_0229429,2026-10-07,Google AI Mode,US,prompt_116,0,0,0
+answer_0229430,2026-10-07,Google AI Mode,US,prompt_117,0,0,0
+answer_0229431,2026-10-07,Google AI Mode,US,prompt_120,0,0,0
+answer_0229504,2026-10-07,Google AI Mode,CA,prompt_113,1,0,0
+answer_0229506,2026-10-07,Google AI Mode,CA,prompt_116,0,0,0
+answer_0229508,2026-10-07,Google AI Mode,CA,prompt_120,0,0,1
+answer_0229602,2026-10-07,Microsoft Copilot,US,prompt_109,0,0,0
+answer_0229603,2026-10-07,Microsoft Copilot,US,prompt_111,0,0,0
+answer_0229605,2026-10-07,Microsoft Copilot,US,prompt_113,0,0,0
+answer_0229606,2026-10-07,Microsoft Copilot,US,prompt_114,0,0,0
+answer_0229608,2026-10-07,Microsoft Copilot,US,prompt_116,0,0,0
+answer_0229609,2026-10-07,Microsoft Copilot,US,prompt_117,0,0,0
+answer_0229611,2026-10-07,Microsoft Copilot,US,prompt_120,0,0,0
+answer_0229688,2026-10-07,Microsoft Copilot,CA,prompt_109,0,0,0
+answer_0229689,2026-10-07,Microsoft Copilot,CA,prompt_110,1,0,0
+answer_0229691,2026-10-07,Microsoft Copilot,CA,prompt_114,0,0,0
+answer_0229693,2026-10-07,Microsoft Copilot,CA,prompt_116,0,0,1
+answer_0229788,2026-10-07,Meta AI,US,prompt_110,0,0,0
+answer_0229790,2026-10-07,Meta AI,US,prompt_113,0,0,0
+answer_0229793,2026-10-07,Meta AI,US,prompt_116,0,0,0
+answer_0229795,2026-10-07,Meta AI,US,prompt_120,0,0,0
+answer_0229864,2026-10-07,Meta AI,CA,prompt_110,0,0,0
+answer_0229865,2026-10-07,Meta AI,CA,prompt_111,0,0,0
+answer_0229867,2026-10-07,Meta AI,CA,prompt_113,1,0,0
+answer_0229976,2026-10-07,Grok,US,prompt_109,0,0,1
+answer_0229977,2026-10-07,Grok,US,prompt_110,0,0,0
+answer_0229978,2026-10-07,Grok,US,prompt_111,1,0,0
+answer_0229980,2026-10-07,Grok,US,prompt_113,0,0,0
+answer_0229981,2026-10-07,Grok,US,prompt_114,0,0,0
+answer_0229982,2026-10-07,Grok,US,prompt_116,1,0,0
+answer_0229983,2026-10-07,Grok,US,prompt_117,0,0,0
+answer_0230056,2026-10-07,Grok,CA,prompt_109,0,0,0
+answer_0230057,2026-10-07,Grok,CA,prompt_110,0,0,1
+answer_0230058,2026-10-07,Grok,CA,prompt_111,0,0,0
+answer_0230060,2026-10-07,Grok,CA,prompt_113,1,0,0
+answer_0230061,2026-10-07,Grok,CA,prompt_114,1,0,0
+answer_0230062,2026-10-07,Grok,CA,prompt_117,0,0,0
+answer_0230132,2026-10-08,ChatGPT,US,prompt_109,0,0,0
+answer_0230133,2026-10-08,ChatGPT,US,prompt_110,1,0,1
+answer_0230135,2026-10-08,ChatGPT,US,prompt_113,1,0,0
+answer_0230136,2026-10-08,ChatGPT,US,prompt_116,0,0,0
+answer_0230137,2026-10-08,ChatGPT,US,prompt_117,1,0,0
+answer_0230139,2026-10-08,ChatGPT,US,prompt_120,0,0,0
+answer_0230193,2026-10-08,ChatGPT,CA,prompt_110,1,0,0
+answer_0230195,2026-10-08,ChatGPT,CA,prompt_113,0,0,0
+answer_0230197,2026-10-08,ChatGPT,CA,prompt_120,0,0,0
+answer_0230262,2026-10-08,Google Gemini,US,prompt_109,1,0,0
+answer_0230263,2026-10-08,Google Gemini,US,prompt_110,1,0,0
+answer_0230264,2026-10-08,Google Gemini,US,prompt_111,1,0,0
+answer_0230265,2026-10-08,Google Gemini,US,prompt_114,1,0,0
+answer_0230267,2026-10-08,Google Gemini,US,prompt_117,0,0,0
+answer_0230325,2026-10-08,Google Gemini,CA,prompt_110,1,0,0
+answer_0230326,2026-10-08,Google Gemini,CA,prompt_117,0,0,0
+answer_0230434,2026-10-08,Perplexity,US,prompt_109,0,0,0
+answer_0230435,2026-10-08,Perplexity,US,prompt_110,1,0,0
+answer_0230436,2026-10-08,Perplexity,US,prompt_111,0,0,0
+answer_0230438,2026-10-08,Perplexity,US,prompt_113,0,0,0
+answer_0230439,2026-10-08,Perplexity,US,prompt_114,0,0,0
+answer_0230441,2026-10-08,Perplexity,US,prompt_116,0,0,0
+answer_0230443,2026-10-08,Perplexity,US,prompt_120,0,0,1
+answer_0230530,2026-10-08,Perplexity,CA,prompt_109,1,0,0
+answer_0230531,2026-10-08,Perplexity,CA,prompt_111,0,0,1
+answer_0230533,2026-10-08,Perplexity,CA,prompt_113,1,0,0
+answer_0230534,2026-10-08,Perplexity,CA,prompt_117,0,0,0
+answer_0230536,2026-10-08,Perplexity,CA,prompt_120,0,0,0
+answer_0230644,2026-10-08,Google AI Overviews,US,prompt_109,0,0,1
+answer_0230645,2026-10-08,Google AI Overviews,US,prompt_110,1,0,0
+answer_0230646,2026-10-08,Google AI Overviews,US,prompt_111,1,0,0
+answer_0230648,2026-10-08,Google AI Overviews,US,prompt_113,1,0,0
+answer_0230649,2026-10-08,Google AI Overviews,US,prompt_114,0,0,0
+answer_0230651,2026-10-08,Google AI Overviews,US,prompt_116,1,0,0
+answer_0230652,2026-10-08,Google AI Overviews,US,prompt_117,0,0,1
+answer_0230654,2026-10-08,Google AI Overviews,US,prompt_120,0,0,0
+answer_0230744,2026-10-08,Google AI Overviews,CA,prompt_109,0,0,0
+answer_0230745,2026-10-08,Google AI Overviews,CA,prompt_111,0,0,0
+answer_0230747,2026-10-08,Google AI Overviews,CA,prompt_114,0,0,0
+answer_0230749,2026-10-08,Google AI Overviews,CA,prompt_116,0,0,0
+answer_0230750,2026-10-08,Google AI Overviews,CA,prompt_117,0,0,0
+answer_0230834,2026-10-08,Google AI Mode,US,prompt_109,0,0,1
+answer_0230835,2026-10-08,Google AI Mode,US,prompt_111,0,0,0
+answer_0230837,2026-10-08,Google AI Mode,US,prompt_113,0,0,0
+answer_0230838,2026-10-08,Google AI Mode,US,prompt_114,0,0,0
+answer_0230840,2026-10-08,Google AI Mode,US,prompt_116,0,0,0
+answer_0230841,2026-10-08,Google AI Mode,US,prompt_117,1,0,0
+answer_0230843,2026-10-08,Google AI Mode,US,prompt_120,1,0,0
+answer_0230917,2026-10-08,Google AI Mode,CA,prompt_110,0,0,0
+answer_0230918,2026-10-08,Google AI Mode,CA,prompt_116,0,0,0
+answer_0230919,2026-10-08,Google AI Mode,CA,prompt_117,0,0,0
+answer_0230921,2026-10-08,Google AI Mode,CA,prompt_120,0,0,0
+answer_0231026,2026-10-08,Microsoft Copilot,US,prompt_109,0,0,1
+answer_0231027,2026-10-08,Microsoft Copilot,US,prompt_110,0,0,0
+answer_0231028,2026-10-08,Microsoft Copilot,US,prompt_111,1,0,0
+answer_0231030,2026-10-08,Microsoft Copilot,US,prompt_114,0,0,0
+answer_0231032,2026-10-08,Microsoft Copilot,US,prompt_116,1,0,0
+answer_0231033,2026-10-08,Microsoft Copilot,US,prompt_117,0,0,0
+answer_0231035,2026-10-08,Microsoft Copilot,US,prompt_120,0,0,0
+answer_0231106,2026-10-08,Microsoft Copilot,CA,prompt_110,1,0,0
+answer_0231107,2026-10-08,Microsoft Copilot,CA,prompt_111,0,0,0
+answer_0231194,2026-10-08,Meta AI,US,prompt_109,0,0,0
+answer_0231195,2026-10-08,Meta AI,US,prompt_110,0,0,0
+answer_0231196,2026-10-08,Meta AI,US,prompt_111,0,0,0
+answer_0231198,2026-10-08,Meta AI,US,prompt_113,1,1,0
+answer_0231199,2026-10-08,Meta AI,US,prompt_114,0,0,0
+answer_0231201,2026-10-08,Meta AI,US,prompt_116,0,0,1
+answer_0231202,2026-10-08,Meta AI,US,prompt_117,0,0,0
+answer_0231269,2026-10-08,Meta AI,CA,prompt_109,0,0,0
+answer_0231273,2026-10-08,Meta AI,CA,prompt_120,0,0,0
+answer_0231374,2026-10-08,Grok,US,prompt_109,0,0,0
+answer_0231375,2026-10-08,Grok,US,prompt_110,0,0,0
+answer_0231376,2026-10-08,Grok,US,prompt_111,0,0,0
+answer_0231378,2026-10-08,Grok,US,prompt_113,1,0,0
+answer_0231379,2026-10-08,Grok,US,prompt_114,1,1,0
+answer_0231381,2026-10-08,Grok,US,prompt_117,0,0,0
+answer_0231468,2026-10-08,Grok,CA,prompt_111,1,1,0
+answer_0231470,2026-10-08,Grok,CA,prompt_113,1,0,1
+answer_0231471,2026-10-08,Grok,CA,prompt_114,1,0,0
+answer_0231473,2026-10-08,Grok,CA,prompt_116,0,0,0
+answer_0231475,2026-10-08,Grok,CA,prompt_120,0,0,0
+answer_0231551,2026-10-09,ChatGPT,US,prompt_111,0,0,0
+answer_0231553,2026-10-09,ChatGPT,US,prompt_114,0,0,0
+answer_0231555,2026-10-09,ChatGPT,US,prompt_116,0,0,0
+answer_0231556,2026-10-09,ChatGPT,US,prompt_117,1,1,0
+answer_0231558,2026-10-09,ChatGPT,US,prompt_120,0,0,0
+answer_0231614,2026-10-09,ChatGPT,CA,prompt_110,1,0,0
+answer_0231615,2026-10-09,ChatGPT,CA,prompt_111,0,0,0
+answer_0231617,2026-10-09,ChatGPT,CA,prompt_113,1,0,0
+answer_0231618,2026-10-09,ChatGPT,CA,prompt_114,0,0,0
+answer_0231696,2026-10-09,Google Gemini,US,prompt_109,1,0,0
+answer_0231697,2026-10-09,Google Gemini,US,prompt_110,0,0,1
+answer_0231698,2026-10-09,Google Gemini,US,prompt_111,0,0,1
+answer_0231700,2026-10-09,Google Gemini,US,prompt_113,1,0,0
+answer_0231702,2026-10-09,Google Gemini,US,prompt_116,1,0,1
+answer_0231767,2026-10-09,Google Gemini,CA,prompt_111,0,0,0
+answer_0231769,2026-10-09,Google Gemini,CA,prompt_116,0,0,1
+answer_0231770,2026-10-09,Google Gemini,CA,prompt_117,0,0,0
+answer_0231874,2026-10-09,Perplexity,US,prompt_109,0,0,0
+answer_0231875,2026-10-09,Perplexity,US,prompt_110,0,0,1
+answer_0231877,2026-10-09,Perplexity,US,prompt_113,1,1,0
+answer_0231878,2026-10-09,Perplexity,US,prompt_114,0,0,0
+answer_0231880,2026-10-09,Perplexity,US,prompt_116,1,0,0
+answer_0231883,2026-10-09,Perplexity,US,prompt_120,0,0,0
+answer_0231972,2026-10-09,Perplexity,CA,prompt_109,0,0,0
+answer_0231973,2026-10-09,Perplexity,CA,prompt_110,0,0,0
+answer_0231974,2026-10-09,Perplexity,CA,prompt_113,0,0,0
+answer_0231975,2026-10-09,Perplexity,CA,prompt_114,0,0,0
+answer_0231976,2026-10-09,Perplexity,CA,prompt_116,0,0,0
+answer_0232088,2026-10-09,Google AI Overviews,US,prompt_109,0,0,0
+answer_0232089,2026-10-09,Google AI Overviews,US,prompt_110,1,0,0
+answer_0232090,2026-10-09,Google AI Overviews,US,prompt_111,1,0,0
+answer_0232091,2026-10-09,Google AI Overviews,US,prompt_113,0,0,0
+answer_0232092,2026-10-09,Google AI Overviews,US,prompt_114,0,0,0
+answer_0232094,2026-10-09,Google AI Overviews,US,prompt_116,0,0,1
+answer_0232095,2026-10-09,Google AI Overviews,US,prompt_117,0,0,0
+answer_0232097,2026-10-09,Google AI Overviews,US,prompt_120,0,0,0
+answer_0232184,2026-10-09,Google AI Overviews,CA,prompt_111,0,0,0
+answer_0232185,2026-10-09,Google AI Overviews,CA,prompt_113,0,0,0
+answer_0232278,2026-10-09,Google AI Mode,US,prompt_109,1,0,0
+answer_0232280,2026-10-09,Google AI Mode,US,prompt_113,0,0,0
+answer_0232281,2026-10-09,Google AI Mode,US,prompt_114,1,0,0
+answer_0232283,2026-10-09,Google AI Mode,US,prompt_117,0,0,0
+answer_0232285,2026-10-09,Google AI Mode,US,prompt_120,0,0,0
+answer_0232357,2026-10-09,Google AI Mode,CA,prompt_110,0,0,0
+answer_0232358,2026-10-09,Google AI Mode,CA,prompt_111,0,0,0
+answer_0232361,2026-10-09,Google AI Mode,CA,prompt_116,0,0,0
+answer_0232362,2026-10-09,Google AI Mode,CA,prompt_117,0,0,0
+answer_0232363,2026-10-09,Google AI Mode,CA,prompt_120,0,0,0
+answer_0232467,2026-10-09,Microsoft Copilot,US,prompt_110,1,1,0
+answer_0232468,2026-10-09,Microsoft Copilot,US,prompt_111,0,0,0
+answer_0232469,2026-10-09,Microsoft Copilot,US,prompt_113,1,0,0
+answer_0232470,2026-10-09,Microsoft Copilot,US,prompt_114,1,0,0
+answer_0232472,2026-10-09,Microsoft Copilot,US,prompt_116,0,0,0
+answer_0232473,2026-10-09,Microsoft Copilot,US,prompt_117,0,0,0
+answer_0232475,2026-10-09,Microsoft Copilot,US,prompt_120,0,0,0
+answer_0232556,2026-10-09,Microsoft Copilot,CA,prompt_111,0,0,0
+answer_0232557,2026-10-09,Microsoft Copilot,CA,prompt_117,0,0,0
+answer_0232558,2026-10-09,Microsoft Copilot,CA,prompt_120,0,0,0
+answer_0232651,2026-10-09,Meta AI,US,prompt_109,0,0,0
+answer_0232652,2026-10-09,Meta AI,US,prompt_110,0,0,0
+answer_0232653,2026-10-09,Meta AI,US,prompt_111,1,0,0
+answer_0232655,2026-10-09,Meta AI,US,prompt_113,0,0,1
+answer_0232656,2026-10-09,Meta AI,US,prompt_114,0,0,0
+answer_0232657,2026-10-09,Meta AI,US,prompt_116,0,0,0
+answer_0232659,2026-10-09,Meta AI,US,prompt_120,0,0,0
+answer_0232722,2026-10-09,Meta AI,CA,prompt_111,0,0,0
+answer_0232724,2026-10-09,Meta AI,CA,prompt_120,0,0,1
+answer_0232826,2026-10-09,Grok,US,prompt_109,0,0,0
+answer_0232827,2026-10-09,Grok,US,prompt_110,1,0,0
+answer_0232829,2026-10-09,Grok,US,prompt_113,1,0,0
+answer_0232831,2026-10-09,Grok,US,prompt_116,0,0,0
+answer_0232832,2026-10-09,Grok,US,prompt_117,0,0,0
+answer_0232834,2026-10-09,Grok,US,prompt_120,0,0,1
+answer_0232925,2026-10-09,Grok,CA,prompt_109,0,0,0
+answer_0232927,2026-10-09,Grok,CA,prompt_117,0,0,0
+answer_0232929,2026-10-09,Grok,CA,prompt_120,0,0,0
+answer_0233000,2026-10-10,ChatGPT,US,prompt_111,0,0,0
+answer_0233002,2026-10-10,ChatGPT,US,prompt_113,0,0,0
+answer_0233003,2026-10-10,ChatGPT,US,prompt_114,0,0,0
+answer_0233005,2026-10-10,ChatGPT,US,prompt_116,0,0,0
+answer_0233007,2026-10-10,ChatGPT,US,prompt_120,1,0,1
+answer_0233052,2026-10-10,ChatGPT,CA,prompt_111,0,0,0
+answer_0233053,2026-10-10,ChatGPT,CA,prompt_113,1,0,0
+answer_0233054,2026-10-10,ChatGPT,CA,prompt_114,1,0,1
+answer_0233055,2026-10-10,ChatGPT,CA,prompt_116,1,0,0
+answer_0233056,2026-10-10,ChatGPT,CA,prompt_117,1,0,1
+answer_0233057,2026-10-10,ChatGPT,CA,prompt_120,0,0,0
+answer_0233118,2026-10-10,Google Gemini,US,prompt_110,1,0,0
+answer_0233120,2026-10-10,Google Gemini,US,prompt_113,1,0,1
+answer_0233121,2026-10-10,Google Gemini,US,prompt_114,0,0,1
+answer_0233122,2026-10-10,Google Gemini,US,prompt_117,0,0,0
+answer_0233185,2026-10-10,Google Gemini,CA,prompt_109,0,0,0
+answer_0233186,2026-10-10,Google Gemini,CA,prompt_111,0,0,0
+answer_0233187,2026-10-10,Google Gemini,CA,prompt_113,0,0,0
+answer_0233295,2026-10-10,Perplexity,US,prompt_109,0,0,1
+answer_0233296,2026-10-10,Perplexity,US,prompt_110,0,0,0
+answer_0233297,2026-10-10,Perplexity,US,prompt_111,0,0,0
+answer_0233299,2026-10-10,Perplexity,US,prompt_113,0,0,0
+answer_0233300,2026-10-10,Perplexity,US,prompt_114,0,0,0
+answer_0233302,2026-10-10,Perplexity,US,prompt_116,0,0,1
+answer_0233303,2026-10-10,Perplexity,US,prompt_117,0,0,0
+answer_0233305,2026-10-10,Perplexity,US,prompt_120,0,0,1
+answer_0233397,2026-10-10,Perplexity,CA,prompt_109,0,0,0
+answer_0233398,2026-10-10,Perplexity,CA,prompt_110,1,0,0
+answer_0233400,2026-10-10,Perplexity,CA,prompt_114,0,0,0
+answer_0233402,2026-10-10,Perplexity,CA,prompt_117,0,0,1
+answer_0233404,2026-10-10,Perplexity,CA,prompt_120,0,0,1
+answer_0233516,2026-10-10,Google AI Overviews,US,prompt_109,0,0,0
+answer_0233517,2026-10-10,Google AI Overviews,US,prompt_110,0,0,0
+answer_0233518,2026-10-10,Google AI Overviews,US,prompt_111,0,0,0
+answer_0233520,2026-10-10,Google AI Overviews,US,prompt_113,0,0,0
+answer_0233521,2026-10-10,Google AI Overviews,US,prompt_114,1,1,0
+answer_0233523,2026-10-10,Google AI Overviews,US,prompt_117,0,0,0
+answer_0233525,2026-10-10,Google AI Overviews,US,prompt_120,0,0,0
+answer_0233607,2026-10-10,Google AI Overviews,CA,prompt_111,0,0,0
+answer_0233608,2026-10-10,Google AI Overviews,CA,prompt_116,0,0,1
+answer_0233610,2026-10-10,Google AI Overviews,CA,prompt_120,0,0,0
+answer_0233710,2026-10-10,Google AI Mode,US,prompt_109,0,0,0
+answer_0233711,2026-10-10,Google AI Mode,US,prompt_110,0,0,0
+answer_0233712,2026-10-10,Google AI Mode,US,prompt_111,1,0,0
+answer_0233714,2026-10-10,Google AI Mode,US,prompt_114,0,0,0
+answer_0233716,2026-10-10,Google AI Mode,US,prompt_116,1,0,0
+answer_0233717,2026-10-10,Google AI Mode,US,prompt_117,1,0,0
+answer_0233719,2026-10-10,Google AI Mode,US,prompt_120,0,0,0
+answer_0233786,2026-10-10,Google AI Mode,CA,prompt_110,0,0,0
+answer_0233788,2026-10-10,Google AI Mode,CA,prompt_113,0,0,1
+answer_0233790,2026-10-10,Google AI Mode,CA,prompt_116,0,0,0
+answer_0233890,2026-10-10,Microsoft Copilot,US,prompt_109,0,0,0
+answer_0233891,2026-10-10,Microsoft Copilot,US,prompt_110,1,0,0
+answer_0233892,2026-10-10,Microsoft Copilot,US,prompt_111,1,0,0
+answer_0233894,2026-10-10,Microsoft Copilot,US,prompt_113,0,0,0
+answer_0233895,2026-10-10,Microsoft Copilot,US,prompt_114,0,0,0
+answer_0233896,2026-10-10,Microsoft Copilot,US,prompt_116,0,0,0
+answer_0233897,2026-10-10,Microsoft Copilot,US,prompt_117,0,0,0
+answer_0233899,2026-10-10,Microsoft Copilot,US,prompt_120,0,0,0
+answer_0233986,2026-10-10,Microsoft Copilot,CA,prompt_110,0,0,0
+answer_0233988,2026-10-10,Microsoft Copilot,CA,prompt_113,1,0,0
+answer_0233989,2026-10-10,Microsoft Copilot,CA,prompt_114,0,0,0
+answer_0233990,2026-10-10,Microsoft Copilot,CA,prompt_116,0,0,0
+answer_0233991,2026-10-10,Microsoft Copilot,CA,prompt_117,0,0,0
+answer_0233993,2026-10-10,Microsoft Copilot,CA,prompt_120,0,0,0
+answer_0234087,2026-10-10,Meta AI,US,prompt_110,1,0,0
+answer_0234088,2026-10-10,Meta AI,US,prompt_111,0,0,0
+answer_0234090,2026-10-10,Meta AI,US,prompt_114,0,0,0
+answer_0234091,2026-10-10,Meta AI,US,prompt_116,1,0,0
+answer_0234092,2026-10-10,Meta AI,US,prompt_117,0,0,0
+answer_0234093,2026-10-10,Meta AI,US,prompt_120,0,0,0
+answer_0234153,2026-10-10,Meta AI,CA,prompt_109,0,0,0
+answer_0234154,2026-10-10,Meta AI,CA,prompt_110,0,0,0
+answer_0234155,2026-10-10,Meta AI,CA,prompt_111,0,0,0
+answer_0234158,2026-10-10,Meta AI,CA,prompt_117,0,0,0
+answer_0234267,2026-10-10,Grok,US,prompt_109,0,0,1
+answer_0234268,2026-10-10,Grok,US,prompt_110,1,0,0
+answer_0234269,2026-10-10,Grok,US,prompt_111,0,0,0
+answer_0234271,2026-10-10,Grok,US,prompt_113,1,0,0
+answer_0234274,2026-10-10,Grok,US,prompt_116,1,0,0
+answer_0234275,2026-10-10,Grok,US,prompt_117,0,0,0
+answer_0234277,2026-10-10,Grok,US,prompt_120,0,0,0
+answer_0234368,2026-10-10,Grok,CA,prompt_109,0,0,0
+answer_0234370,2026-10-10,Grok,CA,prompt_114,0,0,0
+answer_0234372,2026-10-10,Grok,CA,prompt_116,0,0,0
+answer_0234436,2026-10-11,ChatGPT,US,prompt_109,0,0,0
+answer_0234438,2026-10-11,ChatGPT,US,prompt_116,0,0,0
+answer_0234439,2026-10-11,ChatGPT,US,prompt_117,1,0,0
+answer_0234441,2026-10-11,ChatGPT,US,prompt_120,1,0,0
+answer_0234495,2026-10-11,ChatGPT,CA,prompt_111,0,0,0
+answer_0234496,2026-10-11,ChatGPT,CA,prompt_113,0,0,0
+answer_0234497,2026-10-11,ChatGPT,CA,prompt_116,1,1,0
+answer_0234498,2026-10-11,ChatGPT,CA,prompt_117,1,0,0
+answer_0234556,2026-10-11,Google Gemini,US,prompt_109,0,0,0
+answer_0234557,2026-10-11,Google Gemini,US,prompt_110,1,1,0
+answer_0234558,2026-10-11,Google Gemini,US,prompt_114,1,0,0
+answer_0234560,2026-10-11,Google Gemini,US,prompt_116,0,0,0
+answer_0234561,2026-10-11,Google Gemini,US,prompt_117,0,0,0
+answer_0234563,2026-10-11,Google Gemini,US,prompt_120,0,0,0
+answer_0234617,2026-10-11,Google Gemini,CA,prompt_110,0,0,0
+answer_0234618,2026-10-11,Google Gemini,CA,prompt_113,1,0,0
+answer_0234619,2026-10-11,Google Gemini,CA,prompt_114,0,0,1
+answer_0234620,2026-10-11,Google Gemini,CA,prompt_116,0,0,0
+answer_0234724,2026-10-11,Perplexity,US,prompt_109,0,0,0
+answer_0234725,2026-10-11,Perplexity,US,prompt_110,0,0,0
+answer_0234726,2026-10-11,Perplexity,US,prompt_111,0,0,0
+answer_0234728,2026-10-11,Perplexity,US,prompt_113,0,0,0
+answer_0234729,2026-10-11,Perplexity,US,prompt_114,0,0,0
+answer_0234731,2026-10-11,Perplexity,US,prompt_116,0,0,0
+answer_0234732,2026-10-11,Perplexity,US,prompt_117,0,0,0
+answer_0234734,2026-10-11,Perplexity,US,prompt_120,0,0,0
+answer_0234826,2026-10-11,Perplexity,CA,prompt_109,0,0,1
+answer_0234827,2026-10-11,Perplexity,CA,prompt_110,0,0,0
+answer_0234829,2026-10-11,Perplexity,CA,prompt_113,1,0,0
+answer_0234830,2026-10-11,Perplexity,CA,prompt_114,0,0,0
+answer_0234831,2026-10-11,Perplexity,CA,prompt_117,0,0,1
+answer_0234940,2026-10-11,Google AI Overviews,US,prompt_109,0,0,0
+answer_0234941,2026-10-11,Google AI Overviews,US,prompt_110,0,0,0
+answer_0234942,2026-10-11,Google AI Overviews,US,prompt_111,0,0,0
+answer_0234944,2026-10-11,Google AI Overviews,US,prompt_113,0,0,1
+answer_0234945,2026-10-11,Google AI Overviews,US,prompt_114,1,0,0
+answer_0234947,2026-10-11,Google AI Overviews,US,prompt_116,0,0,1
+answer_0234948,2026-10-11,Google AI Overviews,US,prompt_117,0,0,0
+answer_0234950,2026-10-11,Google AI Overviews,US,prompt_120,0,0,0
+answer_0235036,2026-10-11,Google AI Overviews,CA,prompt_110,1,0,0
+answer_0235037,2026-10-11,Google AI Overviews,CA,prompt_111,0,0,0
+answer_0235039,2026-10-11,Google AI Overviews,CA,prompt_113,0,0,0
+answer_0235040,2026-10-11,Google AI Overviews,CA,prompt_114,0,0,0
+answer_0235042,2026-10-11,Google AI Overviews,CA,prompt_116,0,0,0
+answer_0235145,2026-10-11,Google AI Mode,US,prompt_109,0,0,1
+answer_0235146,2026-10-11,Google AI Mode,US,prompt_110,0,0,0
+answer_0235147,2026-10-11,Google AI Mode,US,prompt_111,0,0,0
+answer_0235149,2026-10-11,Google AI Mode,US,prompt_114,0,0,0
+answer_0235151,2026-10-11,Google AI Mode,US,prompt_116,0,0,1
+answer_0235152,2026-10-11,Google AI Mode,US,prompt_117,0,0,0
+answer_0235223,2026-10-11,Google AI Mode,CA,prompt_109,0,0,0
+answer_0235224,2026-10-11,Google AI Mode,CA,prompt_110,1,0,0
+answer_0235226,2026-10-11,Google AI Mode,CA,prompt_113,0,0,0
+answer_0235227,2026-10-11,Google AI Mode,CA,prompt_114,0,0,0
+answer_0235229,2026-10-11,Google AI Mode,CA,prompt_120,0,0,1
+answer_0235328,2026-10-11,Microsoft Copilot,US,prompt_109,0,0,0
+answer_0235329,2026-10-11,Microsoft Copilot,US,prompt_110,0,0,0
+answer_0235330,2026-10-11,Microsoft Copilot,US,prompt_111,0,0,1
+answer_0235332,2026-10-11,Microsoft Copilot,US,prompt_113,0,0,0
+answer_0235333,2026-10-11,Microsoft Copilot,US,prompt_114,0,0,1
+answer_0235335,2026-10-11,Microsoft Copilot,US,prompt_116,0,0,0
+answer_0235336,2026-10-11,Microsoft Copilot,US,prompt_117,0,0,0
+answer_0235338,2026-10-11,Microsoft Copilot,US,prompt_120,0,0,1
+answer_0235413,2026-10-11,Microsoft Copilot,CA,prompt_110,1,0,0
+answer_0235414,2026-10-11,Microsoft Copilot,CA,prompt_113,0,0,0
+answer_0235415,2026-10-11,Microsoft Copilot,CA,prompt_114,0,0,1
+answer_0235498,2026-10-11,Meta AI,US,prompt_109,0,0,0
+answer_0235499,2026-10-11,Meta AI,US,prompt_110,0,0,0
+answer_0235500,2026-10-11,Meta AI,US,prompt_111,0,0,0
+answer_0235502,2026-10-11,Meta AI,US,prompt_113,0,0,0
+answer_0235503,2026-10-11,Meta AI,US,prompt_114,0,0,0
+answer_0235505,2026-10-11,Meta AI,US,prompt_117,0,0,0
+answer_0235507,2026-10-11,Meta AI,US,prompt_120,0,0,0
+answer_0235581,2026-10-11,Meta AI,CA,prompt_109,1,0,0
+answer_0235582,2026-10-11,Meta AI,CA,prompt_111,0,0,0
+answer_0235584,2026-10-11,Meta AI,CA,prompt_114,0,0,0
+answer_0235586,2026-10-11,Meta AI,CA,prompt_120,0,0,0
+answer_0235695,2026-10-11,Grok,US,prompt_109,0,0,1
+answer_0235696,2026-10-11,Grok,US,prompt_110,0,0,0
+answer_0235697,2026-10-11,Grok,US,prompt_111,0,0,0
+answer_0235698,2026-10-11,Grok,US,prompt_113,0,0,0
+answer_0235699,2026-10-11,Grok,US,prompt_114,0,0,0
+answer_0235701,2026-10-11,Grok,US,prompt_116,0,0,0
+answer_0235702,2026-10-11,Grok,US,prompt_117,0,0,0
+answer_0235704,2026-10-11,Grok,US,prompt_120,0,0,0
+answer_0235786,2026-10-11,Grok,CA,prompt_110,0,0,0
+answer_0235787,2026-10-11,Grok,CA,prompt_111,0,0,0
+answer_0235788,2026-10-11,Grok,CA,prompt_113,0,0,0
+answer_0235790,2026-10-11,Grok,CA,prompt_116,0,0,0
+answer_0235791,2026-10-11,Grok,CA,prompt_117,0,0,0
+answer_0235793,2026-10-11,Grok,CA,prompt_120,1,0,0
+answer_0235859,2026-10-12,ChatGPT,US,prompt_110,0,0,0
+answer_0235860,2026-10-12,ChatGPT,US,prompt_111,0,0,0
+answer_0235861,2026-10-12,ChatGPT,US,prompt_116,0,0,0
+answer_0235862,2026-10-12,ChatGPT,US,prompt_120,0,0,0
+answer_0235920,2026-10-12,ChatGPT,CA,prompt_111,1,0,1
+answer_0235921,2026-10-12,ChatGPT,CA,prompt_114,0,0,0
+answer_0235922,2026-10-12,ChatGPT,CA,prompt_116,1,0,0
+answer_0235924,2026-10-12,ChatGPT,CA,prompt_120,1,0,1
+answer_0235992,2026-10-12,Google Gemini,US,prompt_109,0,0,1
+answer_0235993,2026-10-12,Google Gemini,US,prompt_111,0,0,0
+answer_0235994,2026-10-12,Google Gemini,US,prompt_113,1,0,0
+answer_0235997,2026-10-12,Google Gemini,US,prompt_120,0,0,0
+answer_0236056,2026-10-12,Google Gemini,CA,prompt_110,1,0,0
+answer_0236057,2026-10-12,Google Gemini,CA,prompt_111,0,0,0
+answer_0236059,2026-10-12,Google Gemini,CA,prompt_113,1,1,0
+answer_0236060,2026-10-12,Google Gemini,CA,prompt_114,0,0,0
+answer_0236061,2026-10-12,Google Gemini,CA,prompt_117,0,0,0
+answer_0236166,2026-10-12,Perplexity,US,prompt_109,0,0,0
+answer_0236167,2026-10-12,Perplexity,US,prompt_110,0,0,0
+answer_0236168,2026-10-12,Perplexity,US,prompt_111,0,0,0
+answer_0236170,2026-10-12,Perplexity,US,prompt_113,0,0,0
+answer_0236173,2026-10-12,Perplexity,US,prompt_116,0,0,0
+answer_0236174,2026-10-12,Perplexity,US,prompt_117,0,0,0
+answer_0236176,2026-10-12,Perplexity,US,prompt_120,0,0,0
+answer_0236264,2026-10-12,Perplexity,CA,prompt_111,0,0,0
+answer_0236265,2026-10-12,Perplexity,CA,prompt_113,0,0,0
+answer_0236266,2026-10-12,Perplexity,CA,prompt_114,0,0,0
+answer_0236267,2026-10-12,Perplexity,CA,prompt_116,0,0,1
+answer_0236268,2026-10-12,Perplexity,CA,prompt_117,0,0,0
+answer_0236378,2026-10-12,Google AI Overviews,US,prompt_109,0,0,0
+answer_0236379,2026-10-12,Google AI Overviews,US,prompt_110,0,0,0
+answer_0236381,2026-10-12,Google AI Overviews,US,prompt_113,0,0,0
+answer_0236382,2026-10-12,Google AI Overviews,US,prompt_114,0,0,0
+answer_0236471,2026-10-12,Google AI Overviews,CA,prompt_109,0,0,0
+answer_0236472,2026-10-12,Google AI Overviews,CA,prompt_110,0,0,0
+answer_0236473,2026-10-12,Google AI Overviews,CA,prompt_113,1,0,0
+answer_0236475,2026-10-12,Google AI Overviews,CA,prompt_116,0,0,1
+answer_0236476,2026-10-12,Google AI Overviews,CA,prompt_117,0,0,0
+answer_0236477,2026-10-12,Google AI Overviews,CA,prompt_120,0,0,0
+answer_0236572,2026-10-12,Google AI Mode,US,prompt_109,0,0,0
+answer_0236573,2026-10-12,Google AI Mode,US,prompt_110,0,0,0
+answer_0236575,2026-10-12,Google AI Mode,US,prompt_113,0,0,1
+answer_0236576,2026-10-12,Google AI Mode,US,prompt_114,1,0,0
+answer_0236578,2026-10-12,Google AI Mode,US,prompt_117,1,0,0
+answer_0236580,2026-10-12,Google AI Mode,US,prompt_120,0,0,0
+answer_0236662,2026-10-12,Google AI Mode,CA,prompt_109,0,0,0
+answer_0236663,2026-10-12,Google AI Mode,CA,prompt_110,1,0,1
+answer_0236664,2026-10-12,Google AI Mode,CA,prompt_111,0,0,0
+answer_0236667,2026-10-12,Google AI Mode,CA,prompt_116,0,0,0
+answer_0236668,2026-10-12,Google AI Mode,CA,prompt_117,1,0,0
+answer_0236670,2026-10-12,Google AI Mode,CA,prompt_120,0,0,1
+answer_0236771,2026-10-12,Microsoft Copilot,US,prompt_110,0,0,0
+answer_0236772,2026-10-12,Microsoft Copilot,US,prompt_111,0,0,0
+answer_0236774,2026-10-12,Microsoft Copilot,US,prompt_113,0,0,0
+answer_0236775,2026-10-12,Microsoft Copilot,US,prompt_114,0,0,0
+answer_0236778,2026-10-12,Microsoft Copilot,US,prompt_120,0,0,0
+answer_0236863,2026-10-12,Microsoft Copilot,CA,prompt_114,1,0,1
+answer_0236865,2026-10-12,Microsoft Copilot,CA,prompt_116,0,0,0
+answer_0236866,2026-10-12,Microsoft Copilot,CA,prompt_117,1,0,0
+answer_0236868,2026-10-12,Microsoft Copilot,CA,prompt_120,0,0,0
+answer_0236953,2026-10-12,Meta AI,US,prompt_110,1,0,1
+answer_0236954,2026-10-12,Meta AI,US,prompt_111,0,0,1
+answer_0236956,2026-10-12,Meta AI,US,prompt_113,1,0,0
+answer_0236958,2026-10-12,Meta AI,US,prompt_116,0,0,0
+answer_0237032,2026-10-12,Meta AI,CA,prompt_110,0,0,0
+answer_0237034,2026-10-12,Meta AI,CA,prompt_113,0,0,0
+answer_0237035,2026-10-12,Meta AI,CA,prompt_117,1,0,0
+answer_0237036,2026-10-12,Meta AI,CA,prompt_120,0,0,0
+answer_0237133,2026-10-12,Grok,US,prompt_109,1,0,1
+answer_0237134,2026-10-12,Grok,US,prompt_110,0,0,0
+answer_0237135,2026-10-12,Grok,US,prompt_111,0,0,0
+answer_0237137,2026-10-12,Grok,US,prompt_113,0,0,0
+answer_0237138,2026-10-12,Grok,US,prompt_114,1,0,0
+answer_0237140,2026-10-12,Grok,US,prompt_116,0,0,0
+answer_0237141,2026-10-12,Grok,US,prompt_117,1,0,1
+answer_0237143,2026-10-12,Grok,US,prompt_120,0,0,0
+answer_0237225,2026-10-12,Grok,CA,prompt_109,1,0,0
+answer_0237227,2026-10-12,Grok,CA,prompt_114,0,0,0
+answer_0237228,2026-10-12,Grok,CA,prompt_117,0,0,0
+answer_0237300,2026-10-13,ChatGPT,US,prompt_109,0,0,0
+answer_0237301,2026-10-13,ChatGPT,US,prompt_110,0,0,0
+answer_0237303,2026-10-13,ChatGPT,US,prompt_113,0,0,0
+answer_0237304,2026-10-13,ChatGPT,US,prompt_114,0,0,0
+answer_0237305,2026-10-13,ChatGPT,US,prompt_120,1,0,0
+answer_0237359,2026-10-13,ChatGPT,CA,prompt_116,1,0,1
+answer_0237360,2026-10-13,ChatGPT,CA,prompt_117,0,0,0
+answer_0237361,2026-10-13,ChatGPT,CA,prompt_120,0,0,0
+answer_0237424,2026-10-13,Google Gemini,US,prompt_109,1,0,0
+answer_0237425,2026-10-13,Google Gemini,US,prompt_110,1,0,0
+answer_0237426,2026-10-13,Google Gemini,US,prompt_111,0,0,0
+answer_0237427,2026-10-13,Google Gemini,US,prompt_113,0,0,0
+answer_0237428,2026-10-13,Google Gemini,US,prompt_114,1,0,0
+answer_0237430,2026-10-13,Google Gemini,US,prompt_116,1,0,0
+answer_0237431,2026-10-13,Google Gemini,US,prompt_117,0,0,0
+answer_0237432,2026-10-13,Google Gemini,US,prompt_120,1,0,0
+answer_0237494,2026-10-13,Google Gemini,CA,prompt_110,1,0,0
+answer_0237495,2026-10-13,Google Gemini,CA,prompt_111,0,0,0
+answer_0237496,2026-10-13,Google Gemini,CA,prompt_114,1,0,0
+answer_0237497,2026-10-13,Google Gemini,CA,prompt_117,1,0,0
+answer_0237599,2026-10-13,Perplexity,US,prompt_109,0,0,0
+answer_0237600,2026-10-13,Perplexity,US,prompt_110,0,0,1
+answer_0237601,2026-10-13,Perplexity,US,prompt_111,0,0,0
+answer_0237603,2026-10-13,Perplexity,US,prompt_113,0,0,0
+answer_0237604,2026-10-13,Perplexity,US,prompt_114,0,0,0
+answer_0237606,2026-10-13,Perplexity,US,prompt_116,0,0,0
+answer_0237607,2026-10-13,Perplexity,US,prompt_117,0,0,0
+answer_0237609,2026-10-13,Perplexity,US,prompt_120,0,0,0
+answer_0237690,2026-10-13,Perplexity,CA,prompt_109,0,0,0
+answer_0237691,2026-10-13,Perplexity,CA,prompt_111,0,0,0
+answer_0237693,2026-10-13,Perplexity,CA,prompt_114,0,0,0
+answer_0237695,2026-10-13,Perplexity,CA,prompt_116,0,0,0
+answer_0237696,2026-10-13,Perplexity,CA,prompt_117,0,0,0
+answer_0237697,2026-10-13,Perplexity,CA,prompt_120,0,0,0
+answer_0237811,2026-10-13,Google AI Overviews,US,prompt_109,0,0,1
+answer_0237812,2026-10-13,Google AI Overviews,US,prompt_110,0,0,0
+answer_0237813,2026-10-13,Google AI Overviews,US,prompt_111,0,0,0
+answer_0237815,2026-10-13,Google AI Overviews,US,prompt_113,1,0,0
+answer_0237816,2026-10-13,Google AI Overviews,US,prompt_114,0,0,0
+answer_0237818,2026-10-13,Google AI Overviews,US,prompt_116,0,0,0
+answer_0237820,2026-10-13,Google AI Overviews,US,prompt_120,0,0,0
+answer_0237902,2026-10-13,Google AI Overviews,CA,prompt_110,0,0,0
+answer_0237903,2026-10-13,Google AI Overviews,CA,prompt_111,0,0,0
+answer_0237905,2026-10-13,Google AI Overviews,CA,prompt_113,0,0,0
+answer_0237906,2026-10-13,Google AI Overviews,CA,prompt_114,0,0,0
+answer_0237908,2026-10-13,Google AI Overviews,CA,prompt_120,0,0,0
+answer_0237998,2026-10-13,Google AI Mode,US,prompt_109,0,0,0
+answer_0237999,2026-10-13,Google AI Mode,US,prompt_110,0,0,0
+answer_0238000,2026-10-13,Google AI Mode,US,prompt_111,0,0,0
+answer_0238002,2026-10-13,Google AI Mode,US,prompt_113,0,0,0
+answer_0238003,2026-10-13,Google AI Mode,US,prompt_114,1,0,1
+answer_0238005,2026-10-13,Google AI Mode,US,prompt_116,0,0,1
+answer_0238007,2026-10-13,Google AI Mode,US,prompt_120,0,0,0
+answer_0238083,2026-10-13,Google AI Mode,CA,prompt_109,1,0,0
+answer_0238084,2026-10-13,Google AI Mode,CA,prompt_110,0,0,0
+answer_0238085,2026-10-13,Google AI Mode,CA,prompt_111,0,0,0
+answer_0238086,2026-10-13,Google AI Mode,CA,prompt_113,0,0,0
+answer_0238087,2026-10-13,Google AI Mode,CA,prompt_117,0,0,0
+answer_0238179,2026-10-13,Microsoft Copilot,US,prompt_109,0,0,0
+answer_0238180,2026-10-13,Microsoft Copilot,US,prompt_110,1,0,1
+answer_0238181,2026-10-13,Microsoft Copilot,US,prompt_111,0,0,0
+answer_0238183,2026-10-13,Microsoft Copilot,US,prompt_113,0,0,0
+answer_0238184,2026-10-13,Microsoft Copilot,US,prompt_114,0,0,0
+answer_0238186,2026-10-13,Microsoft Copilot,US,prompt_116,0,0,0
+answer_0238187,2026-10-13,Microsoft Copilot,US,prompt_117,0,0,0
+answer_0238188,2026-10-13,Microsoft Copilot,US,prompt_120,0,0,0
+answer_0238268,2026-10-13,Microsoft Copilot,CA,prompt_109,0,0,0
+answer_0238269,2026-10-13,Microsoft Copilot,CA,prompt_111,0,0,0
+answer_0238271,2026-10-13,Microsoft Copilot,CA,prompt_117,0,0,0
+answer_0238272,2026-10-13,Microsoft Copilot,CA,prompt_120,0,0,0
+answer_0238360,2026-10-13,Meta AI,US,prompt_109,0,0,0
+answer_0238361,2026-10-13,Meta AI,US,prompt_110,1,0,0
+answer_0238363,2026-10-13,Meta AI,US,prompt_113,1,0,0
+answer_0238364,2026-10-13,Meta AI,US,prompt_114,0,0,0
+answer_0238366,2026-10-13,Meta AI,US,prompt_116,0,0,0
+answer_0238367,2026-10-13,Meta AI,US,prompt_120,1,0,0
+answer_0238447,2026-10-13,Meta AI,CA,prompt_111,0,0,0
+answer_0238448,2026-10-13,Meta AI,CA,prompt_117,0,0,0
+answer_0238551,2026-10-13,Grok,US,prompt_109,0,0,0
+answer_0238552,2026-10-13,Grok,US,prompt_110,0,0,0
+answer_0238553,2026-10-13,Grok,US,prompt_111,0,0,0
+answer_0238554,2026-10-13,Grok,US,prompt_113,0,0,0
+answer_0238555,2026-10-13,Grok,US,prompt_114,1,0,0
+answer_0238557,2026-10-13,Grok,US,prompt_116,0,0,0
+answer_0238558,2026-10-13,Grok,US,prompt_117,0,0,0
+answer_0238560,2026-10-13,Grok,US,prompt_120,0,0,0
+answer_0238641,2026-10-13,Grok,CA,prompt_109,0,0,0
+answer_0238642,2026-10-13,Grok,CA,prompt_110,0,0,1
+answer_0238643,2026-10-13,Grok,CA,prompt_111,0,0,0
+answer_0238644,2026-10-13,Grok,CA,prompt_114,0,0,0
+answer_0238646,2026-10-13,Grok,CA,prompt_117,0,0,0
+answer_0238647,2026-10-13,Grok,CA,prompt_120,0,0,0
+answer_0238714,2026-10-14,ChatGPT,US,prompt_109,0,0,0
+answer_0238715,2026-10-14,ChatGPT,US,prompt_110,1,0,0
+answer_0238716,2026-10-14,ChatGPT,US,prompt_113,1,0,0
+answer_0238717,2026-10-14,ChatGPT,US,prompt_116,1,0,0
+answer_0238718,2026-10-14,ChatGPT,US,prompt_117,0,0,0
+answer_0238768,2026-10-14,ChatGPT,CA,prompt_111,0,0,0
+answer_0238770,2026-10-14,ChatGPT,CA,prompt_114,0,0,0
+answer_0238771,2026-10-14,ChatGPT,CA,prompt_116,1,0,0
+answer_0238837,2026-10-14,Google Gemini,US,prompt_109,0,0,0
+answer_0238838,2026-10-14,Google Gemini,US,prompt_110,1,0,0
+answer_0238839,2026-10-14,Google Gemini,US,prompt_111,1,0,0
+answer_0238841,2026-10-14,Google Gemini,US,prompt_113,1,0,0
+answer_0238842,2026-10-14,Google Gemini,US,prompt_114,0,0,0
+answer_0238844,2026-10-14,Google Gemini,US,prompt_116,1,0,0
+answer_0238845,2026-10-14,Google Gemini,US,prompt_117,1,0,0
+answer_0238847,2026-10-14,Google Gemini,US,prompt_120,1,0,1
+answer_0238905,2026-10-14,Google Gemini,CA,prompt_109,1,0,0
+answer_0238906,2026-10-14,Google Gemini,CA,prompt_113,1,0,0
+answer_0238908,2026-10-14,Google Gemini,CA,prompt_116,0,0,0
+answer_0239016,2026-10-14,Perplexity,US,prompt_109,0,0,1
+answer_0239017,2026-10-14,Perplexity,US,prompt_110,0,0,0
+answer_0239018,2026-10-14,Perplexity,US,prompt_111,0,0,0
+answer_0239020,2026-10-14,Perplexity,US,prompt_113,0,0,0
+answer_0239021,2026-10-14,Perplexity,US,prompt_114,0,0,1
+answer_0239023,2026-10-14,Perplexity,US,prompt_116,0,0,0
+answer_0239024,2026-10-14,Perplexity,US,prompt_117,0,0,1
+answer_0239026,2026-10-14,Perplexity,US,prompt_120,0,0,0
+answer_0239119,2026-10-14,Perplexity,CA,prompt_109,0,0,0
+answer_0239120,2026-10-14,Perplexity,CA,prompt_110,0,0,0
+answer_0239121,2026-10-14,Perplexity,CA,prompt_111,0,0,0
+answer_0239122,2026-10-14,Perplexity,CA,prompt_113,0,0,0
+answer_0239123,2026-10-14,Perplexity,CA,prompt_117,0,0,1
+answer_0239230,2026-10-14,Google AI Overviews,US,prompt_109,1,0,0
+answer_0239231,2026-10-14,Google AI Overviews,US,prompt_110,0,0,0
+answer_0239232,2026-10-14,Google AI Overviews,US,prompt_111,0,0,0
+answer_0239234,2026-10-14,Google AI Overviews,US,prompt_113,0,0,0
+answer_0239235,2026-10-14,Google AI Overviews,US,prompt_114,0,0,0
+answer_0239237,2026-10-14,Google AI Overviews,US,prompt_116,0,0,0
+answer_0239238,2026-10-14,Google AI Overviews,US,prompt_117,0,0,0
+answer_0239326,2026-10-14,Google AI Overviews,CA,prompt_109,0,0,0
+answer_0239327,2026-10-14,Google AI Overviews,CA,prompt_110,0,0,0
+answer_0239328,2026-10-14,Google AI Overviews,CA,prompt_111,0,0,0
+answer_0239330,2026-10-14,Google AI Overviews,CA,prompt_113,0,0,0
+answer_0239331,2026-10-14,Google AI Overviews,CA,prompt_114,0,0,0
+answer_0239333,2026-10-14,Google AI Overviews,CA,prompt_116,0,0,0
+answer_0239334,2026-10-14,Google AI Overviews,CA,prompt_117,0,0,0
+answer_0239336,2026-10-14,Google AI Overviews,CA,prompt_120,0,0,0
+answer_0239431,2026-10-14,Google AI Mode,US,prompt_109,0,0,0
+answer_0239432,2026-10-14,Google AI Mode,US,prompt_110,1,0,0
+answer_0239434,2026-10-14,Google AI Mode,US,prompt_113,0,0,0
+answer_0239435,2026-10-14,Google AI Mode,US,prompt_114,0,0,0
+answer_0239436,2026-10-14,Google AI Mode,US,prompt_116,0,0,0
+answer_0239437,2026-10-14,Google AI Mode,US,prompt_117,1,0,0
+answer_0239439,2026-10-14,Google AI Mode,US,prompt_120,0,0,0
+answer_0239510,2026-10-14,Google AI Mode,CA,prompt_109,0,0,0
+answer_0239511,2026-10-14,Google AI Mode,CA,prompt_110,0,0,0
+answer_0239513,2026-10-14,Google AI Mode,CA,prompt_113,1,0,0
+answer_0239514,2026-10-14,Google AI Mode,CA,prompt_114,1,0,0
+answer_0239515,2026-10-14,Google AI Mode,CA,prompt_117,0,0,0
+answer_0239516,2026-10-14,Google AI Mode,CA,prompt_120,0,0,0
+answer_0239612,2026-10-14,Microsoft Copilot,US,prompt_109,0,0,1
+answer_0239613,2026-10-14,Microsoft Copilot,US,prompt_110,0,0,0
+answer_0239614,2026-10-14,Microsoft Copilot,US,prompt_111,0,0,0
+answer_0239616,2026-10-14,Microsoft Copilot,US,prompt_113,0,0,0
+answer_0239617,2026-10-14,Microsoft Copilot,US,prompt_114,0,0,1
+answer_0239619,2026-10-14,Microsoft Copilot,US,prompt_116,0,0,0
+answer_0239620,2026-10-14,Microsoft Copilot,US,prompt_117,0,0,0
+answer_0239622,2026-10-14,Microsoft Copilot,US,prompt_120,0,0,0
+answer_0239693,2026-10-14,Microsoft Copilot,CA,prompt_109,1,1,0
+answer_0239694,2026-10-14,Microsoft Copilot,CA,prompt_110,0,0,1
+answer_0239697,2026-10-14,Microsoft Copilot,CA,prompt_117,0,0,0
+answer_0239699,2026-10-14,Microsoft Copilot,CA,prompt_120,0,0,0
+answer_0239781,2026-10-14,Meta AI,US,prompt_109,1,0,1
+answer_0239782,2026-10-14,Meta AI,US,prompt_110,1,0,0
+answer_0239783,2026-10-14,Meta AI,US,prompt_111,0,0,0
+answer_0239785,2026-10-14,Meta AI,US,prompt_116,0,0,0
+answer_0239787,2026-10-14,Meta AI,US,prompt_120,1,0,0
+answer_0239854,2026-10-14,Meta AI,CA,prompt_109,0,0,0
+answer_0239855,2026-10-14,Meta AI,CA,prompt_114,0,0,1
+answer_0239856,2026-10-14,Meta AI,CA,prompt_117,0,0,0
+answer_0239858,2026-10-14,Meta AI,CA,prompt_120,0,0,0
+answer_0239962,2026-10-14,Grok,US,prompt_109,0,0,0
+answer_0239963,2026-10-14,Grok,US,prompt_110,0,0,0
+answer_0239964,2026-10-14,Grok,US,prompt_111,1,0,0
+answer_0239966,2026-10-14,Grok,US,prompt_113,0,0,0
+answer_0239967,2026-10-14,Grok,US,prompt_114,0,0,0
+answer_0239969,2026-10-14,Grok,US,prompt_116,0,0,0
+answer_0239970,2026-10-14,Grok,US,prompt_120,0,0,0
+answer_0240058,2026-10-14,Grok,CA,prompt_110,0,0,0
+answer_0240059,2026-10-14,Grok,CA,prompt_111,0,0,0
+answer_0240062,2026-10-14,Grok,CA,prompt_120,0,0,0
+answer_0240132,2026-10-15,ChatGPT,US,prompt_110,1,1,1
+answer_0240134,2026-10-15,ChatGPT,US,prompt_114,0,0,0
+answer_0240136,2026-10-15,ChatGPT,US,prompt_116,1,0,1
+answer_0240193,2026-10-15,ChatGPT,CA,prompt_113,0,0,0
+answer_0240194,2026-10-15,ChatGPT,CA,prompt_114,0,0,1
+answer_0240268,2026-10-15,Google Gemini,US,prompt_113,0,0,0
+answer_0240269,2026-10-15,Google Gemini,US,prompt_114,0,0,0
+answer_0240271,2026-10-15,Google Gemini,US,prompt_116,1,0,0
+answer_0240272,2026-10-15,Google Gemini,US,prompt_117,1,0,1
+answer_0240320,2026-10-15,Google Gemini,CA,prompt_114,1,1,0
+answer_0240423,2026-10-15,Perplexity,US,prompt_109,0,0,0
+answer_0240424,2026-10-15,Perplexity,US,prompt_110,0,0,0
+answer_0240425,2026-10-15,Perplexity,US,prompt_111,0,0,0
+answer_0240427,2026-10-15,Perplexity,US,prompt_113,0,0,0
+answer_0240428,2026-10-15,Perplexity,US,prompt_114,0,0,0
+answer_0240430,2026-10-15,Perplexity,US,prompt_117,0,0,1
+answer_0240432,2026-10-15,Perplexity,US,prompt_120,0,0,0
+answer_0240522,2026-10-15,Perplexity,CA,prompt_109,0,0,0
+answer_0240523,2026-10-15,Perplexity,CA,prompt_110,0,0,0
+answer_0240524,2026-10-15,Perplexity,CA,prompt_111,0,0,0
+answer_0240527,2026-10-15,Perplexity,CA,prompt_116,0,0,0
+answer_0240633,2026-10-15,Google AI Overviews,US,prompt_109,1,0,0
+answer_0240634,2026-10-15,Google AI Overviews,US,prompt_110,1,0,0
+answer_0240635,2026-10-15,Google AI Overviews,US,prompt_111,0,0,0
+answer_0240637,2026-10-15,Google AI Overviews,US,prompt_113,1,0,0
+answer_0240638,2026-10-15,Google AI Overviews,US,prompt_114,0,0,1
+answer_0240639,2026-10-15,Google AI Overviews,US,prompt_116,1,0,0
+answer_0240640,2026-10-15,Google AI Overviews,US,prompt_117,0,0,0
+answer_0240642,2026-10-15,Google AI Overviews,US,prompt_120,0,0,0
+answer_0240735,2026-10-15,Google AI Overviews,CA,prompt_111,0,0,0
+answer_0240736,2026-10-15,Google AI Overviews,CA,prompt_116,0,0,1
+answer_0240737,2026-10-15,Google AI Overviews,CA,prompt_117,0,0,0
+answer_0240840,2026-10-15,Google AI Mode,US,prompt_109,0,0,0
+answer_0240841,2026-10-15,Google AI Mode,US,prompt_110,0,0,0
+answer_0240842,2026-10-15,Google AI Mode,US,prompt_113,0,0,1
+answer_0240843,2026-10-15,Google AI Mode,US,prompt_114,1,0,0
+answer_0240845,2026-10-15,Google AI Mode,US,prompt_117,1,0,0
+answer_0240847,2026-10-15,Google AI Mode,US,prompt_120,0,0,0
+answer_0240927,2026-10-15,Google AI Mode,CA,prompt_110,1,0,1
+answer_0240928,2026-10-15,Google AI Mode,CA,prompt_113,0,0,0
+answer_0240929,2026-10-15,Google AI Mode,CA,prompt_114,0,0,0
+answer_0240931,2026-10-15,Google AI Mode,CA,prompt_117,1,1,0
+answer_0240933,2026-10-15,Google AI Mode,CA,prompt_120,0,0,0
+answer_0241031,2026-10-15,Microsoft Copilot,US,prompt_109,0,0,0
+answer_0241032,2026-10-15,Microsoft Copilot,US,prompt_110,0,0,0
+answer_0241033,2026-10-15,Microsoft Copilot,US,prompt_111,0,0,0
+answer_0241034,2026-10-15,Microsoft Copilot,US,prompt_114,1,0,0
+answer_0241035,2026-10-15,Microsoft Copilot,US,prompt_116,0,0,0
+answer_0241036,2026-10-15,Microsoft Copilot,US,prompt_117,0,0,0
+answer_0241038,2026-10-15,Microsoft Copilot,US,prompt_120,0,0,0
+answer_0241117,2026-10-15,Microsoft Copilot,CA,prompt_109,0,0,0
+answer_0241120,2026-10-15,Microsoft Copilot,CA,prompt_117,0,0,0
+answer_0241204,2026-10-15,Meta AI,US,prompt_109,0,0,0
+answer_0241205,2026-10-15,Meta AI,US,prompt_110,0,0,0
+answer_0241206,2026-10-15,Meta AI,US,prompt_111,0,0,0
+answer_0241208,2026-10-15,Meta AI,US,prompt_113,0,0,0
+answer_0241210,2026-10-15,Meta AI,US,prompt_116,0,0,0
+answer_0241212,2026-10-15,Meta AI,US,prompt_120,0,0,0
+answer_0241284,2026-10-15,Meta AI,CA,prompt_111,0,0,0
+answer_0241286,2026-10-15,Meta AI,CA,prompt_113,1,0,0
+answer_0241287,2026-10-15,Meta AI,CA,prompt_114,0,0,0
+answer_0241290,2026-10-15,Meta AI,CA,prompt_120,0,0,1
+answer_0241388,2026-10-15,Grok,US,prompt_109,1,0,1
+answer_0241389,2026-10-15,Grok,US,prompt_110,0,0,0
+answer_0241390,2026-10-15,Grok,US,prompt_111,1,0,0
+answer_0241392,2026-10-15,Grok,US,prompt_113,1,0,0
+answer_0241393,2026-10-15,Grok,US,prompt_114,0,0,0
+answer_0241395,2026-10-15,Grok,US,prompt_116,1,0,1
+answer_0241396,2026-10-15,Grok,US,prompt_117,0,0,0
+answer_0241398,2026-10-15,Grok,US,prompt_120,0,0,0
+answer_0241482,2026-10-15,Grok,CA,prompt_109,0,0,0
+answer_0241483,2026-10-15,Grok,CA,prompt_110,0,0,0
+answer_0241485,2026-10-15,Grok,CA,prompt_113,1,0,0
+answer_0241486,2026-10-15,Grok,CA,prompt_114,0,0,0
+answer_0241487,2026-10-15,Grok,CA,prompt_116,0,0,0
+answer_0241489,2026-10-15,Grok,CA,prompt_120,0,0,0
+answer_0241569,2026-10-16,ChatGPT,US,prompt_110,0,0,0
+answer_0241570,2026-10-16,ChatGPT,US,prompt_111,0,0,0
+answer_0241574,2026-10-16,ChatGPT,US,prompt_120,0,0,0
+answer_0241628,2026-10-16,ChatGPT,CA,prompt_109,1,0,0
+answer_0241629,2026-10-16,ChatGPT,CA,prompt_113,0,0,0
+answer_0241630,2026-10-16,ChatGPT,CA,prompt_114,0,0,0
+answer_0241631,2026-10-16,ChatGPT,CA,prompt_116,0,0,0
+answer_0241695,2026-10-16,Google Gemini,US,prompt_111,1,0,0
+answer_0241696,2026-10-16,Google Gemini,US,prompt_113,1,0,0
+answer_0241697,2026-10-16,Google Gemini,US,prompt_114,1,0,0
+answer_0241748,2026-10-16,Google Gemini,CA,prompt_114,1,0,0
+answer_0241750,2026-10-16,Google Gemini,CA,prompt_117,0,0,0
+answer_0241855,2026-10-16,Perplexity,US,prompt_109,1,0,0
+answer_0241856,2026-10-16,Perplexity,US,prompt_110,0,0,0
+answer_0241857,2026-10-16,Perplexity,US,prompt_111,0,0,0
+answer_0241858,2026-10-16,Perplexity,US,prompt_113,1,0,0
+answer_0241859,2026-10-16,Perplexity,US,prompt_114,1,0,0
+answer_0241861,2026-10-16,Perplexity,US,prompt_116,1,1,0
+answer_0241862,2026-10-16,Perplexity,US,prompt_117,0,0,0
+answer_0241864,2026-10-16,Perplexity,US,prompt_120,0,0,0
+answer_0241948,2026-10-16,Perplexity,CA,prompt_110,0,0,0
+answer_0241950,2026-10-16,Perplexity,CA,prompt_113,0,0,0
+answer_0241951,2026-10-16,Perplexity,CA,prompt_114,0,0,0
+answer_0241953,2026-10-16,Perplexity,CA,prompt_116,0,0,0
+answer_0241954,2026-10-16,Perplexity,CA,prompt_117,0,0,0
+answer_0241956,2026-10-16,Perplexity,CA,prompt_120,0,0,0
+answer_0242063,2026-10-16,Google AI Overviews,US,prompt_109,0,0,1
+answer_0242064,2026-10-16,Google AI Overviews,US,prompt_110,0,0,0
+answer_0242065,2026-10-16,Google AI Overviews,US,prompt_111,0,0,1
+answer_0242067,2026-10-16,Google AI Overviews,US,prompt_113,0,0,0
+answer_0242068,2026-10-16,Google AI Overviews,US,prompt_114,0,0,0
+answer_0242070,2026-10-16,Google AI Overviews,US,prompt_116,0,0,0
+answer_0242071,2026-10-16,Google AI Overviews,US,prompt_117,1,0,0
+answer_0242072,2026-10-16,Google AI Overviews,US,prompt_120,0,0,1
+answer_0242155,2026-10-16,Google AI Overviews,CA,prompt_110,0,0,0
+answer_0242157,2026-10-16,Google AI Overviews,CA,prompt_113,0,0,0
+answer_0242158,2026-10-16,Google AI Overviews,CA,prompt_114,0,0,0
+answer_0242160,2026-10-16,Google AI Overviews,CA,prompt_116,0,0,0
+answer_0242161,2026-10-16,Google AI Overviews,CA,prompt_117,0,0,1
+answer_0242254,2026-10-16,Google AI Mode,US,prompt_109,1,0,0
+answer_0242255,2026-10-16,Google AI Mode,US,prompt_110,1,0,0
+answer_0242256,2026-10-16,Google AI Mode,US,prompt_111,0,0,0
+answer_0242258,2026-10-16,Google AI Mode,US,prompt_113,1,0,0
+answer_0242259,2026-10-16,Google AI Mode,US,prompt_114,0,0,0
+answer_0242261,2026-10-16,Google AI Mode,US,prompt_116,0,0,0
+answer_0242262,2026-10-16,Google AI Mode,US,prompt_117,0,0,0
+answer_0242264,2026-10-16,Google AI Mode,US,prompt_120,0,0,0
+answer_0242338,2026-10-16,Google AI Mode,CA,prompt_109,0,0,0
+answer_0242339,2026-10-16,Google AI Mode,CA,prompt_110,0,0,0
+answer_0242340,2026-10-16,Google AI Mode,CA,prompt_111,0,0,0
+answer_0242342,2026-10-16,Google AI Mode,CA,prompt_113,0,0,0
+answer_0242343,2026-10-16,Google AI Mode,CA,prompt_114,1,0,0
+answer_0242345,2026-10-16,Google AI Mode,CA,prompt_116,0,0,0
+answer_0242346,2026-10-16,Google AI Mode,CA,prompt_117,0,0,0
+answer_0242347,2026-10-16,Google AI Mode,CA,prompt_120,1,0,0
+answer_0242438,2026-10-16,Microsoft Copilot,US,prompt_109,0,0,0
+answer_0242439,2026-10-16,Microsoft Copilot,US,prompt_110,0,0,0
+answer_0242440,2026-10-16,Microsoft Copilot,US,prompt_111,0,0,0
+answer_0242442,2026-10-16,Microsoft Copilot,US,prompt_113,0,0,0
+answer_0242443,2026-10-16,Microsoft Copilot,US,prompt_114,0,0,1
+answer_0242445,2026-10-16,Microsoft Copilot,US,prompt_116,1,0,0
+answer_0242446,2026-10-16,Microsoft Copilot,US,prompt_117,0,0,1
+answer_0242448,2026-10-16,Microsoft Copilot,US,prompt_120,0,0,0
+answer_0242530,2026-10-16,Microsoft Copilot,CA,prompt_109,0,0,0
+answer_0242531,2026-10-16,Microsoft Copilot,CA,prompt_116,0,0,1
+answer_0242532,2026-10-16,Microsoft Copilot,CA,prompt_117,1,0,0
+answer_0242534,2026-10-16,Microsoft Copilot,CA,prompt_120,0,0,0
+answer_0242623,2026-10-16,Meta AI,US,prompt_109,0,0,0
+answer_0242624,2026-10-16,Meta AI,US,prompt_110,1,0,0
+answer_0242625,2026-10-16,Meta AI,US,prompt_111,0,0,0
+answer_0242626,2026-10-16,Meta AI,US,prompt_113,1,0,0
+answer_0242627,2026-10-16,Meta AI,US,prompt_114,1,0,0
+answer_0242629,2026-10-16,Meta AI,US,prompt_116,0,0,0
+answer_0242630,2026-10-16,Meta AI,US,prompt_117,0,0,1
+answer_0242703,2026-10-16,Meta AI,CA,prompt_110,1,1,0
+answer_0242706,2026-10-16,Meta AI,CA,prompt_114,0,0,1
+answer_0242708,2026-10-16,Meta AI,CA,prompt_116,0,0,0
+answer_0242711,2026-10-16,Meta AI,CA,prompt_120,0,0,0
+answer_0242818,2026-10-16,Grok,US,prompt_109,1,0,0
+answer_0242819,2026-10-16,Grok,US,prompt_110,0,0,0
+answer_0242820,2026-10-16,Grok,US,prompt_111,1,0,0
+answer_0242822,2026-10-16,Grok,US,prompt_113,0,0,0
+answer_0242823,2026-10-16,Grok,US,prompt_114,1,0,0
+answer_0242824,2026-10-16,Grok,US,prompt_116,0,0,1
+answer_0242825,2026-10-16,Grok,US,prompt_117,0,0,0
+answer_0242827,2026-10-16,Grok,US,prompt_120,1,0,0
+answer_0242909,2026-10-16,Grok,CA,prompt_109,0,0,0
+answer_0242910,2026-10-16,Grok,CA,prompt_110,1,0,1
+answer_0242912,2026-10-16,Grok,CA,prompt_113,1,1,0
+answer_0242914,2026-10-16,Grok,CA,prompt_116,0,0,0
+answer_0242915,2026-10-16,Grok,CA,prompt_117,0,0,0
+answer_0242994,2026-10-17,ChatGPT,US,prompt_110,0,0,0
+answer_0242996,2026-10-17,ChatGPT,US,prompt_113,1,0,0
+answer_0242997,2026-10-17,ChatGPT,US,prompt_114,1,0,0
+answer_0242999,2026-10-17,ChatGPT,US,prompt_117,0,0,0
+answer_0243054,2026-10-17,ChatGPT,CA,prompt_110,1,1,0
+answer_0243056,2026-10-17,ChatGPT,CA,prompt_114,0,0,0
+answer_0243057,2026-10-17,ChatGPT,CA,prompt_120,1,0,0
+answer_0243128,2026-10-17,Google Gemini,US,prompt_111,0,0,0
+answer_0243129,2026-10-17,Google Gemini,US,prompt_113,0,0,0
+answer_0243130,2026-10-17,Google Gemini,US,prompt_114,1,0,0
+answer_0243132,2026-10-17,Google Gemini,US,prompt_116,0,0,0
+answer_0243134,2026-10-17,Google Gemini,US,prompt_120,0,0,0
+answer_0243190,2026-10-17,Google Gemini,CA,prompt_109,0,0,0
+answer_0243191,2026-10-17,Google Gemini,CA,prompt_111,0,0,0
+answer_0243192,2026-10-17,Google Gemini,CA,prompt_113,1,0,0
+answer_0243193,2026-10-17,Google Gemini,CA,prompt_117,0,0,0
+answer_0243296,2026-10-17,Perplexity,US,prompt_109,0,0,0
+answer_0243297,2026-10-17,Perplexity,US,prompt_110,0,0,0
+answer_0243298,2026-10-17,Perplexity,US,prompt_111,0,0,0
+answer_0243300,2026-10-17,Perplexity,US,prompt_113,1,0,0
+answer_0243301,2026-10-17,Perplexity,US,prompt_114,0,0,0
+answer_0243303,2026-10-17,Perplexity,US,prompt_116,0,0,0
+answer_0243304,2026-10-17,Perplexity,US,prompt_117,0,0,0
+answer_0243306,2026-10-17,Perplexity,US,prompt_120,0,0,0
+answer_0243401,2026-10-17,Perplexity,CA,prompt_109,0,0,0
+answer_0243402,2026-10-17,Perplexity,CA,prompt_110,0,0,0
+answer_0243404,2026-10-17,Perplexity,CA,prompt_113,0,0,1
+answer_0243519,2026-10-17,Google AI Overviews,US,prompt_109,0,0,0
+answer_0243520,2026-10-17,Google AI Overviews,US,prompt_111,0,0,0
+answer_0243522,2026-10-17,Google AI Overviews,US,prompt_113,0,0,0
+answer_0243523,2026-10-17,Google AI Overviews,US,prompt_114,0,0,0
+answer_0243525,2026-10-17,Google AI Overviews,US,prompt_116,0,0,0
+answer_0243526,2026-10-17,Google AI Overviews,US,prompt_117,1,0,0
+answer_0243528,2026-10-17,Google AI Overviews,US,prompt_120,0,0,0
+answer_0243614,2026-10-17,Google AI Overviews,CA,prompt_110,1,0,0
+answer_0243615,2026-10-17,Google AI Overviews,CA,prompt_111,0,0,0
+answer_0243617,2026-10-17,Google AI Overviews,CA,prompt_113,0,0,0
+answer_0243618,2026-10-17,Google AI Overviews,CA,prompt_114,1,1,0
+answer_0243620,2026-10-17,Google AI Overviews,CA,prompt_117,1,0,0
+answer_0243718,2026-10-17,Google AI Mode,US,prompt_113,0,0,1
+answer_0243719,2026-10-17,Google AI Mode,US,prompt_114,1,0,0
+answer_0243721,2026-10-17,Google AI Mode,US,prompt_117,0,0,0
+answer_0243723,2026-10-17,Google AI Mode,US,prompt_120,0,0,0
+answer_0243800,2026-10-17,Google AI Mode,CA,prompt_109,0,0,1
+answer_0243801,2026-10-17,Google AI Mode,CA,prompt_110,1,0,0
+answer_0243802,2026-10-17,Google AI Mode,CA,prompt_111,0,0,0
+answer_0243803,2026-10-17,Google AI Mode,CA,prompt_113,0,0,1
+answer_0243804,2026-10-17,Google AI Mode,CA,prompt_114,0,0,0
+answer_0243807,2026-10-17,Google AI Mode,CA,prompt_120,1,0,0
+answer_0243900,2026-10-17,Microsoft Copilot,US,prompt_109,0,0,0
+answer_0243901,2026-10-17,Microsoft Copilot,US,prompt_110,0,0,0
+answer_0243902,2026-10-17,Microsoft Copilot,US,prompt_111,0,0,0
+answer_0243904,2026-10-17,Microsoft Copilot,US,prompt_113,1,0,0
+answer_0243905,2026-10-17,Microsoft Copilot,US,prompt_114,0,0,1
+answer_0243906,2026-10-17,Microsoft Copilot,US,prompt_116,0,0,0
+answer_0243907,2026-10-17,Microsoft Copilot,US,prompt_117,0,0,0
+answer_0243909,2026-10-17,Microsoft Copilot,US,prompt_120,0,0,0
+answer_0243990,2026-10-17,Microsoft Copilot,CA,prompt_109,1,0,1
+answer_0243991,2026-10-17,Microsoft Copilot,CA,prompt_110,1,0,0
+answer_0243992,2026-10-17,Microsoft Copilot,CA,prompt_111,0,0,0
+answer_0243993,2026-10-17,Microsoft Copilot,CA,prompt_113,0,0,0
+answer_0243994,2026-10-17,Microsoft Copilot,CA,prompt_117,0,0,0
+answer_0243996,2026-10-17,Microsoft Copilot,CA,prompt_120,0,0,0
+answer_0244075,2026-10-17,Meta AI,US,prompt_109,0,0,0
+answer_0244076,2026-10-17,Meta AI,US,prompt_110,0,0,0
+answer_0244077,2026-10-17,Meta AI,US,prompt_111,0,0,0
+answer_0244078,2026-10-17,Meta AI,US,prompt_113,1,0,0
+answer_0244079,2026-10-17,Meta AI,US,prompt_114,0,0,0
+answer_0244081,2026-10-17,Meta AI,US,prompt_116,0,0,0
+answer_0244083,2026-10-17,Meta AI,US,prompt_120,0,0,0
+answer_0244146,2026-10-17,Meta AI,CA,prompt_110,1,0,0
+answer_0244150,2026-10-17,Meta AI,CA,prompt_120,0,0,0
+answer_0244250,2026-10-17,Grok,US,prompt_109,0,0,0
+answer_0244251,2026-10-17,Grok,US,prompt_110,1,1,0
+answer_0244252,2026-10-17,Grok,US,prompt_111,0,0,0
+answer_0244254,2026-10-17,Grok,US,prompt_113,0,0,1
+answer_0244255,2026-10-17,Grok,US,prompt_114,1,0,0
+answer_0244257,2026-10-17,Grok,US,prompt_116,1,1,0
+answer_0244258,2026-10-17,Grok,US,prompt_117,0,0,0
+answer_0244260,2026-10-17,Grok,US,prompt_120,0,0,0
+answer_0244347,2026-10-17,Grok,CA,prompt_109,0,0,0
+answer_0244348,2026-10-17,Grok,CA,prompt_111,0,0,0
+answer_0244350,2026-10-17,Grok,CA,prompt_113,0,0,0
+answer_0244351,2026-10-17,Grok,CA,prompt_114,1,0,0
+answer_0244352,2026-10-17,Grok,CA,prompt_116,0,0,0
+answer_0244353,2026-10-17,Grok,CA,prompt_117,0,0,0
+answer_0244424,2026-10-18,ChatGPT,US,prompt_109,1,0,1
+answer_0244426,2026-10-18,ChatGPT,US,prompt_113,1,0,1
+answer_0244427,2026-10-18,ChatGPT,US,prompt_114,1,0,1
+answer_0244481,2026-10-18,ChatGPT,CA,prompt_114,1,0,0
+answer_0244482,2026-10-18,ChatGPT,CA,prompt_116,0,0,1
+answer_0244483,2026-10-18,ChatGPT,CA,prompt_117,1,0,0
+answer_0244553,2026-10-18,Google Gemini,US,prompt_109,0,0,0
+answer_0244554,2026-10-18,Google Gemini,US,prompt_110,0,0,0
+answer_0244555,2026-10-18,Google Gemini,US,prompt_114,1,0,0
+answer_0244557,2026-10-18,Google Gemini,US,prompt_116,0,0,0
+answer_0244597,2026-10-18,Google Gemini,CA,prompt_116,0,0,0
+answer_0244598,2026-10-18,Google Gemini,CA,prompt_117,0,0,0
+answer_0244706,2026-10-18,Perplexity,US,prompt_109,0,0,0
+answer_0244707,2026-10-18,Perplexity,US,prompt_110,0,0,0
+answer_0244708,2026-10-18,Perplexity,US,prompt_111,0,0,0
+answer_0244710,2026-10-18,Perplexity,US,prompt_113,0,0,0
+answer_0244711,2026-10-18,Perplexity,US,prompt_114,0,0,0
+answer_0244713,2026-10-18,Perplexity,US,prompt_116,0,0,0
+answer_0244714,2026-10-18,Perplexity,US,prompt_117,0,0,0
+answer_0244716,2026-10-18,Perplexity,US,prompt_120,0,0,0
+answer_0244806,2026-10-18,Perplexity,CA,prompt_111,0,0,0
+answer_0244808,2026-10-18,Perplexity,CA,prompt_113,0,0,0
+answer_0244809,2026-10-18,Perplexity,CA,prompt_114,0,0,0
+answer_0244810,2026-10-18,Perplexity,CA,prompt_116,0,0,0
+answer_0244811,2026-10-18,Perplexity,CA,prompt_117,1,0,1
+answer_0244813,2026-10-18,Perplexity,CA,prompt_120,0,0,0
+answer_0244912,2026-10-18,Google AI Overviews,US,prompt_109,1,0,0
+answer_0244913,2026-10-18,Google AI Overviews,US,prompt_110,0,0,0
+answer_0244914,2026-10-18,Google AI Overviews,US,prompt_111,0,0,0
+answer_0244916,2026-10-18,Google AI Overviews,US,prompt_114,0,0,0
+answer_0244918,2026-10-18,Google AI Overviews,US,prompt_116,0,0,1
+answer_0244919,2026-10-18,Google AI Overviews,US,prompt_117,1,0,0
+answer_0244921,2026-10-18,Google AI Overviews,US,prompt_120,0,0,1
+answer_0245003,2026-10-18,Google AI Overviews,CA,prompt_109,0,0,0
+answer_0245004,2026-10-18,Google AI Overviews,CA,prompt_111,0,0,0
+answer_0245005,2026-10-18,Google AI Overviews,CA,prompt_114,1,0,0
+answer_0245007,2026-10-18,Google AI Overviews,CA,prompt_116,1,0,0
+answer_0245008,2026-10-18,Google AI Overviews,CA,prompt_117,0,0,0
+answer_0245111,2026-10-18,Google AI Mode,US,prompt_109,0,0,0
+answer_0245112,2026-10-18,Google AI Mode,US,prompt_110,1,0,0
+answer_0245113,2026-10-18,Google AI Mode,US,prompt_111,0,0,0
+answer_0245115,2026-10-18,Google AI Mode,US,prompt_113,0,0,0
+answer_0245116,2026-10-18,Google AI Mode,US,prompt_114,1,0,0
+answer_0245118,2026-10-18,Google AI Mode,US,prompt_116,0,0,0
+answer_0245119,2026-10-18,Google AI Mode,US,prompt_117,0,0,0
+answer_0245121,2026-10-18,Google AI Mode,US,prompt_120,1,1,0
+answer_0245201,2026-10-18,Google AI Mode,CA,prompt_111,0,0,1
+answer_0245203,2026-10-18,Google AI Mode,CA,prompt_113,0,0,0
+answer_0245204,2026-10-18,Google AI Mode,CA,prompt_116,0,0,0
+answer_0245205,2026-10-18,Google AI Mode,CA,prompt_117,1,1,0
+answer_0245310,2026-10-18,Microsoft Copilot,US,prompt_109,1,0,0
+answer_0245314,2026-10-18,Microsoft Copilot,US,prompt_116,0,0,0
+answer_0245315,2026-10-18,Microsoft Copilot,US,prompt_117,0,0,0
+answer_0245317,2026-10-18,Microsoft Copilot,US,prompt_120,0,0,0
+answer_0245400,2026-10-18,Microsoft Copilot,CA,prompt_110,1,0,0
+answer_0245401,2026-10-18,Microsoft Copilot,CA,prompt_111,0,0,0
+answer_0245402,2026-10-18,Microsoft Copilot,CA,prompt_113,0,0,0
+answer_0245403,2026-10-18,Microsoft Copilot,CA,prompt_114,0,0,0
+answer_0245405,2026-10-18,Microsoft Copilot,CA,prompt_116,0,0,0
+answer_0245406,2026-10-18,Microsoft Copilot,CA,prompt_117,0,0,0
+answer_0245407,2026-10-18,Microsoft Copilot,CA,prompt_120,0,0,1
+answer_0245495,2026-10-18,Meta AI,US,prompt_109,0,0,0
+answer_0245496,2026-10-18,Meta AI,US,prompt_110,1,0,0
+answer_0245497,2026-10-18,Meta AI,US,prompt_111,0,0,0
+answer_0245499,2026-10-18,Meta AI,US,prompt_113,1,0,0
+answer_0245500,2026-10-18,Meta AI,US,prompt_116,0,0,0
+answer_0245501,2026-10-18,Meta AI,US,prompt_117,0,0,0
+answer_0245503,2026-10-18,Meta AI,US,prompt_120,0,0,0
+answer_0245565,2026-10-18,Meta AI,CA,prompt_109,1,0,0
+answer_0245566,2026-10-18,Meta AI,CA,prompt_110,0,0,0
+answer_0245567,2026-10-18,Meta AI,CA,prompt_113,0,0,0
+answer_0245568,2026-10-18,Meta AI,CA,prompt_116,0,0,0
+answer_0245569,2026-10-18,Meta AI,CA,prompt_117,0,0,0
+answer_0245570,2026-10-18,Meta AI,CA,prompt_120,0,0,0
+answer_0245671,2026-10-18,Grok,US,prompt_109,0,0,1
+answer_0245672,2026-10-18,Grok,US,prompt_110,1,0,0
+answer_0245673,2026-10-18,Grok,US,prompt_111,0,0,0
+answer_0245674,2026-10-18,Grok,US,prompt_113,0,0,0
+answer_0245675,2026-10-18,Grok,US,prompt_114,1,0,0
+answer_0245676,2026-10-18,Grok,US,prompt_117,0,0,0
+answer_0245678,2026-10-18,Grok,US,prompt_120,0,0,0
+answer_0245761,2026-10-18,Grok,CA,prompt_109,0,0,1
+answer_0245762,2026-10-18,Grok,CA,prompt_111,0,0,0
+answer_0245764,2026-10-18,Grok,CA,prompt_113,0,0,0
+answer_0245765,2026-10-18,Grok,CA,prompt_114,1,1,0
+answer_0245767,2026-10-18,Grok,CA,prompt_116,1,0,0
+answer_0245768,2026-10-18,Grok,CA,prompt_117,1,0,1
+answer_0245841,2026-10-19,ChatGPT,US,prompt_110,0,0,0
+answer_0245842,2026-10-19,ChatGPT,US,prompt_111,0,0,0
+answer_0245844,2026-10-19,ChatGPT,US,prompt_116,0,0,1
+answer_0245902,2026-10-19,ChatGPT,CA,prompt_110,0,0,0
+answer_0245903,2026-10-19,ChatGPT,CA,prompt_111,1,0,0
+answer_0245973,2026-10-19,Google Gemini,US,prompt_110,1,1,0
+answer_0245974,2026-10-19,Google Gemini,US,prompt_111,0,0,0
+answer_0245977,2026-10-19,Google Gemini,US,prompt_116,0,0,0
+answer_0245978,2026-10-19,Google Gemini,US,prompt_117,1,0,0
+answer_0246033,2026-10-19,Google Gemini,CA,prompt_111,1,0,0
+answer_0246035,2026-10-19,Google Gemini,CA,prompt_114,0,0,1
+answer_0246038,2026-10-19,Google Gemini,CA,prompt_120,0,0,1
+answer_0246144,2026-10-19,Perplexity,US,prompt_109,0,0,0
+answer_0246145,2026-10-19,Perplexity,US,prompt_110,0,0,0
+answer_0246146,2026-10-19,Perplexity,US,prompt_111,0,0,0
+answer_0246148,2026-10-19,Perplexity,US,prompt_113,0,0,0
+answer_0246149,2026-10-19,Perplexity,US,prompt_114,0,0,0
+answer_0246151,2026-10-19,Perplexity,US,prompt_116,0,0,0
+answer_0246152,2026-10-19,Perplexity,US,prompt_117,1,0,0
+answer_0246154,2026-10-19,Perplexity,US,prompt_120,0,0,0
+answer_0246246,2026-10-19,Perplexity,CA,prompt_110,0,0,0
+answer_0246247,2026-10-19,Perplexity,CA,prompt_113,0,0,0
+answer_0246248,2026-10-19,Perplexity,CA,prompt_117,0,0,1
+answer_0246250,2026-10-19,Perplexity,CA,prompt_120,0,0,0
+answer_0246360,2026-10-19,Google AI Overviews,US,prompt_109,0,0,0
+answer_0246361,2026-10-19,Google AI Overviews,US,prompt_110,0,0,0
+answer_0246362,2026-10-19,Google AI Overviews,US,prompt_111,1,0,0
+answer_0246364,2026-10-19,Google AI Overviews,US,prompt_113,0,0,0
+answer_0246365,2026-10-19,Google AI Overviews,US,prompt_114,0,0,0
+answer_0246367,2026-10-19,Google AI Overviews,US,prompt_116,1,0,0
+answer_0246368,2026-10-19,Google AI Overviews,US,prompt_117,1,1,1
+answer_0246370,2026-10-19,Google AI Overviews,US,prompt_120,0,0,0
+answer_0246454,2026-10-19,Google AI Overviews,CA,prompt_109,0,0,0
+answer_0246455,2026-10-19,Google AI Overviews,CA,prompt_110,0,0,0
+answer_0246456,2026-10-19,Google AI Overviews,CA,prompt_111,0,0,0
+answer_0246458,2026-10-19,Google AI Overviews,CA,prompt_113,1,0,0
+answer_0246461,2026-10-19,Google AI Overviews,CA,prompt_120,0,0,0
+answer_0246565,2026-10-19,Google AI Mode,US,prompt_109,0,0,0
+answer_0246566,2026-10-19,Google AI Mode,US,prompt_110,1,0,0
+answer_0246567,2026-10-19,Google AI Mode,US,prompt_111,0,0,0
+answer_0246569,2026-10-19,Google AI Mode,US,prompt_113,0,0,0
+answer_0246570,2026-10-19,Google AI Mode,US,prompt_114,1,0,1
+answer_0246572,2026-10-19,Google AI Mode,US,prompt_116,0,0,0
+answer_0246573,2026-10-19,Google AI Mode,US,prompt_117,0,0,0
+answer_0246575,2026-10-19,Google AI Mode,US,prompt_120,0,0,0
+answer_0246652,2026-10-19,Google AI Mode,CA,prompt_110,0,0,0
+answer_0246653,2026-10-19,Google AI Mode,CA,prompt_113,1,0,1
+answer_0246654,2026-10-19,Google AI Mode,CA,prompt_114,1,0,0
+answer_0246656,2026-10-19,Google AI Mode,CA,prompt_116,0,0,0
+answer_0246657,2026-10-19,Google AI Mode,CA,prompt_117,0,0,0
+answer_0246659,2026-10-19,Google AI Mode,CA,prompt_120,0,0,0
+answer_0246760,2026-10-19,Microsoft Copilot,US,prompt_109,0,0,0
+answer_0246761,2026-10-19,Microsoft Copilot,US,prompt_110,0,0,0
+answer_0246762,2026-10-19,Microsoft Copilot,US,prompt_111,0,0,0
+answer_0246764,2026-10-19,Microsoft Copilot,US,prompt_113,0,0,0
+answer_0246765,2026-10-19,Microsoft Copilot,US,prompt_114,1,0,0
+answer_0246767,2026-10-19,Microsoft Copilot,US,prompt_116,0,0,0
+answer_0246768,2026-10-19,Microsoft Copilot,US,prompt_117,0,0,0
+answer_0246770,2026-10-19,Microsoft Copilot,US,prompt_120,0,0,0
+answer_0246851,2026-10-19,Microsoft Copilot,CA,prompt_110,0,0,0
+answer_0246852,2026-10-19,Microsoft Copilot,CA,prompt_111,0,0,1
+answer_0246854,2026-10-19,Microsoft Copilot,CA,prompt_113,0,0,0
+answer_0246855,2026-10-19,Microsoft Copilot,CA,prompt_116,0,0,0
+answer_0246945,2026-10-19,Meta AI,US,prompt_109,0,0,0
+answer_0246946,2026-10-19,Meta AI,US,prompt_113,0,0,0
+answer_0246948,2026-10-19,Meta AI,US,prompt_116,0,0,0
+answer_0247010,2026-10-19,Meta AI,CA,prompt_111,1,0,0
+answer_0247011,2026-10-19,Meta AI,CA,prompt_114,0,0,0
+answer_0247013,2026-10-19,Meta AI,CA,prompt_116,0,0,0
+answer_0247014,2026-10-19,Meta AI,CA,prompt_117,0,0,0
+answer_0247117,2026-10-19,Grok,US,prompt_110,0,0,0
+answer_0247118,2026-10-19,Grok,US,prompt_111,0,0,0
+answer_0247120,2026-10-19,Grok,US,prompt_113,1,0,0
+answer_0247122,2026-10-19,Grok,US,prompt_116,1,0,0
+answer_0247123,2026-10-19,Grok,US,prompt_117,0,0,1
+answer_0247202,2026-10-19,Grok,CA,prompt_109,1,0,0
+answer_0247203,2026-10-19,Grok,CA,prompt_110,1,0,0
+answer_0247205,2026-10-19,Grok,CA,prompt_116,0,0,0
+answer_0247208,2026-10-19,Grok,CA,prompt_120,0,0,0
+answer_0247284,2026-10-20,ChatGPT,US,prompt_109,0,0,0
+answer_0247285,2026-10-20,ChatGPT,US,prompt_110,0,0,0
+answer_0247287,2026-10-20,ChatGPT,US,prompt_113,1,0,0
+answer_0247288,2026-10-20,ChatGPT,US,prompt_114,0,0,1
+answer_0247290,2026-10-20,ChatGPT,US,prompt_117,1,0,1
+answer_0247291,2026-10-20,ChatGPT,US,prompt_120,0,0,0
+answer_0247350,2026-10-20,ChatGPT,CA,prompt_110,0,0,0
+answer_0247351,2026-10-20,ChatGPT,CA,prompt_113,1,1,0
+answer_0247352,2026-10-20,ChatGPT,CA,prompt_114,0,0,0
+answer_0247422,2026-10-20,Google Gemini,US,prompt_114,1,0,0
+answer_0247425,2026-10-20,Google Gemini,US,prompt_120,1,0,0
+answer_0247477,2026-10-20,Google Gemini,CA,prompt_109,0,0,0
+answer_0247478,2026-10-20,Google Gemini,CA,prompt_111,1,0,0
+answer_0247479,2026-10-20,Google Gemini,CA,prompt_120,1,0,0
+answer_0247583,2026-10-20,Perplexity,US,prompt_109,0,0,0
+answer_0247584,2026-10-20,Perplexity,US,prompt_110,1,0,0
+answer_0247585,2026-10-20,Perplexity,US,prompt_111,0,0,0
+answer_0247587,2026-10-20,Perplexity,US,prompt_113,0,0,0
+answer_0247588,2026-10-20,Perplexity,US,prompt_114,0,0,0
+answer_0247590,2026-10-20,Perplexity,US,prompt_116,0,0,0
+answer_0247591,2026-10-20,Perplexity,US,prompt_117,0,0,0
+answer_0247593,2026-10-20,Perplexity,US,prompt_120,0,0,0
+answer_0247675,2026-10-20,Perplexity,CA,prompt_110,0,0,0
+answer_0247676,2026-10-20,Perplexity,CA,prompt_111,0,0,0
+answer_0247678,2026-10-20,Perplexity,CA,prompt_113,0,0,0
+answer_0247679,2026-10-20,Perplexity,CA,prompt_114,0,0,0
+answer_0247789,2026-10-20,Google AI Overviews,US,prompt_109,0,0,0
+answer_0247790,2026-10-20,Google AI Overviews,US,prompt_110,1,1,0
+answer_0247791,2026-10-20,Google AI Overviews,US,prompt_111,0,0,0
+answer_0247793,2026-10-20,Google AI Overviews,US,prompt_113,1,0,0
+answer_0247794,2026-10-20,Google AI Overviews,US,prompt_114,0,0,0
+answer_0247796,2026-10-20,Google AI Overviews,US,prompt_116,0,0,0
+answer_0247797,2026-10-20,Google AI Overviews,US,prompt_117,0,0,0
+answer_0247799,2026-10-20,Google AI Overviews,US,prompt_120,0,0,1
+answer_0247889,2026-10-20,Google AI Overviews,CA,prompt_109,1,0,0
+answer_0247890,2026-10-20,Google AI Overviews,CA,prompt_110,1,0,0
+answer_0247894,2026-10-20,Google AI Overviews,CA,prompt_116,0,0,0
+answer_0247895,2026-10-20,Google AI Overviews,CA,prompt_117,0,0,0
+answer_0247897,2026-10-20,Google AI Overviews,CA,prompt_120,0,0,0
+answer_0247997,2026-10-20,Google AI Mode,US,prompt_109,0,0,0
+answer_0247999,2026-10-20,Google AI Mode,US,prompt_111,0,0,0
+answer_0248001,2026-10-20,Google AI Mode,US,prompt_113,1,1,0
+answer_0248002,2026-10-20,Google AI Mode,US,prompt_114,1,0,0
+answer_0248004,2026-10-20,Google AI Mode,US,prompt_117,0,0,0
+answer_0248006,2026-10-20,Google AI Mode,US,prompt_120,1,1,0
+answer_0248079,2026-10-20,Google AI Mode,CA,prompt_109,0,0,0
+answer_0248080,2026-10-20,Google AI Mode,CA,prompt_110,0,0,0
+answer_0248081,2026-10-20,Google AI Mode,CA,prompt_111,0,0,0
+answer_0248083,2026-10-20,Google AI Mode,CA,prompt_113,1,0,0
+answer_0248085,2026-10-20,Google AI Mode,CA,prompt_117,1,0,0
+answer_0248086,2026-10-20,Google AI Mode,CA,prompt_120,0,0,0
+answer_0248186,2026-10-20,Microsoft Copilot,US,prompt_110,0,0,0
+answer_0248188,2026-10-20,Microsoft Copilot,US,prompt_113,0,0,0
+answer_0248189,2026-10-20,Microsoft Copilot,US,prompt_114,0,0,0
+answer_0248191,2026-10-20,Microsoft Copilot,US,prompt_116,0,0,0
+answer_0248192,2026-10-20,Microsoft Copilot,US,prompt_117,0,0,0
+answer_0248194,2026-10-20,Microsoft Copilot,US,prompt_120,0,0,0
+answer_0248271,2026-10-20,Microsoft Copilot,CA,prompt_111,0,0,0
+answer_0248272,2026-10-20,Microsoft Copilot,CA,prompt_114,0,0,0
+answer_0248273,2026-10-20,Microsoft Copilot,CA,prompt_116,0,0,0
+answer_0248275,2026-10-20,Microsoft Copilot,CA,prompt_120,0,0,0
+answer_0248360,2026-10-20,Meta AI,US,prompt_109,0,0,0
+answer_0248361,2026-10-20,Meta AI,US,prompt_110,0,0,0
+answer_0248362,2026-10-20,Meta AI,US,prompt_111,0,0,0
+answer_0248364,2026-10-20,Meta AI,US,prompt_114,1,0,0
+answer_0248366,2026-10-20,Meta AI,US,prompt_116,0,0,1
+answer_0248367,2026-10-20,Meta AI,US,prompt_117,0,0,0
+answer_0248369,2026-10-20,Meta AI,US,prompt_120,0,0,0
+answer_0248429,2026-10-20,Meta AI,CA,prompt_110,1,0,0
+answer_0248430,2026-10-20,Meta AI,CA,prompt_111,0,0,0
+answer_0248431,2026-10-20,Meta AI,CA,prompt_114,0,0,1
+answer_0248432,2026-10-20,Meta AI,CA,prompt_117,0,0,0
+answer_0248536,2026-10-20,Grok,US,prompt_109,0,0,0
+answer_0248537,2026-10-20,Grok,US,prompt_110,0,0,0
+answer_0248538,2026-10-20,Grok,US,prompt_111,0,0,0
+answer_0248540,2026-10-20,Grok,US,prompt_113,1,1,0
+answer_0248541,2026-10-20,Grok,US,prompt_114,1,0,0
+answer_0248543,2026-10-20,Grok,US,prompt_116,0,0,0
+answer_0248544,2026-10-20,Grok,US,prompt_117,1,0,0
+answer_0248546,2026-10-20,Grok,US,prompt_120,0,0,1
+answer_0248641,2026-10-20,Grok,CA,prompt_110,0,0,0
+answer_0248642,2026-10-20,Grok,CA,prompt_111,0,0,0
+answer_0248643,2026-10-20,Grok,CA,prompt_113,1,1,1
+answer_0248644,2026-10-20,Grok,CA,prompt_114,0,0,0
+answer_0248645,2026-10-20,Grok,CA,prompt_116,0,0,0
+answer_0248646,2026-10-20,Grok,CA,prompt_117,0,0,0
+answer_0248722,2026-10-21,ChatGPT,US,prompt_109,0,0,1
+answer_0248725,2026-10-21,ChatGPT,US,prompt_117,0,0,0
+answer_0248776,2026-10-21,ChatGPT,CA,prompt_113,1,0,0
+answer_0248779,2026-10-21,ChatGPT,CA,prompt_120,0,0,1
+answer_0248858,2026-10-21,Google Gemini,US,prompt_109,0,0,0
+answer_0248859,2026-10-21,Google Gemini,US,prompt_110,0,0,0
+answer_0248862,2026-10-21,Google Gemini,US,prompt_116,1,0,1
+answer_0248864,2026-10-21,Google Gemini,US,prompt_120,0,0,0
+answer_0248908,2026-10-21,Google Gemini,CA,prompt_110,0,0,0
+answer_0248911,2026-10-21,Google Gemini,CA,prompt_117,0,0,0
+answer_0249013,2026-10-21,Perplexity,US,prompt_109,0,0,0
+answer_0249015,2026-10-21,Perplexity,US,prompt_111,0,0,0
+answer_0249017,2026-10-21,Perplexity,US,prompt_113,0,0,0
+answer_0249018,2026-10-21,Perplexity,US,prompt_114,1,0,0
+answer_0249020,2026-10-21,Perplexity,US,prompt_116,0,0,0
+answer_0249021,2026-10-21,Perplexity,US,prompt_117,0,0,0
+answer_0249023,2026-10-21,Perplexity,US,prompt_120,0,0,0
+answer_0249116,2026-10-21,Perplexity,CA,prompt_110,0,0,0
+answer_0249117,2026-10-21,Perplexity,CA,prompt_111,0,0,0
+answer_0249118,2026-10-21,Perplexity,CA,prompt_113,0,0,0
+answer_0249119,2026-10-21,Perplexity,CA,prompt_114,0,0,0
+answer_0249231,2026-10-21,Google AI Overviews,US,prompt_109,0,0,0
+answer_0249232,2026-10-21,Google AI Overviews,US,prompt_110,0,0,0
+answer_0249233,2026-10-21,Google AI Overviews,US,prompt_111,0,0,0
+answer_0249235,2026-10-21,Google AI Overviews,US,prompt_113,1,0,0
+answer_0249236,2026-10-21,Google AI Overviews,US,prompt_114,1,0,0
+answer_0249238,2026-10-21,Google AI Overviews,US,prompt_116,1,0,0
+answer_0249239,2026-10-21,Google AI Overviews,US,prompt_117,0,0,0
+answer_0249241,2026-10-21,Google AI Overviews,US,prompt_120,0,0,0
+answer_0249323,2026-10-21,Google AI Overviews,CA,prompt_109,1,0,0
+answer_0249324,2026-10-21,Google AI Overviews,CA,prompt_110,0,0,1
+answer_0249325,2026-10-21,Google AI Overviews,CA,prompt_111,0,0,0
+answer_0249328,2026-10-21,Google AI Overviews,CA,prompt_120,0,0,0
+answer_0249433,2026-10-21,Google AI Mode,US,prompt_110,1,0,0
+answer_0249434,2026-10-21,Google AI Mode,US,prompt_111,0,0,0
+answer_0249436,2026-10-21,Google AI Mode,US,prompt_113,0,0,0
+answer_0249438,2026-10-21,Google AI Mode,US,prompt_117,0,0,0
+answer_0249440,2026-10-21,Google AI Mode,US,prompt_120,0,0,0
+answer_0249520,2026-10-21,Google AI Mode,CA,prompt_110,1,0,0
+answer_0249522,2026-10-21,Google AI Mode,CA,prompt_116,1,0,0
+answer_0249619,2026-10-21,Microsoft Copilot,US,prompt_109,0,0,0
+answer_0249620,2026-10-21,Microsoft Copilot,US,prompt_110,1,0,0
+answer_0249621,2026-10-21,Microsoft Copilot,US,prompt_111,0,0,0
+answer_0249623,2026-10-21,Microsoft Copilot,US,prompt_113,0,0,0
+answer_0249624,2026-10-21,Microsoft Copilot,US,prompt_114,0,0,0
+answer_0249626,2026-10-21,Microsoft Copilot,US,prompt_116,0,0,0
+answer_0249627,2026-10-21,Microsoft Copilot,US,prompt_117,0,0,0
+answer_0249629,2026-10-21,Microsoft Copilot,US,prompt_120,0,0,0
+answer_0249705,2026-10-21,Microsoft Copilot,CA,prompt_110,0,0,0
+answer_0249706,2026-10-21,Microsoft Copilot,CA,prompt_113,0,0,0
+answer_0249707,2026-10-21,Microsoft Copilot,CA,prompt_114,0,0,1
+answer_0249708,2026-10-21,Microsoft Copilot,CA,prompt_117,0,0,0
+answer_0249789,2026-10-21,Meta AI,US,prompt_109,0,0,0
+answer_0249790,2026-10-21,Meta AI,US,prompt_110,0,0,0
+answer_0249791,2026-10-21,Meta AI,US,prompt_111,0,0,0
+answer_0249793,2026-10-21,Meta AI,US,prompt_113,1,0,0
+answer_0249794,2026-10-21,Meta AI,US,prompt_114,0,0,0
+answer_0249796,2026-10-21,Meta AI,US,prompt_116,1,0,0
+answer_0249856,2026-10-21,Meta AI,CA,prompt_111,1,0,0
+answer_0249857,2026-10-21,Meta AI,CA,prompt_113,0,0,0
+answer_0249858,2026-10-21,Meta AI,CA,prompt_116,1,1,0
+answer_0249859,2026-10-21,Meta AI,CA,prompt_117,0,0,0
+answer_0249957,2026-10-21,Grok,US,prompt_109,0,0,0
+answer_0249958,2026-10-21,Grok,US,prompt_110,1,0,1
+answer_0249959,2026-10-21,Grok,US,prompt_111,0,0,0
+answer_0249961,2026-10-21,Grok,US,prompt_113,0,0,0
+answer_0249962,2026-10-21,Grok,US,prompt_114,0,0,0
+answer_0249964,2026-10-21,Grok,US,prompt_116,1,0,0
+answer_0249965,2026-10-21,Grok,US,prompt_117,1,0,1
+answer_0249967,2026-10-21,Grok,US,prompt_120,0,0,1
+answer_0250056,2026-10-21,Grok,CA,prompt_116,0,0,0
+answer_0250057,2026-10-21,Grok,CA,prompt_117,1,1,0
+answer_0250059,2026-10-21,Grok,CA,prompt_120,0,0,0
+answer_0250132,2026-10-22,ChatGPT,US,prompt_110,1,0,0
+answer_0250133,2026-10-22,ChatGPT,US,prompt_111,1,0,0
+answer_0250135,2026-10-22,ChatGPT,US,prompt_114,1,0,1
+answer_0250136,2026-10-22,ChatGPT,US,prompt_117,0,0,1
+answer_0250185,2026-10-22,ChatGPT,CA,prompt_110,0,0,0
+answer_0250186,2026-10-22,ChatGPT,CA,prompt_111,0,0,0
+answer_0250187,2026-10-22,ChatGPT,CA,prompt_114,0,0,0
+answer_0250188,2026-10-22,ChatGPT,CA,prompt_117,0,0,0
+answer_0250189,2026-10-22,ChatGPT,CA,prompt_120,1,0,0
+answer_0250258,2026-10-22,Google Gemini,US,prompt_113,1,0,0
+answer_0250259,2026-10-22,Google Gemini,US,prompt_114,0,0,0
+answer_0250317,2026-10-22,Google Gemini,CA,prompt_110,0,0,0
+answer_0250319,2026-10-22,Google Gemini,CA,prompt_114,0,0,0
+answer_0250421,2026-10-22,Perplexity,US,prompt_109,0,0,0
+answer_0250422,2026-10-22,Perplexity,US,prompt_110,0,0,0
+answer_0250423,2026-10-22,Perplexity,US,prompt_111,0,0,0
+answer_0250424,2026-10-22,Perplexity,US,prompt_113,1,0,0
+answer_0250425,2026-10-22,Perplexity,US,prompt_114,0,0,0
+answer_0250427,2026-10-22,Perplexity,US,prompt_116,0,0,0
+answer_0250428,2026-10-22,Perplexity,US,prompt_117,0,0,0
+answer_0250430,2026-10-22,Perplexity,US,prompt_120,0,0,0
+answer_0250521,2026-10-22,Perplexity,CA,prompt_109,0,0,0
+answer_0250522,2026-10-22,Perplexity,CA,prompt_110,0,0,0
+answer_0250524,2026-10-22,Perplexity,CA,prompt_113,1,0,0
+answer_0250526,2026-10-22,Perplexity,CA,prompt_117,0,0,0
+answer_0250528,2026-10-22,Perplexity,CA,prompt_120,0,0,0
+answer_0250631,2026-10-22,Google AI Overviews,US,prompt_110,1,0,0
+answer_0250632,2026-10-22,Google AI Overviews,US,prompt_111,1,1,0
+answer_0250634,2026-10-22,Google AI Overviews,US,prompt_113,1,0,1
+answer_0250635,2026-10-22,Google AI Overviews,US,prompt_114,0,0,0
+answer_0250637,2026-10-22,Google AI Overviews,US,prompt_116,0,0,0
+answer_0250638,2026-10-22,Google AI Overviews,US,prompt_117,0,0,0
+answer_0250639,2026-10-22,Google AI Overviews,US,prompt_120,0,0,0
+answer_0250726,2026-10-22,Google AI Overviews,CA,prompt_109,0,0,0
+answer_0250727,2026-10-22,Google AI Overviews,CA,prompt_110,0,0,0
+answer_0250728,2026-10-22,Google AI Overviews,CA,prompt_111,1,0,1
+answer_0250730,2026-10-22,Google AI Overviews,CA,prompt_113,1,0,0
+answer_0250731,2026-10-22,Google AI Overviews,CA,prompt_114,0,0,0
+answer_0250733,2026-10-22,Google AI Overviews,CA,prompt_116,0,0,0
+answer_0250735,2026-10-22,Google AI Overviews,CA,prompt_120,0,0,1
+answer_0250832,2026-10-22,Google AI Mode,US,prompt_109,0,0,0
+answer_0250833,2026-10-22,Google AI Mode,US,prompt_110,0,0,0
+answer_0250834,2026-10-22,Google AI Mode,US,prompt_111,0,0,1
+answer_0250836,2026-10-22,Google AI Mode,US,prompt_113,0,0,0
+answer_0250837,2026-10-22,Google AI Mode,US,prompt_114,0,0,0
+answer_0250839,2026-10-22,Google AI Mode,US,prompt_117,1,0,1
+answer_0250908,2026-10-22,Google AI Mode,CA,prompt_110,0,0,0
+answer_0250910,2026-10-22,Google AI Mode,CA,prompt_113,1,0,0
+answer_0250911,2026-10-22,Google AI Mode,CA,prompt_114,0,0,0
+answer_0250912,2026-10-22,Google AI Mode,CA,prompt_116,1,0,0
+answer_0250913,2026-10-22,Google AI Mode,CA,prompt_120,0,0,0
+answer_0251016,2026-10-22,Microsoft Copilot,US,prompt_109,0,0,0
+answer_0251017,2026-10-22,Microsoft Copilot,US,prompt_110,0,0,1
+answer_0251018,2026-10-22,Microsoft Copilot,US,prompt_111,0,0,0
+answer_0251020,2026-10-22,Microsoft Copilot,US,prompt_114,0,0,0
+answer_0251022,2026-10-22,Microsoft Copilot,US,prompt_116,0,0,0
+answer_0251023,2026-10-22,Microsoft Copilot,US,prompt_117,0,0,0
+answer_0251108,2026-10-22,Microsoft Copilot,CA,prompt_109,0,0,0
+answer_0251109,2026-10-22,Microsoft Copilot,CA,prompt_110,0,0,1
+answer_0251110,2026-10-22,Microsoft Copilot,CA,prompt_111,0,0,0
+answer_0251112,2026-10-22,Microsoft Copilot,CA,prompt_114,0,0,0
+answer_0251114,2026-10-22,Microsoft Copilot,CA,prompt_117,0,0,0
+answer_0251196,2026-10-22,Meta AI,US,prompt_111,0,0,0
+answer_0251198,2026-10-22,Meta AI,US,prompt_114,0,0,0
+answer_0251199,2026-10-22,Meta AI,US,prompt_117,0,0,0
+answer_0251278,2026-10-22,Meta AI,CA,prompt_111,0,0,1
+answer_0251281,2026-10-22,Meta AI,CA,prompt_117,0,0,0
+answer_0251383,2026-10-22,Grok,US,prompt_109,0,0,0
+answer_0251384,2026-10-22,Grok,US,prompt_110,0,0,0
+answer_0251385,2026-10-22,Grok,US,prompt_111,0,0,0
+answer_0251387,2026-10-22,Grok,US,prompt_113,0,0,0
+answer_0251388,2026-10-22,Grok,US,prompt_114,0,0,1
+answer_0251390,2026-10-22,Grok,US,prompt_116,0,0,0
+answer_0251392,2026-10-22,Grok,US,prompt_120,0,0,1
+answer_0251469,2026-10-22,Grok,CA,prompt_109,0,0,0
+answer_0251470,2026-10-22,Grok,CA,prompt_110,0,0,1
+answer_0251471,2026-10-22,Grok,CA,prompt_111,1,0,0
+answer_0251473,2026-10-22,Grok,CA,prompt_114,1,0,0
+answer_0251475,2026-10-22,Grok,CA,prompt_116,0,0,1
+answer_0251535,2026-10-23,ChatGPT,US,prompt_109,0,0,0
+answer_0251536,2026-10-23,ChatGPT,US,prompt_110,0,0,0
+answer_0251537,2026-10-23,ChatGPT,US,prompt_111,0,0,0
+answer_0251538,2026-10-23,ChatGPT,US,prompt_116,0,0,0
+answer_0251539,2026-10-23,ChatGPT,US,prompt_120,0,0,0
+answer_0251594,2026-10-23,ChatGPT,CA,prompt_109,0,0,0
+answer_0251595,2026-10-23,ChatGPT,CA,prompt_111,0,0,0
+answer_0251597,2026-10-23,ChatGPT,CA,prompt_116,1,0,0
+answer_0251598,2026-10-23,ChatGPT,CA,prompt_117,0,0,0
+answer_0251599,2026-10-23,ChatGPT,CA,prompt_120,0,0,0
+answer_0251673,2026-10-23,Google Gemini,US,prompt_110,1,0,0
+answer_0251674,2026-10-23,Google Gemini,US,prompt_111,0,0,0
+answer_0251675,2026-10-23,Google Gemini,US,prompt_113,1,1,0
+answer_0251676,2026-10-23,Google Gemini,US,prompt_114,0,0,0
+answer_0251678,2026-10-23,Google Gemini,US,prompt_116,1,0,0
+answer_0251679,2026-10-23,Google Gemini,US,prompt_117,1,0,0
+answer_0251680,2026-10-23,Google Gemini,US,prompt_120,1,0,0
+answer_0251741,2026-10-23,Google Gemini,CA,prompt_120,0,0,0
+answer_0251842,2026-10-23,Perplexity,US,prompt_109,0,0,0
+answer_0251843,2026-10-23,Perplexity,US,prompt_110,0,0,0
+answer_0251844,2026-10-23,Perplexity,US,prompt_111,1,0,0
+answer_0251846,2026-10-23,Perplexity,US,prompt_113,1,0,0
+answer_0251847,2026-10-23,Perplexity,US,prompt_114,0,0,0
+answer_0251849,2026-10-23,Perplexity,US,prompt_117,0,0,0
+answer_0251851,2026-10-23,Perplexity,US,prompt_120,0,0,0
+answer_0251945,2026-10-23,Perplexity,CA,prompt_109,0,0,0
+answer_0251947,2026-10-23,Perplexity,CA,prompt_113,0,0,0
+answer_0251948,2026-10-23,Perplexity,CA,prompt_114,0,0,0
+answer_0251949,2026-10-23,Perplexity,CA,prompt_116,0,0,0
+answer_0251950,2026-10-23,Perplexity,CA,prompt_117,0,0,0
+answer_0251952,2026-10-23,Perplexity,CA,prompt_120,0,0,0
+answer_0252054,2026-10-23,Google AI Overviews,US,prompt_109,0,0,0
+answer_0252055,2026-10-23,Google AI Overviews,US,prompt_110,0,0,1
+answer_0252056,2026-10-23,Google AI Overviews,US,prompt_111,0,0,0
+answer_0252058,2026-10-23,Google AI Overviews,US,prompt_114,0,0,0
+answer_0252060,2026-10-23,Google AI Overviews,US,prompt_116,0,0,0
+answer_0252061,2026-10-23,Google AI Overviews,US,prompt_117,0,0,0
+answer_0252063,2026-10-23,Google AI Overviews,US,prompt_120,0,0,0
+answer_0252150,2026-10-23,Google AI Overviews,CA,prompt_109,0,0,0
+answer_0252151,2026-10-23,Google AI Overviews,CA,prompt_110,1,0,0
+answer_0252152,2026-10-23,Google AI Overviews,CA,prompt_111,1,0,0
+answer_0252154,2026-10-23,Google AI Overviews,CA,prompt_117,0,0,0
+answer_0252258,2026-10-23,Google AI Mode,US,prompt_109,0,0,1
+answer_0252259,2026-10-23,Google AI Mode,US,prompt_111,1,0,0
+answer_0252262,2026-10-23,Google AI Mode,US,prompt_114,1,0,0
+answer_0252263,2026-10-23,Google AI Mode,US,prompt_116,1,1,0
+answer_0252264,2026-10-23,Google AI Mode,US,prompt_117,0,0,0
+answer_0252266,2026-10-23,Google AI Mode,US,prompt_120,0,0,0
+answer_0252347,2026-10-23,Google AI Mode,CA,prompt_110,0,0,1
+answer_0252351,2026-10-23,Google AI Mode,CA,prompt_116,0,0,0
+answer_0252352,2026-10-23,Google AI Mode,CA,prompt_117,0,0,0
+answer_0252455,2026-10-23,Microsoft Copilot,US,prompt_109,0,0,0
+answer_0252456,2026-10-23,Microsoft Copilot,US,prompt_110,1,0,0
+answer_0252457,2026-10-23,Microsoft Copilot,US,prompt_111,0,0,0
+answer_0252459,2026-10-23,Microsoft Copilot,US,prompt_113,1,0,1
+answer_0252460,2026-10-23,Microsoft Copilot,US,prompt_114,0,0,0
+answer_0252462,2026-10-23,Microsoft Copilot,US,prompt_116,0,0,0
+answer_0252463,2026-10-23,Microsoft Copilot,US,prompt_117,0,0,0
+answer_0252465,2026-10-23,Microsoft Copilot,US,prompt_120,0,0,0
+answer_0252539,2026-10-23,Microsoft Copilot,CA,prompt_109,0,0,1
+answer_0252540,2026-10-23,Microsoft Copilot,CA,prompt_110,0,0,0
+answer_0252541,2026-10-23,Microsoft Copilot,CA,prompt_111,0,0,0
+answer_0252542,2026-10-23,Microsoft Copilot,CA,prompt_114,1,0,0
+answer_0252544,2026-10-23,Microsoft Copilot,CA,prompt_117,0,0,0
+answer_0252638,2026-10-23,Meta AI,US,prompt_109,0,0,1
+answer_0252639,2026-10-23,Meta AI,US,prompt_110,0,0,0
+answer_0252640,2026-10-23,Meta AI,US,prompt_113,1,0,0
+answer_0252641,2026-10-23,Meta AI,US,prompt_114,0,0,0
+answer_0252643,2026-10-23,Meta AI,US,prompt_116,0,0,0
+answer_0252644,2026-10-23,Meta AI,US,prompt_117,0,0,0
+answer_0252646,2026-10-23,Meta AI,US,prompt_120,0,0,0
+answer_0252708,2026-10-23,Meta AI,CA,prompt_109,0,0,0
+answer_0252710,2026-10-23,Meta AI,CA,prompt_113,0,0,0
+answer_0252816,2026-10-23,Grok,US,prompt_109,0,0,1
+answer_0252817,2026-10-23,Grok,US,prompt_111,0,0,0
+answer_0252819,2026-10-23,Grok,US,prompt_113,1,0,0
+answer_0252820,2026-10-23,Grok,US,prompt_114,1,0,0
+answer_0252822,2026-10-23,Grok,US,prompt_116,0,0,0
+answer_0252823,2026-10-23,Grok,US,prompt_117,0,0,0
+answer_0252825,2026-10-23,Grok,US,prompt_120,0,0,0
+answer_0252909,2026-10-23,Grok,CA,prompt_109,0,0,0
+answer_0252910,2026-10-23,Grok,CA,prompt_110,0,0,0
+answer_0252911,2026-10-23,Grok,CA,prompt_111,0,0,0
+answer_0252913,2026-10-23,Grok,CA,prompt_114,0,0,0
+answer_0252915,2026-10-23,Grok,CA,prompt_116,0,0,1
+answer_0252916,2026-10-23,Grok,CA,prompt_117,0,0,0
+answer_0252972,2026-10-24,ChatGPT,US,prompt_109,0,0,0
+answer_0252973,2026-10-24,ChatGPT,US,prompt_111,1,0,1
+answer_0252975,2026-10-24,ChatGPT,US,prompt_114,0,0,0
+answer_0252976,2026-10-24,ChatGPT,US,prompt_116,0,0,0
+answer_0252977,2026-10-24,ChatGPT,US,prompt_117,0,0,0
+answer_0253027,2026-10-24,ChatGPT,CA,prompt_113,1,0,0
+answer_0253030,2026-10-24,ChatGPT,CA,prompt_120,0,0,1
+answer_0253097,2026-10-24,Google Gemini,US,prompt_109,1,0,0
+answer_0253101,2026-10-24,Google Gemini,US,prompt_120,1,1,1
+answer_0253144,2026-10-24,Google Gemini,CA,prompt_111,0,0,0
+answer_0253145,2026-10-24,Google Gemini,CA,prompt_114,0,0,1
+answer_0253146,2026-10-24,Google Gemini,CA,prompt_117,0,0,0
+answer_0253148,2026-10-24,Google Gemini,CA,prompt_120,0,0,0
+answer_0253253,2026-10-24,Perplexity,US,prompt_109,0,0,0
+answer_0253254,2026-10-24,Perplexity,US,prompt_110,0,0,0
+answer_0253255,2026-10-24,Perplexity,US,prompt_111,0,0,0
+answer_0253257,2026-10-24,Perplexity,US,prompt_113,0,0,0
+answer_0253258,2026-10-24,Perplexity,US,prompt_114,0,0,1
+answer_0253260,2026-10-24,Perplexity,US,prompt_116,1,0,0
+answer_0253261,2026-10-24,Perplexity,US,prompt_117,1,0,0
+answer_0253263,2026-10-24,Perplexity,US,prompt_120,0,0,0
+answer_0253350,2026-10-24,Perplexity,CA,prompt_111,0,0,0
+answer_0253352,2026-10-24,Perplexity,CA,prompt_113,1,0,1
+answer_0253353,2026-10-24,Perplexity,CA,prompt_114,0,0,0
+answer_0253354,2026-10-24,Perplexity,CA,prompt_116,0,0,0
+answer_0253355,2026-10-24,Perplexity,CA,prompt_117,0,0,0
+answer_0253357,2026-10-24,Perplexity,CA,prompt_120,0,0,0
+answer_0253468,2026-10-24,Google AI Overviews,US,prompt_109,0,0,0
+answer_0253469,2026-10-24,Google AI Overviews,US,prompt_110,1,0,0
+answer_0253470,2026-10-24,Google AI Overviews,US,prompt_111,0,0,0
+answer_0253472,2026-10-24,Google AI Overviews,US,prompt_113,0,0,0
+answer_0253473,2026-10-24,Google AI Overviews,US,prompt_114,1,1,0
+answer_0253475,2026-10-24,Google AI Overviews,US,prompt_116,0,0,1
+answer_0253476,2026-10-24,Google AI Overviews,US,prompt_117,0,0,0
+answer_0253478,2026-10-24,Google AI Overviews,US,prompt_120,0,0,0
+answer_0253567,2026-10-24,Google AI Overviews,CA,prompt_111,1,0,0
+answer_0253569,2026-10-24,Google AI Overviews,CA,prompt_113,0,0,0
+answer_0253570,2026-10-24,Google AI Overviews,CA,prompt_114,1,0,0
+answer_0253572,2026-10-24,Google AI Overviews,CA,prompt_120,0,0,0
+answer_0253667,2026-10-24,Google AI Mode,US,prompt_109,0,0,1
+answer_0253668,2026-10-24,Google AI Mode,US,prompt_110,0,0,0
+answer_0253669,2026-10-24,Google AI Mode,US,prompt_111,0,0,0
+answer_0253671,2026-10-24,Google AI Mode,US,prompt_113,1,0,0
+answer_0253674,2026-10-24,Google AI Mode,US,prompt_116,1,1,1
+answer_0253675,2026-10-24,Google AI Mode,US,prompt_117,1,1,0
+answer_0253677,2026-10-24,Google AI Mode,US,prompt_120,1,0,0
+answer_0253767,2026-10-24,Google AI Mode,CA,prompt_109,0,0,0
+answer_0253768,2026-10-24,Google AI Mode,CA,prompt_110,0,0,0
+answer_0253769,2026-10-24,Google AI Mode,CA,prompt_111,0,0,1
+answer_0253772,2026-10-24,Google AI Mode,CA,prompt_116,0,0,0
+answer_0253773,2026-10-24,Google AI Mode,CA,prompt_117,0,0,0
+answer_0253866,2026-10-24,Microsoft Copilot,US,prompt_109,0,0,0
+answer_0253867,2026-10-24,Microsoft Copilot,US,prompt_110,0,0,0
+answer_0253868,2026-10-24,Microsoft Copilot,US,prompt_111,0,0,0
+answer_0253870,2026-10-24,Microsoft Copilot,US,prompt_113,0,0,0
+answer_0253871,2026-10-24,Microsoft Copilot,US,prompt_114,0,0,1
+answer_0253873,2026-10-24,Microsoft Copilot,US,prompt_116,0,0,0
+answer_0253874,2026-10-24,Microsoft Copilot,US,prompt_117,0,0,0
+answer_0253876,2026-10-24,Microsoft Copilot,US,prompt_120,0,0,0
+answer_0253952,2026-10-24,Microsoft Copilot,CA,prompt_111,0,0,0
+answer_0253953,2026-10-24,Microsoft Copilot,CA,prompt_114,0,0,0
+answer_0253955,2026-10-24,Microsoft Copilot,CA,prompt_120,0,0,0
+answer_0254042,2026-10-24,Meta AI,US,prompt_110,1,0,0
+answer_0254043,2026-10-24,Meta AI,US,prompt_111,0,0,0
+answer_0254044,2026-10-24,Meta AI,US,prompt_113,1,0,0
+answer_0254045,2026-10-24,Meta AI,US,prompt_114,1,0,0
+answer_0254047,2026-10-24,Meta AI,US,prompt_116,0,0,0
+answer_0254048,2026-10-24,Meta AI,US,prompt_117,0,0,0
+answer_0254050,2026-10-24,Meta AI,US,prompt_120,0,0,0
+answer_0254121,2026-10-24,Meta AI,CA,prompt_109,0,0,0
+answer_0254122,2026-10-24,Meta AI,CA,prompt_110,0,0,0
+answer_0254123,2026-10-24,Meta AI,CA,prompt_111,0,0,0
+answer_0254125,2026-10-24,Meta AI,CA,prompt_117,0,0,0
+answer_0254126,2026-10-24,Meta AI,CA,prompt_120,0,0,0
+answer_0254226,2026-10-24,Grok,US,prompt_110,0,0,0
+answer_0254227,2026-10-24,Grok,US,prompt_111,0,0,1
+answer_0254229,2026-10-24,Grok,US,prompt_113,0,0,0
+answer_0254230,2026-10-24,Grok,US,prompt_114,0,0,0
+answer_0254232,2026-10-24,Grok,US,prompt_116,0,0,1
+answer_0254233,2026-10-24,Grok,US,prompt_117,0,0,0
+answer_0254235,2026-10-24,Grok,US,prompt_120,1,0,0
+answer_0254313,2026-10-24,Grok,CA,prompt_110,1,0,0
+answer_0254315,2026-10-24,Grok,CA,prompt_113,0,0,0
+answer_0254316,2026-10-24,Grok,CA,prompt_114,0,0,1
+answer_0254318,2026-10-24,Grok,CA,prompt_117,0,0,0
+answer_0254392,2026-10-25,ChatGPT,US,prompt_109,0,0,0
+answer_0254393,2026-10-25,ChatGPT,US,prompt_111,1,0,0
+answer_0254394,2026-10-25,ChatGPT,US,prompt_114,0,0,0
+answer_0254395,2026-10-25,ChatGPT,US,prompt_117,0,0,0
+answer_0254396,2026-10-25,ChatGPT,US,prompt_120,0,0,0
+answer_0254449,2026-10-25,ChatGPT,CA,prompt_113,0,0,0
+answer_0254450,2026-10-25,ChatGPT,CA,prompt_117,0,0,0
+answer_0254524,2026-10-25,Google Gemini,US,prompt_109,1,0,0
+answer_0254526,2026-10-25,Google Gemini,US,prompt_113,1,0,0
+answer_0254528,2026-10-25,Google Gemini,US,prompt_117,1,0,0
+answer_0254529,2026-10-25,Google Gemini,US,prompt_120,0,0,0
+answer_0254586,2026-10-25,Google Gemini,CA,prompt_111,0,0,0
+answer_0254587,2026-10-25,Google Gemini,CA,prompt_113,1,0,0
+answer_0254588,2026-10-25,Google Gemini,CA,prompt_114,1,0,0
+answer_0254700,2026-10-25,Perplexity,US,prompt_109,0,0,0
+answer_0254701,2026-10-25,Perplexity,US,prompt_110,1,0,1
+answer_0254702,2026-10-25,Perplexity,US,prompt_111,0,0,0
+answer_0254704,2026-10-25,Perplexity,US,prompt_113,0,0,0
+answer_0254705,2026-10-25,Perplexity,US,prompt_114,0,0,0
+answer_0254707,2026-10-25,Perplexity,US,prompt_116,0,0,0
+answer_0254708,2026-10-25,Perplexity,US,prompt_117,0,0,0
+answer_0254710,2026-10-25,Perplexity,US,prompt_120,0,0,0
+answer_0254791,2026-10-25,Perplexity,CA,prompt_110,0,0,0
+answer_0254793,2026-10-25,Perplexity,CA,prompt_114,0,0,0
+answer_0254795,2026-10-25,Perplexity,CA,prompt_120,0,0,0
+answer_0254903,2026-10-25,Google AI Overviews,US,prompt_109,0,0,0
+answer_0254904,2026-10-25,Google AI Overviews,US,prompt_110,1,0,0
+answer_0254905,2026-10-25,Google AI Overviews,US,prompt_111,1,0,0
+answer_0254907,2026-10-25,Google AI Overviews,US,prompt_113,0,0,0
+answer_0254908,2026-10-25,Google AI Overviews,US,prompt_114,0,0,0
+answer_0254910,2026-10-25,Google AI Overviews,US,prompt_116,0,0,0
+answer_0254911,2026-10-25,Google AI Overviews,US,prompt_117,0,0,0
+answer_0254913,2026-10-25,Google AI Overviews,US,prompt_120,0,0,0
+answer_0254999,2026-10-25,Google AI Overviews,CA,prompt_109,0,0,0
+answer_0255000,2026-10-25,Google AI Overviews,CA,prompt_110,0,0,0
+answer_0255001,2026-10-25,Google AI Overviews,CA,prompt_111,0,0,0
+answer_0255003,2026-10-25,Google AI Overviews,CA,prompt_113,0,0,0
+answer_0255004,2026-10-25,Google AI Overviews,CA,prompt_114,0,0,0
+answer_0255006,2026-10-25,Google AI Overviews,CA,prompt_116,0,0,0
+answer_0255007,2026-10-25,Google AI Overviews,CA,prompt_117,0,0,0
+answer_0255112,2026-10-25,Google AI Mode,US,prompt_109,0,0,0
+answer_0255113,2026-10-25,Google AI Mode,US,prompt_110,1,0,0
+answer_0255114,2026-10-25,Google AI Mode,US,prompt_111,0,0,0
+answer_0255116,2026-10-25,Google AI Mode,US,prompt_113,0,0,0
+answer_0255117,2026-10-25,Google AI Mode,US,prompt_114,1,0,0
+answer_0255119,2026-10-25,Google AI Mode,US,prompt_116,1,1,0
+answer_0255120,2026-10-25,Google AI Mode,US,prompt_117,0,0,0
+answer_0255197,2026-10-25,Google AI Mode,CA,prompt_109,0,0,1
+answer_0255198,2026-10-25,Google AI Mode,CA,prompt_111,0,0,0
+answer_0255200,2026-10-25,Google AI Mode,CA,prompt_114,1,0,0
+answer_0255201,2026-10-25,Google AI Mode,CA,prompt_116,0,0,0
+answer_0255296,2026-10-25,Microsoft Copilot,US,prompt_109,0,0,0
+answer_0255297,2026-10-25,Microsoft Copilot,US,prompt_110,0,0,1
+answer_0255298,2026-10-25,Microsoft Copilot,US,prompt_111,1,0,0
+answer_0255300,2026-10-25,Microsoft Copilot,US,prompt_113,0,0,0
+answer_0255301,2026-10-25,Microsoft Copilot,US,prompt_114,0,0,0
+answer_0255303,2026-10-25,Microsoft Copilot,US,prompt_116,0,0,0
+answer_0255304,2026-10-25,Microsoft Copilot,US,prompt_117,0,0,0
+answer_0255306,2026-10-25,Microsoft Copilot,US,prompt_120,0,0,0
+answer_0255379,2026-10-25,Microsoft Copilot,CA,prompt_110,1,0,0
+answer_0255380,2026-10-25,Microsoft Copilot,CA,prompt_111,0,0,0
+answer_0255381,2026-10-25,Microsoft Copilot,CA,prompt_113,0,0,0
+answer_0255382,2026-10-25,Microsoft Copilot,CA,prompt_116,0,0,0
+answer_0255383,2026-10-25,Microsoft Copilot,CA,prompt_117,0,0,0
+answer_0255458,2026-10-25,Meta AI,US,prompt_109,0,0,0
+answer_0255459,2026-10-25,Meta AI,US,prompt_111,0,0,0
+answer_0255462,2026-10-25,Meta AI,US,prompt_116,0,0,0
+answer_0255463,2026-10-25,Meta AI,US,prompt_117,0,0,0
+answer_0255524,2026-10-25,Meta AI,CA,prompt_110,1,0,1
+answer_0255525,2026-10-25,Meta AI,CA,prompt_113,0,0,0
+answer_0255526,2026-10-25,Meta AI,CA,prompt_114,0,0,0
+answer_0255528,2026-10-25,Meta AI,CA,prompt_116,0,0,1
+answer_0255530,2026-10-25,Meta AI,CA,prompt_120,0,0,0
+answer_0255634,2026-10-25,Grok,US,prompt_109,0,0,0
+answer_0255635,2026-10-25,Grok,US,prompt_110,1,0,0
+answer_0255636,2026-10-25,Grok,US,prompt_111,1,0,0
+answer_0255638,2026-10-25,Grok,US,prompt_113,0,0,0
+answer_0255639,2026-10-25,Grok,US,prompt_114,0,0,0
+answer_0255641,2026-10-25,Grok,US,prompt_116,1,1,0
+answer_0255642,2026-10-25,Grok,US,prompt_117,0,0,0
+answer_0255644,2026-10-25,Grok,US,prompt_120,1,0,0
+answer_0255727,2026-10-25,Grok,CA,prompt_109,0,0,0
+answer_0255728,2026-10-25,Grok,CA,prompt_111,0,0,0
+answer_0255729,2026-10-25,Grok,CA,prompt_114,0,0,1
+answer_0255731,2026-10-25,Grok,CA,prompt_116,0,0,1
+answer_0255806,2026-10-26,ChatGPT,US,prompt_110,1,0,0
+answer_0255808,2026-10-26,ChatGPT,US,prompt_113,0,0,1
+answer_0255809,2026-10-26,ChatGPT,US,prompt_114,1,1,0
+answer_0255863,2026-10-26,ChatGPT,CA,prompt_111,0,0,0
+answer_0255864,2026-10-26,ChatGPT,CA,prompt_114,0,0,0
+answer_0255865,2026-10-26,ChatGPT,CA,prompt_116,1,0,0
+answer_0255933,2026-10-26,Google Gemini,US,prompt_109,1,0,0
+answer_0255934,2026-10-26,Google Gemini,US,prompt_110,1,0,0
+answer_0255936,2026-10-26,Google Gemini,US,prompt_113,1,0,0
+answer_0255937,2026-10-26,Google Gemini,US,prompt_114,0,0,0
+answer_0255938,2026-10-26,Google Gemini,US,prompt_120,0,0,0
+answer_0255982,2026-10-26,Google Gemini,CA,prompt_111,0,0,0
+answer_0255983,2026-10-26,Google Gemini,CA,prompt_116,0,0,1
+answer_0255985,2026-10-26,Google Gemini,CA,prompt_120,1,0,0
+answer_0256092,2026-10-26,Perplexity,US,prompt_109,0,0,0
+answer_0256094,2026-10-26,Perplexity,US,prompt_111,0,0,0
+answer_0256096,2026-10-26,Perplexity,US,prompt_113,0,0,0
+answer_0256097,2026-10-26,Perplexity,US,prompt_114,0,0,0
+answer_0256099,2026-10-26,Perplexity,US,prompt_116,0,0,0
+answer_0256100,2026-10-26,Perplexity,US,prompt_117,0,0,0
+answer_0256102,2026-10-26,Perplexity,US,prompt_120,0,0,0
+answer_0256189,2026-10-26,Perplexity,CA,prompt_110,0,0,1
+answer_0256190,2026-10-26,Perplexity,CA,prompt_111,0,0,0
+answer_0256192,2026-10-26,Perplexity,CA,prompt_113,0,0,0
+answer_0256193,2026-10-26,Perplexity,CA,prompt_114,0,0,0
+answer_0256195,2026-10-26,Perplexity,CA,prompt_116,0,0,0
+answer_0256197,2026-10-26,Perplexity,CA,prompt_120,0,0,0
+answer_0256302,2026-10-26,Google AI Overviews,US,prompt_109,0,0,1
+answer_0256303,2026-10-26,Google AI Overviews,US,prompt_110,1,0,0
+answer_0256305,2026-10-26,Google AI Overviews,US,prompt_113,0,0,0
+answer_0256306,2026-10-26,Google AI Overviews,US,prompt_114,0,0,0
+answer_0256307,2026-10-26,Google AI Overviews,US,prompt_116,0,0,0
+answer_0256308,2026-10-26,Google AI Overviews,US,prompt_117,0,0,1
+answer_0256310,2026-10-26,Google AI Overviews,US,prompt_120,0,0,0
+answer_0256398,2026-10-26,Google AI Overviews,CA,prompt_109,0,0,0
+answer_0256400,2026-10-26,Google AI Overviews,CA,prompt_113,1,0,1
+answer_0256402,2026-10-26,Google AI Overviews,CA,prompt_116,1,0,0
+answer_0256403,2026-10-26,Google AI Overviews,CA,prompt_117,0,0,1
+answer_0256499,2026-10-26,Google AI Mode,US,prompt_109,0,0,0
+answer_0256500,2026-10-26,Google AI Mode,US,prompt_111,1,0,0
+answer_0256502,2026-10-26,Google AI Mode,US,prompt_113,0,0,0
+answer_0256503,2026-10-26,Google AI Mode,US,prompt_114,0,0,0
+answer_0256505,2026-10-26,Google AI Mode,US,prompt_116,0,0,0
+answer_0256506,2026-10-26,Google AI Mode,US,prompt_117,0,0,0
+answer_0256508,2026-10-26,Google AI Mode,US,prompt_120,0,0,0
+answer_0256574,2026-10-26,Google AI Mode,CA,prompt_110,0,0,0
+answer_0256577,2026-10-26,Google AI Mode,CA,prompt_113,0,0,0
+answer_0256578,2026-10-26,Google AI Mode,CA,prompt_114,1,0,0
+answer_0256678,2026-10-26,Microsoft Copilot,US,prompt_111,0,0,0
+answer_0256679,2026-10-26,Microsoft Copilot,US,prompt_113,1,0,0
+answer_0256680,2026-10-26,Microsoft Copilot,US,prompt_114,0,0,0
+answer_0256682,2026-10-26,Microsoft Copilot,US,prompt_116,0,0,1
+answer_0256683,2026-10-26,Microsoft Copilot,US,prompt_117,0,0,0
+answer_0256685,2026-10-26,Microsoft Copilot,US,prompt_120,0,0,0
+answer_0256751,2026-10-26,Microsoft Copilot,CA,prompt_110,1,0,0
+answer_0256752,2026-10-26,Microsoft Copilot,CA,prompt_111,1,0,0
+answer_0256753,2026-10-26,Microsoft Copilot,CA,prompt_114,0,0,0
+answer_0256754,2026-10-26,Microsoft Copilot,CA,prompt_116,0,0,0
+answer_0256755,2026-10-26,Microsoft Copilot,CA,prompt_117,0,0,1
+answer_0256757,2026-10-26,Microsoft Copilot,CA,prompt_120,0,0,0
+answer_0256843,2026-10-26,Meta AI,US,prompt_114,0,0,0
+answer_0256845,2026-10-26,Meta AI,US,prompt_116,0,0,0
+answer_0256846,2026-10-26,Meta AI,US,prompt_120,1,0,0
+answer_0256919,2026-10-26,Meta AI,CA,prompt_111,0,0,0
+answer_0256920,2026-10-26,Meta AI,CA,prompt_113,0,0,0
+answer_0256922,2026-10-26,Meta AI,CA,prompt_116,0,0,0
+answer_0256923,2026-10-26,Meta AI,CA,prompt_117,1,1,0
+answer_0256925,2026-10-26,Meta AI,CA,prompt_120,0,0,0
+answer_0257021,2026-10-26,Grok,US,prompt_109,0,0,0
+answer_0257022,2026-10-26,Grok,US,prompt_110,1,0,0
+answer_0257023,2026-10-26,Grok,US,prompt_111,0,0,0
+answer_0257025,2026-10-26,Grok,US,prompt_113,1,1,0
+answer_0257026,2026-10-26,Grok,US,prompt_114,0,0,1
+answer_0257028,2026-10-26,Grok,US,prompt_116,0,0,1
+answer_0257029,2026-10-26,Grok,US,prompt_117,0,0,1
+answer_0257031,2026-10-26,Grok,US,prompt_120,0,0,0
+answer_0257120,2026-10-26,Grok,CA,prompt_110,0,0,0
+answer_0257122,2026-10-26,Grok,CA,prompt_114,0,0,0
+answer_0257194,2026-10-27,ChatGPT,US,prompt_114,1,0,0
+answer_0257195,2026-10-27,ChatGPT,US,prompt_116,1,0,0
+answer_0257245,2026-10-27,ChatGPT,CA,prompt_109,0,0,0
+answer_0257246,2026-10-27,ChatGPT,CA,prompt_114,1,0,0
+answer_0257315,2026-10-27,Google Gemini,US,prompt_109,0,0,0
+answer_0257316,2026-10-27,Google Gemini,US,prompt_111,0,0,0
+answer_0257318,2026-10-27,Google Gemini,US,prompt_114,0,0,0
+answer_0257320,2026-10-27,Google Gemini,US,prompt_116,1,0,0
+answer_0257321,2026-10-27,Google Gemini,US,prompt_117,0,0,0
+answer_0257383,2026-10-27,Google Gemini,CA,prompt_110,0,0,0
+answer_0257384,2026-10-27,Google Gemini,CA,prompt_114,1,0,0
+answer_0257386,2026-10-27,Google Gemini,CA,prompt_116,0,0,0
+answer_0257387,2026-10-27,Google Gemini,CA,prompt_117,1,0,0
+answer_0257495,2026-10-27,Perplexity,US,prompt_109,0,0,0
+answer_0257496,2026-10-27,Perplexity,US,prompt_110,0,0,0
+answer_0257497,2026-10-27,Perplexity,US,prompt_111,0,0,0
+answer_0257499,2026-10-27,Perplexity,US,prompt_113,1,0,1
+answer_0257500,2026-10-27,Perplexity,US,prompt_114,0,0,0
+answer_0257502,2026-10-27,Perplexity,US,prompt_116,0,0,0
+answer_0257503,2026-10-27,Perplexity,US,prompt_117,0,0,1
+answer_0257505,2026-10-27,Perplexity,US,prompt_120,0,0,0
+answer_0257599,2026-10-27,Perplexity,CA,prompt_110,0,0,0
+answer_0257600,2026-10-27,Perplexity,CA,prompt_111,0,0,0
+answer_0257602,2026-10-27,Perplexity,CA,prompt_117,0,0,0
+answer_0257604,2026-10-27,Perplexity,CA,prompt_120,0,0,1
+answer_0257711,2026-10-27,Google AI Overviews,US,prompt_109,1,0,0
+answer_0257712,2026-10-27,Google AI Overviews,US,prompt_110,0,0,0
+answer_0257713,2026-10-27,Google AI Overviews,US,prompt_111,1,0,0
+answer_0257715,2026-10-27,Google AI Overviews,US,prompt_113,0,0,0
+answer_0257716,2026-10-27,Google AI Overviews,US,prompt_114,0,0,0
+answer_0257718,2026-10-27,Google AI Overviews,US,prompt_116,0,0,0
+answer_0257809,2026-10-27,Google AI Overviews,CA,prompt_109,0,0,0
+answer_0257810,2026-10-27,Google AI Overviews,CA,prompt_110,0,0,0
+answer_0257811,2026-10-27,Google AI Overviews,CA,prompt_111,0,0,0
+answer_0257812,2026-10-27,Google AI Overviews,CA,prompt_113,0,0,0
+answer_0257813,2026-10-27,Google AI Overviews,CA,prompt_116,1,0,0
+answer_0257814,2026-10-27,Google AI Overviews,CA,prompt_117,0,0,0
+answer_0257815,2026-10-27,Google AI Overviews,CA,prompt_120,0,0,0
+answer_0257916,2026-10-27,Google AI Mode,US,prompt_109,0,0,0
+answer_0257917,2026-10-27,Google AI Mode,US,prompt_111,0,0,0
+answer_0257920,2026-10-27,Google AI Mode,US,prompt_114,0,0,0
+answer_0257922,2026-10-27,Google AI Mode,US,prompt_116,0,0,0
+answer_0257923,2026-10-27,Google AI Mode,US,prompt_117,0,0,0
+answer_0257924,2026-10-27,Google AI Mode,US,prompt_120,0,0,0
+answer_0258001,2026-10-27,Google AI Mode,CA,prompt_109,1,0,0
+answer_0258002,2026-10-27,Google AI Mode,CA,prompt_110,1,0,0
+answer_0258003,2026-10-27,Google AI Mode,CA,prompt_111,0,0,0
+answer_0258004,2026-10-27,Google AI Mode,CA,prompt_113,1,1,0
+answer_0258005,2026-10-27,Google AI Mode,CA,prompt_114,1,0,1
+answer_0258007,2026-10-27,Google AI Mode,CA,prompt_116,0,0,0
+answer_0258008,2026-10-27,Google AI Mode,CA,prompt_120,0,0,0
+answer_0258100,2026-10-27,Microsoft Copilot,US,prompt_109,0,0,0
+answer_0258101,2026-10-27,Microsoft Copilot,US,prompt_110,1,0,0
+answer_0258102,2026-10-27,Microsoft Copilot,US,prompt_111,1,0,0
+answer_0258104,2026-10-27,Microsoft Copilot,US,prompt_113,1,0,0
+answer_0258105,2026-10-27,Microsoft Copilot,US,prompt_114,0,0,0
+answer_0258107,2026-10-27,Microsoft Copilot,US,prompt_116,0,0,0
+answer_0258108,2026-10-27,Microsoft Copilot,US,prompt_117,0,0,0
+answer_0258109,2026-10-27,Microsoft Copilot,US,prompt_120,0,0,0
+answer_0258183,2026-10-27,Microsoft Copilot,CA,prompt_109,0,0,0
+answer_0258184,2026-10-27,Microsoft Copilot,CA,prompt_110,1,0,0
+answer_0258185,2026-10-27,Microsoft Copilot,CA,prompt_111,1,0,0
+answer_0258186,2026-10-27,Microsoft Copilot,CA,prompt_114,0,0,0
+answer_0258188,2026-10-27,Microsoft Copilot,CA,prompt_117,0,0,0
+answer_0258190,2026-10-27,Microsoft Copilot,CA,prompt_120,0,0,0
+answer_0258282,2026-10-27,Meta AI,US,prompt_110,0,0,0
+answer_0258283,2026-10-27,Meta AI,US,prompt_111,0,0,0
+answer_0258284,2026-10-27,Meta AI,US,prompt_113,0,0,0
+answer_0258286,2026-10-27,Meta AI,US,prompt_116,1,0,0
+answer_0258287,2026-10-27,Meta AI,US,prompt_117,0,0,0
+answer_0258289,2026-10-27,Meta AI,US,prompt_120,0,0,0
+answer_0258355,2026-10-27,Meta AI,CA,prompt_109,0,0,0
+answer_0258356,2026-10-27,Meta AI,CA,prompt_110,1,0,0
+answer_0258358,2026-10-27,Meta AI,CA,prompt_113,0,0,0
+answer_0258359,2026-10-27,Meta AI,CA,prompt_114,0,0,0
+answer_0258360,2026-10-27,Meta AI,CA,prompt_120,0,0,0
+answer_0258465,2026-10-27,Grok,US,prompt_109,0,0,0
+answer_0258466,2026-10-27,Grok,US,prompt_110,1,0,1
+answer_0258467,2026-10-27,Grok,US,prompt_111,0,0,0
+answer_0258468,2026-10-27,Grok,US,prompt_113,0,0,0
+answer_0258469,2026-10-27,Grok,US,prompt_114,0,0,1
+answer_0258471,2026-10-27,Grok,US,prompt_116,0,0,0
+answer_0258472,2026-10-27,Grok,US,prompt_117,0,0,0
+answer_0258474,2026-10-27,Grok,US,prompt_120,0,0,0
+answer_0258569,2026-10-27,Grok,CA,prompt_109,0,0,1
+answer_0258570,2026-10-27,Grok,CA,prompt_110,1,0,0
+answer_0258571,2026-10-27,Grok,CA,prompt_111,0,0,0
+answer_0258572,2026-10-27,Grok,CA,prompt_113,0,0,0
+answer_0258574,2026-10-27,Grok,CA,prompt_116,0,0,0
+answer_0258575,2026-10-27,Grok,CA,prompt_117,0,0,0
+answer_0258646,2026-10-28,ChatGPT,US,prompt_111,1,0,1
+answer_0258649,2026-10-28,ChatGPT,US,prompt_114,1,0,0
+answer_0258651,2026-10-28,ChatGPT,US,prompt_116,0,0,0
+answer_0258652,2026-10-28,ChatGPT,US,prompt_120,0,0,0
+answer_0258706,2026-10-28,ChatGPT,CA,prompt_109,0,0,0
+answer_0258707,2026-10-28,ChatGPT,CA,prompt_113,1,1,0
+answer_0258708,2026-10-28,ChatGPT,CA,prompt_114,1,0,0
+answer_0258709,2026-10-28,ChatGPT,CA,prompt_120,0,0,0
+answer_0258777,2026-10-28,Google Gemini,US,prompt_109,1,0,0
+answer_0258779,2026-10-28,Google Gemini,US,prompt_113,0,0,1
+answer_0258780,2026-10-28,Google Gemini,US,prompt_114,1,0,0
+answer_0258781,2026-10-28,Google Gemini,US,prompt_116,1,0,0
+answer_0258831,2026-10-28,Google Gemini,CA,prompt_110,0,0,1
+answer_0258832,2026-10-28,Google Gemini,CA,prompt_111,0,0,0
+answer_0258834,2026-10-28,Google Gemini,CA,prompt_114,0,0,0
+answer_0258835,2026-10-28,Google Gemini,CA,prompt_116,1,0,0
+answer_0258837,2026-10-28,Google Gemini,CA,prompt_120,0,0,0
+answer_0258941,2026-10-28,Perplexity,US,prompt_109,0,0,0
+answer_0258942,2026-10-28,Perplexity,US,prompt_110,0,0,0
+answer_0258943,2026-10-28,Perplexity,US,prompt_111,0,0,0
+answer_0258946,2026-10-28,Perplexity,US,prompt_114,0,0,0
+answer_0258948,2026-10-28,Perplexity,US,prompt_116,0,0,0
+answer_0258949,2026-10-28,Perplexity,US,prompt_117,0,0,0
+answer_0258951,2026-10-28,Perplexity,US,prompt_120,0,0,1
+answer_0259035,2026-10-28,Perplexity,CA,prompt_111,0,0,0
+answer_0259037,2026-10-28,Perplexity,CA,prompt_113,0,0,0
+answer_0259039,2026-10-28,Perplexity,CA,prompt_117,0,0,0
+answer_0259041,2026-10-28,Perplexity,CA,prompt_120,0,0,0
+answer_0259146,2026-10-28,Google AI Overviews,US,prompt_109,0,0,0
+answer_0259147,2026-10-28,Google AI Overviews,US,prompt_110,1,0,0
+answer_0259148,2026-10-28,Google AI Overviews,US,prompt_111,0,0,0
+answer_0259150,2026-10-28,Google AI Overviews,US,prompt_114,0,0,0
+answer_0259152,2026-10-28,Google AI Overviews,US,prompt_116,0,0,0
+answer_0259153,2026-10-28,Google AI Overviews,US,prompt_117,0,0,0
+answer_0259155,2026-10-28,Google AI Overviews,US,prompt_120,0,0,0
+answer_0259236,2026-10-28,Google AI Overviews,CA,prompt_109,0,0,0
+answer_0259237,2026-10-28,Google AI Overviews,CA,prompt_110,0,0,0
+answer_0259238,2026-10-28,Google AI Overviews,CA,prompt_111,0,0,0
+answer_0259239,2026-10-28,Google AI Overviews,CA,prompt_113,0,0,0
+answer_0259240,2026-10-28,Google AI Overviews,CA,prompt_114,0,0,0
+answer_0259242,2026-10-28,Google AI Overviews,CA,prompt_116,0,0,0
+answer_0259244,2026-10-28,Google AI Overviews,CA,prompt_120,0,0,0
+answer_0259340,2026-10-28,Google AI Mode,US,prompt_109,0,0,0
+answer_0259341,2026-10-28,Google AI Mode,US,prompt_110,0,0,0
+answer_0259342,2026-10-28,Google AI Mode,US,prompt_111,0,0,0
+answer_0259345,2026-10-28,Google AI Mode,US,prompt_116,1,0,0
+answer_0259346,2026-10-28,Google AI Mode,US,prompt_117,0,0,0
+answer_0259347,2026-10-28,Google AI Mode,US,prompt_120,1,0,0
+answer_0259427,2026-10-28,Google AI Mode,CA,prompt_109,0,0,0
+answer_0259428,2026-10-28,Google AI Mode,CA,prompt_110,0,0,0
+answer_0259429,2026-10-28,Google AI Mode,CA,prompt_113,0,0,0
+answer_0259430,2026-10-28,Google AI Mode,CA,prompt_114,0,0,0
+answer_0259432,2026-10-28,Google AI Mode,CA,prompt_120,0,0,0
+answer_0259530,2026-10-28,Microsoft Copilot,US,prompt_109,0,0,0
+answer_0259531,2026-10-28,Microsoft Copilot,US,prompt_110,0,0,0
+answer_0259532,2026-10-28,Microsoft Copilot,US,prompt_111,0,0,0
+answer_0259534,2026-10-28,Microsoft Copilot,US,prompt_113,0,0,0
+answer_0259535,2026-10-28,Microsoft Copilot,US,prompt_114,0,0,0
+answer_0259536,2026-10-28,Microsoft Copilot,US,prompt_116,1,0,0
+answer_0259537,2026-10-28,Microsoft Copilot,US,prompt_117,0,0,0
+answer_0259539,2026-10-28,Microsoft Copilot,US,prompt_120,0,0,0
+answer_0259614,2026-10-28,Microsoft Copilot,CA,prompt_113,0,0,0
+answer_0259615,2026-10-28,Microsoft Copilot,CA,prompt_117,0,0,1
+answer_0259617,2026-10-28,Microsoft Copilot,CA,prompt_120,0,0,1
+answer_0259706,2026-10-28,Meta AI,US,prompt_109,0,0,0
+answer_0259707,2026-10-28,Meta AI,US,prompt_111,0,0,0
+answer_0259709,2026-10-28,Meta AI,US,prompt_113,0,0,0
+answer_0259710,2026-10-28,Meta AI,US,prompt_114,0,0,0
+answer_0259712,2026-10-28,Meta AI,US,prompt_117,0,0,0
+answer_0259713,2026-10-28,Meta AI,US,prompt_120,0,0,0
+answer_0259793,2026-10-28,Meta AI,CA,prompt_114,0,0,0
+answer_0259795,2026-10-28,Meta AI,CA,prompt_120,0,0,0
+answer_0259901,2026-10-28,Grok,US,prompt_109,0,0,0
+answer_0259902,2026-10-28,Grok,US,prompt_110,0,0,0
+answer_0259903,2026-10-28,Grok,US,prompt_111,0,0,0
+answer_0259905,2026-10-28,Grok,US,prompt_113,1,0,0
+answer_0259906,2026-10-28,Grok,US,prompt_114,0,0,0
+answer_0259908,2026-10-28,Grok,US,prompt_116,0,0,0
+answer_0259909,2026-10-28,Grok,US,prompt_117,0,0,0
+answer_0259996,2026-10-28,Grok,CA,prompt_110,0,0,0
+answer_0259998,2026-10-28,Grok,CA,prompt_113,0,0,0
+answer_0259999,2026-10-28,Grok,CA,prompt_114,0,0,0
+answer_0260000,2026-10-28,Grok,CA,prompt_116,0,0,0
+answer_0260001,2026-10-28,Grok,CA,prompt_117,0,0,0
+answer_0260003,2026-10-28,Grok,CA,prompt_120,0,0,0
